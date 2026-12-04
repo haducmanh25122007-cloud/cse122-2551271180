@@ -1,1 +1,65 @@
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:44px 16px;background:#fff;font-family:"Times New Roman",serif}.poem{width:min(100%,720px);margin:auto;padding:24px 28px 28px;background:#fffde7;border:1px solid #9e9e9e;text-align:center}.poem h1{margin:0 0 24px;padding:8px;background:#ffd9e6;color:#d40000;font-size:25px;font-weight:700}.stanza{margin:0;font-size:19px;font-style:italic;line-height:1.55}.stanza.blue{color:#0033cc}.stanza.red{color:#d40000}.poem hr{width:55%;margin:18px auto;border:0;border-top:1px solid #0033cc}@media(max-width:480px){body{padding:20px 10px}.poem{padding:18px 12px}.stanza{font-size:17px}}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 44px 16px;
+  background: #fff;
+  font-family: "Times New Roman", serif;
+}
+
+.poem {
+  width: min(100%, 720px);
+  margin: auto;
+  padding: 24px 28px 28px;
+  background: #fffde7;
+  border: 1px solid #9e9e9e;
+  text-align: center;
+}
+
+.poem h1 {
+  margin: 0 0 24px;
+  padding: 8px;
+  background: #ffd9e6;
+  color: #d40000;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.stanza {
+  margin: 0;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.stanza.blue {
+  color: #0033cc;
+}
+
+.stanza.red {
+  color: #d40000;
+}
+
+.poem hr {
+  width: 55%;
+  margin: 18px auto;
+  border: 0;
+  border-top: 1px solid #0033cc;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .poem {
+    padding: 18px 12px;
+  }
+
+  .stanza {
+    font-size: 17px;
+  }
+}
