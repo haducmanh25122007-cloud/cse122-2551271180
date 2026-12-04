@@ -1,27 +1,41 @@
+@font-face {
+  font-family: "Gelasio";
+  src: url("../fonts/Gelasio-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
 * {
   box-sizing: border-box;
 }
+html {
+  font-size: min(2vw, 26px);
+}
 body {
   margin: 0;
-  padding: 36px 16px;
-  background: #fff;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #333;
+  padding: 1.6rem 1rem 1.9rem;
+  background: #faf3e0;
+  color: #000;
+  font-family: "Gelasio", Georgia, "Times New Roman", serif;
+  font-size: 1rem;
 }
 .food-page {
-  width: min(100%, 900px);
+  width: 100%;
+  max-width: 48rem;
   margin: auto;
 }
 .food-page h1 {
-  margin: 0 0 26px;
-  text-align: center;
+  margin: 0 0 1.2rem;
   color: #e65100;
-  font-size: 30px;
+  font-size: 1.55rem;
+  line-height: 2.24rem;
+  text-align: center;
+  transform: translateY(.115rem) scaleY(.875);
 }
 .food-layout {
   display: grid;
-  grid-template-columns: 32% 1fr;
-  gap: 26px;
+  grid-template-columns: 13.2rem 1fr;
+  gap: 1.4rem;
   align-items: start;
 }
 .food-illustration {
@@ -30,34 +44,27 @@ body {
 .food-illustration img {
   display: block;
   width: 100%;
-  max-width: 250px;
-  height: 210px;
-  object-fit: contain;
-  margin: auto;
+  height: auto;
 }
 .food-page table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 16px;
-}
-.food-page caption {
-  padding: 0 0 8px;
-  color: #666;
-  font-size: 13px;
+  font-size: 1rem;
+  line-height: 1.25;
+  box-shadow: 0 .45rem 1.1rem rgb(65 45 5 / 12%);
 }
 .food-page th {
-  padding: 11px 14px;
+  padding: .6rem .8rem .4rem;
   background: #e65100;
   color: #fff;
   text-align: left;
 }
-.food-page th:first-child,
-.food-page td:first-child {
-  width: 64px;
+.food-page th:first-child, .food-page td:first-child {
+  width: 5rem;
   text-align: center;
 }
 .food-page td {
-  padding: 10px 14px;
+  padding: .615rem .8rem .385rem;
   border-bottom: 1px solid #e0d6c2;
 }
 .food-page tbody tr:nth-child(odd) {
@@ -66,25 +73,29 @@ body {
 .food-page tbody tr:nth-child(even) {
   background: #fdf8ef;
 }
-@media (max-width: 600px) {
+@media (max-width: 650px) {
+  html {
+    font-size: 16px;
+  }
   body {
-    padding: 22px 12px;
+    padding: 24px 14px;
   }
   .food-page h1 {
-    font-size: 25px;
+    font-size: 28px;
+    transform: none;
   }
   .food-layout {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 18px;
   }
   .food-illustration img {
-    height: 140px;
+    width: 168px;
+    margin: auto;
   }
-  .food-page table {
-    font-size: 15px;
+  .food-page td, .food-page th {
+    padding: 10px;
   }
-  .food-page td,
-  .food-page th {
-    padding: 9px 10px;
+  .food-page th:first-child, .food-page td:first-child {
+    width: 56px;
   }
 }

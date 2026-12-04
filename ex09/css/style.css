@@ -1,121 +1,147 @@
+/* The 1300px illustration enlarges an approximately 890px reference layout. */
+:root {
+  font-size: clamp(14px, 1.797752809vw, 23.370786517px);
+}
 * {
   box-sizing: border-box;
 }
 body {
   margin: 0;
   min-height: 100vh;
-  padding: 40px 16px;
+  padding: 2rem 1rem;
   background: #edf2f7;
-  color: #263238;
-  font-family: Arial, Helvetica, sans-serif;
+  color: #292929;
+  font: .875rem Arial, Helvetica, sans-serif;
 }
 .profile-card {
   display: grid;
-  grid-template-columns: 280px 1fr;
-  width: min(100%, 920px);
-  min-height: 620px;
+  grid-template-columns: 17.5rem minmax(0,1fr);
+  width: 100%;
+  max-width: 53.625rem;
+  min-height: 23.5625rem;
   margin: auto;
-  background: #fff;
-  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 12px 32px rgb(20 50 80 / 13%);
+  border-radius: .75rem;
+  background: #fff;
+  box-shadow: 0 .75rem 2rem rgb(20 50 80 / 13%);
 }
 .profile-sidebar {
-  padding: 38px 24px;
-  background: linear-gradient(160deg, #1565c0, #0d3f7a);
+  padding: 1.75rem 1.375rem;
+  background: linear-gradient(160deg,#1565c0,#0d3f7a);
   color: #fff;
   text-align: center;
 }
 .avatar {
   display: grid;
   place-items: center;
-  width: 132px;
-  height: 132px;
-  margin: 0 auto 20px;
-  border: 5px solid #fff;
+  width: 6.875rem;
+  height: 6.875rem;
+  margin: 0 auto .8rem;
   border-radius: 50%;
   background: #fff;
   color: #1565c0;
-  font-size: 38px;
+  font-size: 2.375rem;
   font-weight: 700;
 }
 .profile-sidebar h1 {
   margin: 0;
-  font-size: 24px;
-  letter-spacing: 0.4px;
+  font-size: 1.25rem;
+  line-height: 1.5rem;
 }
 .profile-role {
-  margin: 8px 0 34px;
-  color: #dbeafe;
+  margin: .25rem 0 .8rem;
+  line-height: 1.125rem;
 }
 .contact-details {
-  padding-top: 18px;
-  border-top: 1px solid rgb(255 255 255 / 35%);
   font-style: normal;
   text-align: left;
 }
 .contact-details p {
-  font-size: 14px;
-  line-height: 1.5;
+  margin: 0;
+  line-height: 1.5rem;
   overflow-wrap: anywhere;
 }
 .contact-details a {
   color: #fff;
+  text-decoration: none;
 }
 .profile-content {
-  padding: 34px 42px;
+  padding: 1.75rem 1.875rem;
 }
 .profile-content section {
-  margin-bottom: 24px;
+  margin: 0 0 1rem;
+}
+.profile-content section:last-child {
+  margin-bottom: 0;
+}
+.profile-content section:first-child {
+  margin-bottom: .875rem;
+}
+.profile-content section:first-child h2 {
+  margin-bottom: .25rem;
+}
+.profile-content section:first-child p {
+  font-size: .85rem;
+  line-height: 1.6875rem;
+}
+.profile-content section:nth-child(2) {
+  margin-bottom: 1.2rem;
 }
 .profile-content h2 {
-  margin: 0 0 12px;
-  padding-bottom: 7px;
-  border-bottom: 2px solid #1565c0;
+  margin: 0 0 .5rem;
+  padding-bottom: .375rem;
+  border-bottom: .125rem solid #e2ecf7;
   color: #1565c0;
-  font-size: 20px;
+  font-size: 1rem;
+  line-height: 1.15rem;
 }
 .profile-content p {
-  margin: 8px 0;
-  line-height: 1.7;
+  margin: 0;
+  line-height: 1.5rem;
 }
 .skill-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 9px;
+  gap: .5rem;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 .skill-list li {
-  padding: 7px 13px;
+  padding: .25rem .875rem;
   border-radius: 999px;
   background: #e3f0ff;
   color: #0d3f7a;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: .875rem;
+  line-height: 1rem;
+}
+.profile-links {
+  line-height: 1.5rem;
 }
 .profile-links a {
   color: #1565c0;
-  text-decoration: none;
 }
 .profile-links a:hover {
-  text-decoration: underline;
+  text-decoration-thickness: .1em;
 }
 @media (max-width: 650px) {
+  :root {
+    font-size: 16px;
+  }
   body {
-    padding: 16px 9px;
+    padding: 1rem .625rem;
   }
   .profile-card {
     grid-template-columns: 1fr;
   }
   .profile-sidebar {
-    padding: 28px 20px;
+    padding: 1.75rem 1.375rem;
   }
   .contact-details {
-    max-width: 320px;
+    max-width: 19rem;
     margin: auto;
   }
   .profile-content {
-    padding: 26px 22px;
+    padding: 1.75rem 1.375rem;
   }
 }

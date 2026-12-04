@@ -4,35 +4,36 @@
 
 body {
   margin: 0;
-  min-height: 100vh;
-  padding: 44px 16px;
+  padding: 47px 23px;
   background: #fff;
-  font-family: "Times New Roman", serif;
+  font-family: "Times New Roman", Times, serif;
 }
 
 .poem {
-  width: min(100%, 720px);
-  margin: auto;
-  padding: 24px 28px 28px;
+  width: min(100%, 1254px);
+  margin: 0 auto;
+  padding: 44px 44px 42px;
   background: #fffde7;
   border: 1px solid #9e9e9e;
   text-align: center;
 }
 
 .poem h1 {
-  margin: 0 0 24px;
-  padding: 8px;
+  margin: 0 0 36px;
+  padding: 6px 10px;
   background: #ffd9e6;
   color: #d40000;
-  font-size: 25px;
+  font-size: 52px;
   font-weight: 700;
+  line-height: 63px;
 }
 
 .stanza {
   margin: 0;
-  font-size: 19px;
+  font-size: 32px;
+  font-weight: 700;
   font-style: italic;
-  line-height: 1.55;
+  line-height: 1.5625;
 }
 
 .stanza.blue {
@@ -45,21 +46,28 @@ body {
 
 .poem hr {
   width: 55%;
-  margin: 18px auto;
+  margin: 28px auto;
   border: 0;
-  border-top: 1px solid #0033cc;
+  border-top: 2px solid #486bff;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 700px) {
   body {
-    padding: 20px 10px;
+    padding: 24px 14px;
   }
-
   .poem {
-    padding: 18px 12px;
+    padding: 25px 16px 28px;
   }
-
+  .poem h1 {
+    margin-bottom: 24px;
+    font-size: clamp(28px, 6vw, 42px);
+    line-height: 1.2;
+  }
   .stanza {
-    font-size: 17px;
+    font-size: clamp(17px, 3.7vw, 26px);
+    line-height: 1.65;
+  }
+  .poem hr {
+    margin: 24px auto;
   }
 }
