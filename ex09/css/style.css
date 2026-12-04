@@ -1,1 +1,121 @@
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:40px 16px;background:#edf2f7;color:#263238;font-family:Arial,Helvetica,sans-serif}.profile-card{display:grid;grid-template-columns:280px 1fr;width:min(100%,920px);min-height:620px;margin:auto;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 12px 32px rgb(20 50 80 / 13%)}.profile-sidebar{padding:38px 24px;background:linear-gradient(160deg,#1565c0,#0d3f7a);color:#fff;text-align:center}.avatar{display:grid;place-items:center;width:132px;height:132px;margin:0 auto 20px;border:5px solid #fff;border-radius:50%;background:#fff;color:#1565c0;font-size:38px;font-weight:700}.profile-sidebar h1{margin:0;font-size:24px;letter-spacing:.4px}.profile-role{margin:8px 0 34px;color:#dbeafe}.contact-details{padding-top:18px;border-top:1px solid rgb(255 255 255 / 35%);font-style:normal;text-align:left}.contact-details p{font-size:14px;line-height:1.5;overflow-wrap:anywhere}.contact-details a{color:#fff}.profile-content{padding:34px 42px}.profile-content section{margin-bottom:24px}.profile-content h2{margin:0 0 12px;padding-bottom:7px;border-bottom:2px solid #1565c0;color:#1565c0;font-size:20px}.profile-content p{margin:8px 0;line-height:1.7}.skill-list{display:flex;flex-wrap:wrap;gap:9px;padding:0;list-style:none}.skill-list li{padding:7px 13px;border-radius:999px;background:#e3f0ff;color:#0d3f7a;font-size:14px;font-weight:600}.profile-links a{color:#1565c0;text-decoration:none}.profile-links a:hover{text-decoration:underline}@media(max-width:650px){body{padding:16px 9px}.profile-card{grid-template-columns:1fr}.profile-sidebar{padding:28px 20px}.contact-details{max-width:320px;margin:auto}.profile-content{padding:26px 22px}}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: #edf2f7;
+  color: #263238;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.profile-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  width: min(100%, 920px);
+  min-height: 620px;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgb(20 50 80 / 13%);
+}
+.profile-sidebar {
+  padding: 38px 24px;
+  background: linear-gradient(160deg, #1565c0, #0d3f7a);
+  color: #fff;
+  text-align: center;
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 132px;
+  margin: 0 auto 20px;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #fff;
+  color: #1565c0;
+  font-size: 38px;
+  font-weight: 700;
+}
+.profile-sidebar h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 0.4px;
+}
+.profile-role {
+  margin: 8px 0 34px;
+  color: #dbeafe;
+}
+.contact-details {
+  padding-top: 18px;
+  border-top: 1px solid rgb(255 255 255 / 35%);
+  font-style: normal;
+  text-align: left;
+}
+.contact-details p {
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.contact-details a {
+  color: #fff;
+}
+.profile-content {
+  padding: 34px 42px;
+}
+.profile-content section {
+  margin-bottom: 24px;
+}
+.profile-content h2 {
+  margin: 0 0 12px;
+  padding-bottom: 7px;
+  border-bottom: 2px solid #1565c0;
+  color: #1565c0;
+  font-size: 20px;
+}
+.profile-content p {
+  margin: 8px 0;
+  line-height: 1.7;
+}
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 0;
+  list-style: none;
+}
+.skill-list li {
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: #e3f0ff;
+  color: #0d3f7a;
+  font-size: 14px;
+  font-weight: 600;
+}
+.profile-links a {
+  color: #1565c0;
+  text-decoration: none;
+}
+.profile-links a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 650px) {
+  body {
+    padding: 16px 9px;
+  }
+  .profile-card {
+    grid-template-columns: 1fr;
+  }
+  .profile-sidebar {
+    padding: 28px 20px;
+  }
+  .contact-details {
+    max-width: 320px;
+    margin: auto;
+  }
+  .profile-content {
+    padding: 26px 22px;
+  }
+}

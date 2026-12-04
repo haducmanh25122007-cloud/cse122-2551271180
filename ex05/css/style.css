@@ -1,1 +1,91 @@
-*{box-sizing:border-box}body{margin:0;padding:34px 16px;background:#fff;font-family:Arial,Helvetica,sans-serif;color:#333}.company{width:min(100%,900px);margin:auto}.company header h1{margin:0 0 24px;text-align:center;color:#c2185b;font-size:30px}.company-layout{display:grid;grid-template-columns:34% 1fr;gap:30px;align-items:start}.flower-photo{margin:12px 0}.flower-photo img{display:block;width:100%;max-width:280px;height:auto;margin:auto;border-radius:8px}.company-information section{margin-bottom:18px}.company-information h2{margin:0;padding:9px 12px;background:#ffc0cb;color:#8e1745;font-size:19px}.company-information ul{margin:10px 0 18px;padding-left:28px;line-height:1.8}.introduction-list{list-style-type:square}.contact-list{list-style-type:circle}.contact-list address{display:inline;font-style:normal}.company-information footer{margin-top:22px;text-align:center}.copyright{color:#00e;text-decoration:underline;font-weight:600}@media(max-width:600px){body{padding:22px 12px}.company header h1{font-size:25px}.company-layout{grid-template-columns:1fr;gap:8px}.flower-photo img{max-width:210px;max-height:180px;object-fit:contain}.company-information ul{line-height:1.65}}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 34px 16px;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+.company {
+  width: min(100%, 900px);
+  margin: auto;
+}
+.company header h1 {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #c2185b;
+  font-size: 30px;
+}
+.company-layout {
+  display: grid;
+  grid-template-columns: 34% 1fr;
+  gap: 30px;
+  align-items: start;
+}
+.flower-photo {
+  margin: 12px 0;
+}
+.flower-photo img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: auto;
+  border-radius: 8px;
+}
+.company-information section {
+  margin-bottom: 18px;
+}
+.company-information h2 {
+  margin: 0;
+  padding: 9px 12px;
+  background: #ffc0cb;
+  color: #8e1745;
+  font-size: 19px;
+}
+.company-information ul {
+  margin: 10px 0 18px;
+  padding-left: 28px;
+  line-height: 1.8;
+}
+.introduction-list {
+  list-style-type: square;
+}
+.contact-list {
+  list-style-type: circle;
+}
+.contact-list address {
+  display: inline;
+  font-style: normal;
+}
+.company-information footer {
+  margin-top: 22px;
+  text-align: center;
+}
+.copyright {
+  color: #00e;
+  text-decoration: underline;
+  font-weight: 600;
+}
+@media (max-width: 600px) {
+  body {
+    padding: 22px 12px;
+  }
+  .company header h1 {
+    font-size: 25px;
+  }
+  .company-layout {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .flower-photo img {
+    max-width: 210px;
+    max-height: 180px;
+    object-fit: contain;
+  }
+  .company-information ul {
+    line-height: 1.65;
+  }
+}

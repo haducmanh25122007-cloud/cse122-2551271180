@@ -1,1 +1,81 @@
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:34px 16px;background:linear-gradient(145deg,#7ec8e3,#0a5c8a);font-family:Arial,Helvetica,sans-serif;color:#12394b}.destination{width:min(100%,980px);margin:auto;padding:28px 34px 34px;background:rgb(255 255 255 / 94%);border:5px solid #0b5c83;border-radius:12px;box-shadow:0 10px 30px rgb(0 45 75 / 22%)}.destination h1{margin:0 0 20px;text-align:center;color:#0b3d5c;font-size:clamp(24px,3vw,32px)}.introduction{margin:0 0 22px;padding:18px 22px;background:#0b3d5c;color:#fff;border-radius:8px;font-style:italic;line-height:1.7;text-align:justify}.description{display:flow-root}.destination-photo{float:right;width:38%;max-width:340px;height:220px;object-fit:cover;margin:0 0 16px 24px;border-radius:8px}.description p{margin:0 0 18px;text-align:justify;line-height:1.8;font-size:17px}.description p::first-letter{color:#0b5c83;font-size:2.7em;font-weight:700;line-height:.9;float:left;padding-right:5px}@media(max-width:620px){body{padding:14px 9px}.destination{padding:20px 16px}.destination-photo{float:none;display:block;width:100%;height:auto;max-height:230px;margin:0 auto 18px}.description p{font-size:16px}}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 34px 16px;
+  background: linear-gradient(145deg, #7ec8e3, #0a5c8a);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #12394b;
+}
+.destination {
+  width: min(100%, 980px);
+  margin: auto;
+  padding: 28px 34px 34px;
+  background: rgb(255 255 255 / 94%);
+  border: 5px solid #0b5c83;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgb(0 45 75 / 22%);
+}
+.destination h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #0b3d5c;
+  font-size: clamp(24px, 3vw, 32px);
+}
+.introduction {
+  margin: 0 0 22px;
+  padding: 18px 22px;
+  background: #0b3d5c;
+  color: #fff;
+  border-radius: 8px;
+  font-style: italic;
+  line-height: 1.7;
+  text-align: justify;
+}
+.description {
+  display: flow-root;
+}
+.destination-photo {
+  float: right;
+  width: 38%;
+  max-width: 340px;
+  height: 220px;
+  object-fit: cover;
+  margin: 0 0 16px 24px;
+  border-radius: 8px;
+}
+.description p {
+  margin: 0 0 18px;
+  text-align: justify;
+  line-height: 1.8;
+  font-size: 17px;
+}
+.description p::first-letter {
+  color: #0b5c83;
+  font-size: 2.7em;
+  font-weight: 700;
+  line-height: 0.9;
+  float: left;
+  padding-right: 5px;
+}
+@media (max-width: 620px) {
+  body {
+    padding: 14px 9px;
+  }
+  .destination {
+    padding: 20px 16px;
+  }
+  .destination-photo {
+    float: none;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 230px;
+    margin: 0 auto 18px;
+  }
+  .description p {
+    font-size: 16px;
+  }
+}
