@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: #edf2f7;
+  color: #30343b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.profile-card {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 44px rgb(15 23 42 / 12%);
+}
+
+.profile-sidebar {
+  padding: 36px 26px;
+  background: linear-gradient(155deg, #1565c0, #0d3f7a);
+  color: #fff;
+  text-align: center;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #fff;
+  color: #1565c0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.4;
+}
+
+.profile-role {
+  margin: 0;
+  color: #e3f0ff;
+}
+
+.contact-details {
+  margin-top: 26px;
+  font-size: 14px;
+  font-style: normal;
+  text-align: left;
+}
+
+.contact-details p {
+  margin: 9px 0;
+}
+
+.contact-details a {
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+.profile-content {
+  min-width: 0;
+  padding: 30px 38px 38px;
+}
+
+section + section {
+  margin-top: 20px;
+}
+
+h2 {
+  margin: 0 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #e1eaf6;
+  color: #1565c0;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.profile-content p {
+  margin: 7px 0;
+}
+
+.section-note {
+  color: #526173;
+  font-size: 14px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: 3px 16px;
+  border-radius: 999px;
+  background: #e3f0ff;
+  color: #0d3f7a;
+}
+
+a {
+  color: #1565c0;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 4px;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+}
+
+@media (max-width: 680px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .profile-card {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    padding: 28px 24px;
+  }
+
+  .contact-details {
+    max-width: 310px;
+    margin: 20px auto 0;
+  }
+
+  .profile-content {
+    padding: 26px 22px;
+  }
+}

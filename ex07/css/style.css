@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 44px 22px; color: #333; background: #edf0f2; font-family: Arial, Helvetica, sans-serif; }
+.promotion { max-width: 1260px; margin: auto; background: #fff; box-shadow: 0 18px 32px rgb(0 0 0 / 12%); }
+h1 { margin: 0; padding: 20px 24px; background: #c8102e; color: #fff; font-size: clamp(23px, 2.6vw, 34px); line-height: 1.25; text-align: center; }
+.tagline { margin: 0; padding: 9px 18px; color: #c8102e; background: #fbe3e8; font-size: clamp(18px, 1.9vw, 25px); font-weight: 700; text-transform: uppercase; text-align: center; }
+.promotion-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 0; padding: 32px; font-size: clamp(17px, 1.65vw, 21px); line-height: 1.6; }
+.participation { grid-column: 2; grid-row: 1; padding-left: 32px; border-left: 1px solid #d6d6d6; }
+.participation::after { display: block; clear: both; content: ""; }
+.product { float: right; width: 47%; max-width: 265px; height: auto; margin: 0 0 20px 24px; }
+h2 { margin: 0 0 6px; color: #c8102e; font-size: 1.08em; line-height: 1.4; }
+h2::before { content: "□ "; font-size: .82em; }
+section + section { margin-top: 24px; }
+ul { margin: 8px 0 0; padding-left: 26px; }
+li { padding-left: 0; }
+.redemption { grid-column: 1; grid-row: 2; padding-bottom: 22px; }
+@media (max-width: 800px) {
+  body { padding: 20px 12px; }
+  .promotion-columns { grid-template-columns: 1fr; padding: 24px 20px; gap: 28px; }
+  .participation { grid-column: 1; grid-row: 1; padding: 0 0 24px; border-left: 0; border-bottom: 1px solid #d6d6d6; }
+  .redemption { grid-column: 1; grid-row: 2; padding-bottom: 0; }
+  .product { width: 37%; max-width: 190px; margin-left: 16px; }
+}
