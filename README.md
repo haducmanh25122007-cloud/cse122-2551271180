@@ -24,8 +24,3 @@ Sau đó mở `http://localhost:8000/ex03/` và thay số bài để xem các tr
 | 10 | Biểu mẫu liên hệ HTML5 | [ex10](ex10/index.html) |
 | 11 | Thư viện ảnh danh thắng Việt Nam | [ex11](ex11/index.html) |
 
-Các bài mới từ 03 đến 11 dùng HTML5, CSS ngoài tại `css/style.css`, đường dẫn tương đối và bố cục thích ứng với màn hình nhỏ. Ảnh minh họa lấy từ bộ tư liệu được cung cấp trong đề. Biểu mẫu bài 10 chỉ kiểm tra và hiển thị kết quả tại trình duyệt, không gửi dữ liệu lên máy chủ.
-
-## Video giải thích theo đề chung
-
-Tài liệu bài tập yêu cầu sinh viên tự quay video OBS từ 3–7 phút cho mỗi bài, có webcam và phần giải thích HTML/CSS, sau đó tải lên YouTube ở chế độ Không công khai. Repository này chứa mã nguồn; video cá nhân chưa được cung cấp.
