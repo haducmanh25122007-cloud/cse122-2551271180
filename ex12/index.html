@@ -3,23 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ứng dụng xem lịch tờ theo ngày, tháng và năm.">
-  <title>In lịch tờ theo ngày, tháng, năm</title>
+  <meta name="description" content="Bài 12 — Ứng dụng in lịch tờ theo ngày, tháng, năm và hiển thị lời chào theo buổi.">
+  <title>Bài 12 — In lịch tờ theo ngày, tháng, năm</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <main class="sheet" aria-label="Ứng dụng lịch tờ">
+  <main class="sheet" aria-labelledby="calendarAppTitle">
+    <header class="sr-only">
+      <h1 id="calendarAppTitle">In lịch tờ theo ngày, tháng, năm</h1>
+    </header>
+
     <section class="calendar-card" aria-label="Lịch theo ngày đã chọn" aria-live="polite" aria-atomic="true">
-      <p class="calendar-year" id="calendarYear"></p>
-      <p class="calendar-month" id="calendarMonth"></p>
-      <p class="calendar-day" id="calendarDay"></p>
-      <p class="calendar-weekday" id="calendarWeekday"></p>
+      <p class="calendar-year" id="calendarYear">2026</p>
+      <p class="calendar-month" id="calendarMonth">Tháng 12</p>
+      <p class="calendar-day" id="calendarDay">24</p>
+      <p class="calendar-weekday" id="calendarWeekday">Thứ năm</p>
     </section>
 
-    <p class="greeting" id="greeting"></p>
+    <p class="greeting" id="greeting" aria-live="polite">Chào buổi sáng!</p>
 
-    <form class="date-form" id="dateForm" novalidate>
+    <form class="date-form" id="dateForm" aria-label="Nhập ngày, tháng, năm để in lịch" novalidate>
       <div class="form-field">
         <label for="dayInput">Ngày</label>
         <input id="dayInput" name="day" type="number" min="1" max="31" step="1" value="24" inputmode="numeric" required>
