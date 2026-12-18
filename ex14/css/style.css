@@ -1,0 +1,131 @@
+:root {
+  color-scheme: light;
+  --color-banner-bg: #2e7d32;
+  --color-banner-text: #ffeb3b;
+  --color-heading: #1b5e20;
+  --color-image-border: #2e7d32;
+  --color-page-bg: #f8faf8;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-divider: #e5e7eb;
+  --color-card-border: #e5e7eb;
+  --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
+  --radius-image: 6px;
+  --radius-card: 10px;
+  --shadow-card: 0 2px 10px rgb(0 0 0 / 6%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+.page-header {
+  width: 100%;
+  padding: 22px 16px;
+  background-color: var(--color-banner-bg);
+  text-align: center;
+}
+
+.page-header h1 {
+  margin: 0;
+  color: var(--color-banner-text);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.container {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: 24px 24px 48px;
+}
+
+.lead {
+  margin: 0 0 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--color-divider);
+  color: var(--color-heading);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+.wonders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.wonder-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.wonder-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 10%);
+}
+
+.wonder-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--color-image-border);
+  border-radius: var(--radius-image) var(--radius-image) 0 0;
+}
+
+.wonder-body {
+  padding: 16px 18px 20px;
+}
+
+.wonder-body h2 {
+  margin: 0 0 8px;
+  color: var(--color-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.wonder-body p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--color-text);
+}
+
+@media (max-width: 960px) {
+  .wonders-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 18px 14px 36px;
+  }
+
+  .wonders-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .wonder-image {
+    height: 200px;
+  }
+}
