@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 13 — Đồng hồ số hiển thị giờ, phút, giây bằng ảnh động và lời chào theo buổi.">
+  <title>Bài 13 — Đồng hồ số</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="sr-only">
+    <h1 id="clockTitle">Đồng hồ số</h1>
+  </header>
+
+  <main class="clock-app" aria-labelledby="clockTitle">
+    <section class="clock-panel" aria-label="Đồng hồ số hiện tại">
+      <div class="clock-digits" id="clockDigits" role="timer" aria-live="off">
+        <img id="hourTens" class="digit-img" src="images/00.gif" alt="0" width="32" height="52">
+        <img id="hourOnes" class="digit-img" src="images/00.gif" alt="0" width="32" height="52">
+        <img class="colon-img" src="images/haicham.gif" alt=":" width="18" height="52">
+        <img id="minuteTens" class="digit-img" src="images/00.gif" alt="0" width="32" height="52">
+        <img id="minuteOnes" class="digit-img" src="images/00.gif" alt="0" width="32" height="52">
+        <img class="colon-img" src="images/haicham.gif" alt=":" width="18" height="52">
+        <img id="secondTens" class="digit-img" src="images/00.gif" alt="0" width="32" height="52">
+        <img id="secondOnes" class="digit-img" src="images/00.gif" alt="0" width="32" height="52">
+      </div>
+    </section>
+
+    <section class="greeting-panel" aria-label="Lời chào theo buổi" aria-live="polite">
+      <p class="greeting-text" id="greetingText">Chào buổi sáng</p>
+    </section>
+  </main>
+</body>
+</html>
