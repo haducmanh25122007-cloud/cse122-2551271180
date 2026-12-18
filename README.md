@@ -25,3 +25,9 @@ Sau đó mở `http://localhost:8000/ex03/` và thay số bài để xem các tr
 | 11 | Thư viện ảnh danh thắng Việt Nam | [ex11](ex11/index.html) |
 | 12 | In lịch tờ theo ngày, tháng, năm | [ex12](ex12/index.html) |
 
+## Ảnh chụp demo
+
+### Bài 12 — In lịch tờ theo ngày, tháng, năm
+
+![Demo Bài 12 — In lịch tờ theo ngày, tháng, năm](ex12/images/demo.png)
+
