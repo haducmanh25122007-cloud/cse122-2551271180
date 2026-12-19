@@ -40,6 +40,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 14 | 6 kỳ quan thiên nhiên Việt Nam | [ex14](ex14/index.html) |
 | 15 | Máy tính bỏ túi đơn giản | [ex15](ex15/index.html) |
 | 16 | Danh sách việc cần làm (To-do List) | [ex16](ex16/index.html) |
+| 17 | Kiểm tra biểu mẫu đăng ký bằng JavaScript | [ex17](ex17/index.html) |
 
 ## Ảnh chụp demo
 
@@ -64,6 +65,12 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 Ứng dụng quản lý công việc bằng JavaScript: hỗ trợ thêm việc mới (nút **Thêm** hoặc phím `Enter`), bật/tắt trạng thái hoàn thành (`done`), xoá từng mục và tự động cập nhật bộ đếm số việc chưa hoàn thành.
 
 ![Demo Bài 16 — Danh sách việc cần làm](ex16/images/demo.png)
+
+### Bài 17 — Kiểm tra biểu mẫu đăng ký bằng JavaScript (Form Validation)
+
+Biểu mẫu đăng ký tài khoản kiểm tra dữ liệu phía trình duyệt theo thời gian thực (`input`) và khi gửi (`submit`): kiểm tra Họ và tên (≥ 2 ký tự), Email bằng biểu thức chính quy, Mật khẩu (≥ 6 ký tự) và Xác nhận mật khẩu trùng khớp; phản hồi trực quan bằng viền xanh/đỏ và chặn gửi khi dữ liệu sai.
+
+![Demo Bài 17 — Kiểm tra biểu mẫu đăng ký bằng JavaScript](ex17/images/demo.png)
 
 ## Tác giả & Liên hệ
 
