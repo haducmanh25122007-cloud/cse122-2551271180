@@ -1,0 +1,12 @@
+{
+  "name": "cse122-2551271180",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn Lập trình Web cơ bản (CSE122) — MSV 2551271180",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "author": "haducmanh25122007-cloud (MSV: 2551271180)",
+  "license": "MIT"
+}

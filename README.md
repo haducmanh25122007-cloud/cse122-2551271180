@@ -1,14 +1,26 @@
-# CSE122 — Bài tập thực hành Web cơ bản
+# CSE122 — Bài tập thực hành Lập trình Web cơ bản
 
-Mã sinh viên: **2551271180**.
+## Mô tả
 
-Mỗi bài là một trang độc lập. Mở `index.html` trong thư mục tương ứng hoặc chạy máy chủ cục bộ tại gốc repository:
+Repository lưu trữ mã nguồn các bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** bằng HTML5, CSS3, JavaScript và Bootstrap 5. Mỗi bài được tổ chức độc lập trong thư mục `exXX/` theo chuẩn nộp bài của môn học.
+
+## Cài đặt & Chạy
+
+Không cần cài đặt thư viện ngoài hay bước biên dịch. Chạy máy chủ cục bộ tại thư mục gốc repository bằng một trong hai lệnh sau:
 
 ```sh
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex03/` và thay số bài để xem các trang khác. Không cần bước biên dịch hay cài thư viện ngoài.
+hoặc dùng script trong `package.json`:
+
+```sh
+npm start
+```
+
+## Cách sử dụng
+
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex15/` (thay `ex15` bằng số bài tương ứng `ex01`–`ex15` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -26,6 +38,7 @@ Sau đó mở `http://localhost:8000/ex03/` và thay số bài để xem các tr
 | 12 | In lịch tờ theo ngày, tháng, năm | [ex12](ex12/index.html) |
 | 13 | Đồng hồ số | [ex13](ex13/index.html) |
 | 14 | 6 kỳ quan thiên nhiên Việt Nam | [ex14](ex14/index.html) |
+| 15 | Máy tính bỏ túi đơn giản | [ex15](ex15/index.html) |
 
 ## Ảnh chụp demo
 
@@ -41,3 +54,12 @@ Sau đó mở `http://localhost:8000/ex03/` và thay số bài để xem các tr
 
 ![Demo Bài 14 — 6 kỳ quan thiên nhiên Việt Nam](ex14/images/demo.png)
 
+### Bài 15 — Máy tính bỏ túi đơn giản
+
+![Demo Bài 15 — Máy tính bỏ túi đơn giản](ex15/images/demo.png)
+
+## Tác giả & Liên hệ
+
+- **Mã sinh viên:** `2551271180`
+- **GitHub:** [haducmanh25122007-cloud](https://github.com/haducmanh25122007-cloud/cse122-2551271180)
+- **Email:** `haducmanh25122007@gmail.com`
