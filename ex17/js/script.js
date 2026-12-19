@@ -68,3 +68,55 @@ const validateConfirmPassword = () => {
   }
   return setFieldFeedback(confirmPasswordInput, confirmPasswordFeedback, true);
 };
+
+const fieldChecks = [
+  { input: fullNameInput, validate: validateFullName },
+  { input: emailInput, validate: validateEmail },
+  { input: passwordInput, validate: validatePassword },
+  { input: confirmPasswordInput, validate: validateConfirmPassword },
+];
+
+const hideFormStatus = () => {
+  formStatus.hidden = true;
+  formStatus.textContent = "";
+  formStatus.classList.remove("ok", "loi");
+};
+
+const showFormStatus = (isValid, message) => {
+  formStatus.hidden = false;
+  formStatus.textContent = message;
+  formStatus.classList.toggle("ok", isValid);
+  formStatus.classList.toggle("loi", !isValid);
+};
+
+fieldChecks.forEach(({ input, validate }) => {
+  input.addEventListener("input", () => {
+    hideFormStatus();
+    validate();
+    if (input === passwordInput && confirmPasswordInput.value.length > 0) {
+      validateConfirmPassword();
+    }
+  });
+});
+
+registerForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const results = fieldChecks.map(({ input, validate }) => ({
+    input,
+    valid: validate(),
+  }));
+
+  const isAllValid = results.every((item) => item.valid);
+
+  if (!isAllValid) {
+    const firstInvalid = results.find((item) => !item.valid);
+    if (firstInvalid) {
+      firstInvalid.input.focus();
+    }
+    showFormStatus(false, "✗ Vui lòng kiểm tra lại các trường thông tin chưa hợp lệ.");
+    return;
+  }
+
+  showFormStatus(true, "✓ Đăng ký tài khoản thành công! Tất cả dữ liệu đều hợp lệ.");
+});
