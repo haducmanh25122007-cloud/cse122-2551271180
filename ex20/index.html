@@ -8,5 +8,17 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <header class="sr-only">
+    <h1 id="filterLabTitle">Hiệu ứng ảnh với CSS Filter</h1>
+  </header>
+
+  <svg class="svg-filters" aria-hidden="true" width="0" height="0">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="turbulence" baseFrequency="0.03 0.08" numOctaves="2" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
 </body>
 </html>
