@@ -8,42 +8,44 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="toi">
-  <header class="thanh-dau">
-    <h1 id="themeTitle">Chế độ Tối / Sáng</h1>
-    <button
-      type="button"
-      class="cong-gat"
-      id="themeToggle"
-      role="switch"
-      aria-checked="true"
-      aria-label="Chuyển đổi chế độ Sáng và Tối"
-      title="Bật hoặc tắt chế độ Tối"
-    >
-      <span class="nut-tron" aria-hidden="true"></span>
-    </button>
-  </header>
+  <div class="khung-trang">
+    <header class="thanh-dau">
+      <h1 id="themeTitle">Chế độ Tối / Sáng</h1>
+      <button
+        type="button"
+        class="cong-gat"
+        id="themeToggle"
+        role="switch"
+        aria-checked="true"
+        aria-label="Chuyển đổi chế độ Sáng và Tối"
+        title="Bật hoặc tắt chế độ Tối"
+      >
+        <span class="nut-tron" aria-hidden="true"></span>
+      </button>
+    </header>
 
-  <main class="noi-dung" aria-labelledby="themeTitle">
-    <section class="danh-sach-the" aria-label="Các tính năng chế độ Sáng và Tối">
-      <article class="the-thong-tin">
-        <h2>Biến CSS (CSS Variables)</h2>
-        <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
-      </article>
+    <main class="noi-dung" aria-labelledby="themeTitle">
+      <section class="danh-sach-the" aria-label="Các tính năng chế độ Sáng và Tối">
+        <article class="the-thong-tin">
+          <h2>Biến CSS (CSS Variables)</h2>
+          <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+        </article>
 
-      <article class="the-thong-tin">
-        <h2>Chuyển đổi bằng JavaScript</h2>
-        <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
-      </article>
+        <article class="the-thong-tin">
+          <h2>Chuyển đổi bằng JavaScript</h2>
+          <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+        </article>
 
-      <article class="the-thong-tin">
-        <h2>Chuyển màu mượt</h2>
-        <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
-      </article>
-    </section>
-  </main>
+        <article class="the-thong-tin">
+          <h2>Chuyển màu mượt</h2>
+          <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+        </article>
+      </section>
+    </main>
 
-  <footer class="chan-trang">
-    <p id="themeStatus" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
-  </footer>
+    <footer class="chan-trang">
+      <p id="themeStatus" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
+    </footer>
+  </div>
 </body>
 </html>
