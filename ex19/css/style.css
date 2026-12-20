@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --color-page-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-title-gold: #c9a227;
+  --color-border-orange: #e07b00;
+  --color-highlight-red: #c62828;
+  --color-shadow: rgba(0, 0, 0, 0.16);
+}
