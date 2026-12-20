@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light dark;
+  --color-page-bg: #f8fafc;
+  --color-banner-bg: #c62828;
+  --color-menu-start: #c62828;
+  --color-menu-end: #8e0000;
+  --color-submenu-bg: #ffe082;
+  --color-submenu-text: #4e342e;
+  --color-surface: #ffffff;
+  --color-border: #e0e0e0;
+  --color-text: #1f2937;
+  --color-white: #ffffff;
+}
