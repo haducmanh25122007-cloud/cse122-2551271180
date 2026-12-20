@@ -1,0 +1,14 @@
+:root {
+  color-scheme: dark light;
+  --color-page-bg: #0e1217;
+  --color-frame-bg: #1c2226;
+  --color-btn-bg: #232b30;
+  --color-btn-hover: #2f3a42;
+  --color-btn-border: #334155;
+  --color-btn-active: #0d6efd;
+  --color-text: #e2e8f0;
+  --color-white: #ffffff;
+  --color-gold-start: #fde68a;
+  --color-gold-mid: #f59e0b;
+  --color-gold-end: #b45309;
+}
