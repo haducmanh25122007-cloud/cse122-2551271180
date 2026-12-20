@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --color-page-bg: #fffef9;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-accent-orange: #e65100;
+  --color-accent-green: #2e7d32;
+  --color-aside-bg: #f4fbf4;
+  --color-border-subtle: #e5e7eb;
+}
