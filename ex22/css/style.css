@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light dark;
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --chu-phu: #475569;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+  --nut-gat-nen: #cbd5e1;
+  --nut-tron: #ffffff;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --chu-phu: #94a3b8;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+  --nut-gat-nen: #2563eb;
+  --nut-tron: #ffffff;
+}
