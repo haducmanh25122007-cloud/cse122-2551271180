@@ -150,3 +150,15 @@ body.toi .nut-tron {
   font-size: 0.92rem;
   font-weight: 500;
 }
+
+.the-thong-tin {
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+body.toi .the-thong-tin {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
+.cong-gat {
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.22);
+}
