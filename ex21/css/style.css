@@ -198,3 +198,23 @@ body {
 .khung-noi-dung {
   flex: 1;
 }
+
+.hop-menu-con a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cot-qc img {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.cot-qc img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.menu-doc a:focus-visible,
+.hop-menu-con a:focus-visible {
+  outline: 3px solid var(--color-submenu-bg);
+  outline-offset: -3px;
+}
