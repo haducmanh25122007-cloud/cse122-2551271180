@@ -174,3 +174,19 @@ a:focus-visible {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px 18px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .cot-anh img {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
