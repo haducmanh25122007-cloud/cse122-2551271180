@@ -147,3 +147,17 @@ body {
     gap: 14px;
   }
 }
+
+@media (max-width: 520px) {
+  body {
+    padding: 18px 14px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+
+  .o-anh img {
+    height: 200px;
+  }
+}
