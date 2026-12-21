@@ -262,3 +262,20 @@ body {
     flex-wrap: wrap;
   }
 }
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+.banner,
+.menu-doc,
+.noi-dung-chinh,
+.cot-qc {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
