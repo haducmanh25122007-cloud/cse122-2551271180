@@ -138,3 +138,16 @@ body {
   margin-bottom: 6px;
   break-inside: avoid;
 }
+
+.article-body {
+  padding-bottom: 4px;
+}
+
+.cot-chu p:last-child {
+  margin-bottom: 0;
+}
+
+.article-footer a {
+  color: var(--color-accent-green);
+  text-underline-offset: 3px;
+}
