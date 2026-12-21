@@ -160,3 +160,18 @@ a:focus-visible {
     margin: 0 auto;
   }
 }
+
+@media (max-width: 560px) {
+  body {
+    padding: 18px 14px;
+    font-size: 15px;
+  }
+
+  .place-header h1 {
+    font-size: 22px;
+  }
+
+  .content-box {
+    padding: 16px 16px;
+  }
+}
