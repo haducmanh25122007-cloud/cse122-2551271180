@@ -239,3 +239,26 @@ body {
     max-width: 180px;
   }
 }
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px;
+  }
+
+  .portal-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .noi-dung-chinh {
+    padding: 16px;
+  }
+
+  .cot-qc {
+    flex-wrap: wrap;
+  }
+}
