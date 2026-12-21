@@ -235,3 +235,17 @@ body {
     transform: none;
   }
 }
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .plan {
+    padding: 22px 18px;
+  }
+
+  .plan-price strong {
+    font-size: 2rem;
+  }
+}
