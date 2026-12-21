@@ -103,3 +103,12 @@ body {
   background-clip: text;
   color: transparent;
 }
+
+.anh-hoa {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  border-radius: 10px;
+  filter: grayscale(1);
+  transition: filter 280ms ease, transform 280ms ease, opacity 280ms ease;
+}
