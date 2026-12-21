@@ -195,3 +195,22 @@ body.toi .the-thong-tin {
     padding: 18px 18px;
   }
 }
+
+@media (max-width: 560px) {
+  body {
+    padding: 18px 14px;
+  }
+
+  .thanh-dau {
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+  }
+
+  .the-thong-tin {
+    padding: 16px 14px;
+  }
+
+  .the-thong-tin h2 {
+    font-size: 1.05rem;
+  }
+}
