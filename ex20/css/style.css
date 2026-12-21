@@ -227,4 +227,13 @@ img {
     --color-btn-border: #3b4a59;
     --color-text: #f1f5f9;
   }
+
+  .khung-anh {
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.65);
+  }
+
+  .nut-hieu-ung.active {
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.35);
+  }
 }
