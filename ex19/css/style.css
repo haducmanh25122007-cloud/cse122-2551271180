@@ -107,3 +107,12 @@ body {
   border-radius: var(--radius-box);
   background-color: var(--color-surface);
 }
+
+.place-footer a {
+  color: var(--color-border-orange);
+  text-underline-offset: 3px;
+}
+
+.place-media {
+  align-self: stretch;
+}
