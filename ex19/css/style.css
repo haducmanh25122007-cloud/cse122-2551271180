@@ -139,3 +139,24 @@ a:focus-visible {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px 18px;
+  }
+
+  .place-header {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .place-main {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .place-media img {
+    max-width: 440px;
+    margin: 0 auto;
+  }
+}
