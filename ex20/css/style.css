@@ -145,3 +145,11 @@ body {
 .anh-hoa.fx-wave { filter: url("#song"); }
 .anh-hoa.fx-mask { filter: sepia(1) hue-rotate(190deg) saturate(2.2); }
 .anh-hoa.fx-alpha { filter: opacity(0.45); }
+
+.khung-anh {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.thanh-nut {
+  max-width: 720px;
+}
