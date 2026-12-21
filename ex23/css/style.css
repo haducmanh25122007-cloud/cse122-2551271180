@@ -9,4 +9,29 @@
   --color-overlay-end: rgba(0, 0, 0, 0.78);
   --color-focus: #2563eb;
   --color-shadow: rgba(15, 23, 42, 0.14);
+  --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
+  --radius-card: 12px;
+  --gap-grid: 16px;
+  --img-height: 180px;
+  --transition-zoom: 0.4s ease;
+  --shadow-card: 0 8px 22px var(--color-shadow);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
