@@ -25,3 +25,30 @@
 *::after {
   box-sizing: border-box;
 }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: var(--space-md);
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+.portal-layout {
+  width: min(100%, 1140px);
+  min-height: 540px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: var(--menu-width) 1fr var(--ads-width);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-portal);
+}
