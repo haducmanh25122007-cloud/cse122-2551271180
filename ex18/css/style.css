@@ -224,3 +224,15 @@ img {
   min-width: 0;
   overflow-wrap: break-word;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #111827;
+    --color-surface: #1f2937;
+    --color-text: #f3f4f6;
+    --color-accent-orange: #fb923c;
+    --color-accent-green: #4ade80;
+    --color-aside-bg: #14261c;
+    --color-border-subtle: #374151;
+  }
+}
