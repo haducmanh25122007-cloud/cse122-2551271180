@@ -226,3 +226,13 @@ body {
   min-width: 0;
   overflow-wrap: break-word;
 }
+
+@media (prefers-color-scheme: dark) {
+  body.toi {
+    color-scheme: dark;
+  }
+
+  body:not(.toi) {
+    color-scheme: light;
+  }
+}
