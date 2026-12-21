@@ -151,3 +151,26 @@ body {
   color: var(--color-accent-green);
   text-underline-offset: 3px;
 }
+
+.cot-anh img {
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+.cot-anh img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.huong-vi li {
+  transition: color 180ms ease;
+}
+
+.huong-vi li:hover {
+  color: var(--color-accent-green);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-accent-orange);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
