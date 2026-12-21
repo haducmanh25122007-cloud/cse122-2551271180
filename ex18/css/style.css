@@ -7,4 +7,31 @@
   --color-accent-green: #2e7d32;
   --color-aside-bg: #f4fbf4;
   --color-border-subtle: #e5e7eb;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
+  --space-sm: 12px;
+  --space-md: 24px;
+  --space-lg: 36px;
+  --radius-img: 8px;
+  --radius-aside: 10px;
+  --shadow-soft: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
