@@ -153,3 +153,22 @@ body {
 .thanh-nut {
   max-width: 720px;
 }
+
+.nut-hieu-ung:hover {
+  background-color: var(--color-btn-hover);
+  border-color: var(--color-btn-active);
+  transform: translateY(-1px);
+}
+
+.nut-hieu-ung.active:hover {
+  background-color: var(--color-btn-active);
+}
+
+.nut-hieu-ung:active {
+  transform: translateY(0);
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 3px solid var(--color-gold-mid);
+  outline-offset: 2px;
+}
