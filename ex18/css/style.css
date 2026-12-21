@@ -71,3 +71,10 @@ body {
   font-size: 0.6em;
   font-weight: 400;
 }
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-md);
+  align-items: start;
+}
