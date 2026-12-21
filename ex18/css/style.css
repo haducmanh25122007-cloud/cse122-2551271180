@@ -235,4 +235,12 @@ img {
     --color-aside-bg: #14261c;
     --color-border-subtle: #374151;
   }
+
+  .cot-anh img {
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+  }
+
+  .huong-vi {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  }
 }
