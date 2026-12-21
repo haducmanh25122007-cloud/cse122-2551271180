@@ -182,3 +182,13 @@ body {
   background-color: var(--color-hot);
   color: var(--color-white);
 }
+
+.pricing-page {
+  padding-top: 12px;
+  padding-bottom: 16px;
+}
+
+.pricing-footer a {
+  color: var(--color-hot);
+  text-underline-offset: 3px;
+}
