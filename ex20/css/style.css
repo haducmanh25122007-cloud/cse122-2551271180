@@ -172,3 +172,18 @@ body {
   outline: 3px solid var(--color-gold-mid);
   outline-offset: 2px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px 16px;
+  }
+
+  .khung-anh {
+    width: min(100%, 400px);
+    padding: 22px 18px;
+  }
+
+  .thanh-nut {
+    gap: 8px;
+  }
+}
