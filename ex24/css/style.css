@@ -39,3 +39,20 @@
   white-space: nowrap;
   border: 0;
 }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 20px;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+.pricing-header,
+.pricing-page {
+  width: min(100%, 1020px);
+  margin: 0 auto;
+}
