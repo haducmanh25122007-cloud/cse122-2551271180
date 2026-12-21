@@ -78,3 +78,22 @@ body {
   gap: var(--space-md);
   align-items: start;
 }
+
+.cot-bai p {
+  margin: 0 0 14px;
+  text-align: justify;
+  line-height: 1.75;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  margin: 4px 10px 0 0;
+  color: var(--color-accent-orange);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+}
+
+.cot-bai strong {
+  color: var(--color-accent-orange);
+}
