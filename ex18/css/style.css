@@ -209,3 +209,18 @@ a:focus-visible {
     columns: 1;
   }
 }
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+.cot-chu,
+.huong-vi {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
