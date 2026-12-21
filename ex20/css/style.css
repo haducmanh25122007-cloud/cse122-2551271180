@@ -217,3 +217,14 @@ img {
   min-width: 0;
   max-width: 100%;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0b0f14;
+    --color-frame-bg: #182026;
+    --color-btn-bg: #1f2933;
+    --color-btn-hover: #2d3a45;
+    --color-btn-border: #3b4a59;
+    --color-text: #f1f5f9;
+  }
+}
