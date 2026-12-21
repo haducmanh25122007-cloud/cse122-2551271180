@@ -8,6 +8,12 @@
   --nhan: #2563eb;
   --nut-gat-nen: #cbd5e1;
   --nut-tron: #ffffff;
+  --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
+  --font-mono: "Consolas", "Courier New", monospace;
+  --radius-the: 10px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --transition-theme: 260ms ease;
 }
 
 body.toi {
@@ -19,4 +25,10 @@ body.toi {
   --nhan: #60a5fa;
   --nut-gat-nen: #2563eb;
   --nut-tron: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
