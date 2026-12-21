@@ -34,3 +34,20 @@
   white-space: nowrap;
   border: 0;
 }
+
+body {
+  min-width: 320px;
+  margin: 0;
+  padding: var(--space-lg) var(--space-md);
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.place-header,
+.place-main {
+  width: min(100%, 920px);
+  margin: 0 auto;
+}
