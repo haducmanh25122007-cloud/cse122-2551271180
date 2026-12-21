@@ -93,3 +93,20 @@ body {
 body.toi .nut-tron {
   transform: translateX(32px);
 }
+
+.danh-sach-the {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.the-thong-tin {
+  padding: 20px 22px;
+  border: 1px solid var(--vien);
+  border-radius: var(--radius-the);
+  background-color: var(--the);
+  transition:
+    background-color var(--transition-theme),
+    border-color var(--transition-theme),
+    color var(--transition-theme);
+}
