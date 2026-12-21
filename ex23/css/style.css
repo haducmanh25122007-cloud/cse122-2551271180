@@ -186,4 +186,9 @@ img {
     --color-focus: #60a5fa;
     --color-shadow: rgba(0, 0, 0, 0.45);
   }
+
+  .o-anh {
+    outline: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+  }
 }
