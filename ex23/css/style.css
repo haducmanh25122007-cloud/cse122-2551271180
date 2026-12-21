@@ -136,3 +136,14 @@ body {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px 16px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
