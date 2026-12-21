@@ -161,3 +161,18 @@ body {
     height: 200px;
   }
 }
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+.o-anh,
+.lop-phu {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
