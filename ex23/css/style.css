@@ -52,3 +52,22 @@ body {
   width: min(100%, 1020px);
   margin: 0 auto;
 }
+
+.gallery-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.gallery-header h1 {
+  margin: 0 0 8px;
+  color: var(--color-text);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.gallery-subtitle {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.98rem;
+}
