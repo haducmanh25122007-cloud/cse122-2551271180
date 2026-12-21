@@ -71,3 +71,9 @@ body {
   color: var(--color-muted);
   font-size: 0.98rem;
 }
+
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-grid);
+}
