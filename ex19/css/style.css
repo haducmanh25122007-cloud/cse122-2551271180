@@ -100,3 +100,10 @@ body {
   box-shadow: var(--shadow-img);
   object-fit: cover;
 }
+
+.content-box {
+  padding: 20px 22px;
+  border: 2px dashed var(--color-border-orange);
+  border-radius: var(--radius-box);
+  background-color: var(--color-surface);
+}
