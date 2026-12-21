@@ -72,3 +72,18 @@ body {
   gap: var(--space-md);
   align-items: start;
 }
+
+.content-box p {
+  margin: 0 0 14px;
+  text-align: justify;
+  line-height: 1.75;
+}
+
+.content-box p:last-child {
+  margin-bottom: 0;
+}
+
+.nhan-manh {
+  color: var(--color-highlight-red);
+  font-weight: 700;
+}
