@@ -185,3 +185,16 @@ body {
   border-radius: var(--radius-sm);
   background-color: var(--color-surface);
 }
+
+.portal-layout {
+  border: 1px solid var(--color-border);
+}
+
+.noi-dung-chinh {
+  display: flex;
+  flex-direction: column;
+}
+
+.khung-noi-dung {
+  flex: 1;
+}
