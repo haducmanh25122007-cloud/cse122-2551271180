@@ -116,3 +116,26 @@ body {
 .place-media {
   align-self: stretch;
 }
+
+.place-media img {
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+.place-media img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+}
+
+.content-box {
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.content-box:hover {
+  box-shadow: 0 6px 18px rgba(224, 123, 0, 0.12);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-border-orange);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
