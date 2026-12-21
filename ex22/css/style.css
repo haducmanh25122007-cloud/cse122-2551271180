@@ -214,3 +214,15 @@ body.toi .the-thong-tin {
     font-size: 1.05rem;
   }
 }
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.khung-trang,
+.the-thong-tin,
+.the-thong-tin code {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
