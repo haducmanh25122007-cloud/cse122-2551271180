@@ -185,3 +185,13 @@ body.toi .the-thong-tin {
   outline: 3px solid var(--nhan);
   outline-offset: 3px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px 16px;
+  }
+
+  .the-thong-tin {
+    padding: 18px 18px;
+  }
+}
