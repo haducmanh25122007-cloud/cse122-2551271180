@@ -176,3 +176,14 @@ img {
   min-width: 0;
   overflow-wrap: break-word;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-text: #f1f5f9;
+    --color-muted: #94a3b8;
+    --color-focus: #60a5fa;
+    --color-shadow: rgba(0, 0, 0, 0.45);
+  }
+}
