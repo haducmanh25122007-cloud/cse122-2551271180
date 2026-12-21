@@ -260,3 +260,18 @@ body {
   min-width: 0;
   overflow-wrap: break-word;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-border: #334155;
+    --color-text: #f1f5f9;
+    --color-muted: #94a3b8;
+    --color-badge-bg: #312e81;
+    --color-badge-text: #c7d2fe;
+    --color-btn-bg: #334155;
+    --color-btn-hover: #475569;
+    --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.35);
+  }
+}
