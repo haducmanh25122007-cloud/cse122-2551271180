@@ -172,3 +172,16 @@ body.toi .the-thong-tin {
 .noi-dung {
   margin-bottom: 6px;
 }
+
+.the-thong-tin:hover {
+  border-color: var(--nhan);
+}
+
+.cong-gat:hover {
+  filter: brightness(1.06);
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 3px;
+}
