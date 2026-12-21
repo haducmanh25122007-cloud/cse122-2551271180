@@ -52,3 +52,30 @@ body {
   overflow: hidden;
   box-shadow: var(--shadow-portal);
 }
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 22px;
+  background-color: var(--color-banner-bg);
+  background-image: linear-gradient(rgba(198, 40, 40, 0.86), rgba(142, 0, 0, 0.86)), url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--color-white);
+}
+
+.banner-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
