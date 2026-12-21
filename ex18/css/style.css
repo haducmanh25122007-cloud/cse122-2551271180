@@ -110,3 +110,31 @@ body {
   box-shadow: var(--shadow-soft);
   object-fit: cover;
 }
+
+.huong-vi {
+  margin-top: var(--space-md);
+  padding: 20px 24px;
+  border: 2px solid var(--color-accent-green);
+  border-radius: var(--radius-aside);
+  background-color: var(--color-aside-bg);
+}
+
+.huong-vi h2 {
+  margin: 0 0 12px;
+  color: var(--color-accent-green);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.huong-vi ul {
+  margin: 0;
+  padding-left: 22px;
+  columns: 2;
+  column-gap: 28px;
+  list-style-image: url("../images/icon_list_c.gif");
+}
+
+.huong-vi li {
+  margin-bottom: 6px;
+  break-inside: avoid;
+}
