@@ -135,3 +135,18 @@ body.toi .nut-tron {
   font-family: var(--font-mono);
   font-size: 0.88em;
 }
+
+.chan-trang {
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--vien);
+  text-align: center;
+  transition: border-color var(--transition-theme);
+}
+
+#themeStatus {
+  margin: 0;
+  color: var(--chu-phu);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
