@@ -112,3 +112,36 @@ body {
   filter: grayscale(1);
   transition: filter 280ms ease, transform 280ms ease, opacity 280ms ease;
 }
+
+.nut-hieu-ung {
+  padding: 8px 14px;
+  border: 1px solid var(--color-btn-border);
+  border-radius: var(--radius-btn);
+  background-color: var(--color-btn-bg);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.nut-hieu-ung.active {
+  border-color: var(--color-btn-active);
+  background-color: var(--color-btn-active);
+  color: var(--color-white);
+}
+
+.anh-hoa.fx-gray { filter: grayscale(1); }
+.anh-hoa.fx-xray { filter: grayscale(1) invert(1) contrast(1.2); }
+.anh-hoa.fx-invert { filter: invert(1); }
+.anh-hoa.fx-fliph { filter: none; transform: scaleX(-1); }
+.anh-hoa.fx-flipv { filter: none; transform: scaleY(-1); }
+.anh-hoa.fx-glow { filter: drop-shadow(0 0 14px #f59e0b) brightness(1.15); }
+.anh-hoa.fx-shadow { filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75)); }
+.anh-hoa.fx-bold-shadow { filter: drop-shadow(10px 10px 4px rgba(0, 0, 0, 0.92)) contrast(1.15); }
+.anh-hoa.fx-drop-shadow { filter: drop-shadow(8px 10px 14px rgba(13, 110, 253, 0.65)); }
+.anh-hoa.fx-blur { filter: blur(4px); }
+.anh-hoa.fx-wave { filter: url("#song"); }
+.anh-hoa.fx-mask { filter: sepia(1) hue-rotate(190deg) saturate(2.2); }
+.anh-hoa.fx-alpha { filter: opacity(0.45); }
