@@ -32,3 +32,20 @@ body.toi {
 *::after {
   box-sizing: border-box;
 }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 36px 20px;
+  background-color: var(--nen);
+  color: var(--chu);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  transition: background-color var(--transition-theme), color var(--transition-theme);
+}
+
+.khung-trang {
+  width: min(100%, 820px);
+  margin: 0 auto;
+}
