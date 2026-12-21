@@ -79,6 +79,10 @@ body {
 }
 
 .lop-phu {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 14px 12px;
+  background: linear-gradient(var(--color-overlay-start), var(--color-overlay-end));
   color: var(--color-caption-text);
   font-size: 1rem;
   font-weight: 700;
