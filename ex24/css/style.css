@@ -75,3 +75,10 @@ body {
   color: var(--color-muted);
   font-size: 0.98rem;
 }
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
