@@ -155,3 +155,33 @@ body {
   border: 1px solid var(--color-border);
   background-color: var(--color-surface);
 }
+
+.hop-menu-con {
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-submenu-bg);
+}
+
+.hop-menu-con ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.hop-menu-con a {
+  color: var(--color-submenu-text);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.khung-noi-dung {
+  padding: 20px 22px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+}
