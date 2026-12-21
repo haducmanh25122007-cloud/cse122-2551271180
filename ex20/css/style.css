@@ -202,3 +202,18 @@ body {
     font-size: 0.84rem;
   }
 }
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+.filter-lab,
+.khung-anh {
+  min-width: 0;
+  max-width: 100%;
+}
