@@ -210,3 +210,17 @@ img {
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .place-media img:hover {
+    transform: none;
+  }
+}
