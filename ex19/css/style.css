@@ -201,4 +201,12 @@ img {
     --color-highlight-red: #f87171;
     --color-shadow: rgba(0, 0, 0, 0.48);
   }
+
+  .place-header h1 {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  }
+
+  .content-box {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  }
 }
