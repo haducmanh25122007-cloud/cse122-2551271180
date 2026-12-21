@@ -87,3 +87,16 @@ body {
   color: var(--color-highlight-red);
   font-weight: 700;
 }
+
+.place-media {
+  margin: 0;
+}
+
+.place-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-box);
+  box-shadow: var(--shadow-img);
+  object-fit: cover;
+}
