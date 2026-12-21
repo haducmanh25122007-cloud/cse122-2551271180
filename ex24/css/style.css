@@ -219,3 +219,19 @@ body {
   outline: 3px solid var(--color-hot);
   outline-offset: 3px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 28px 16px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
