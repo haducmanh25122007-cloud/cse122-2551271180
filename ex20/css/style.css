@@ -81,3 +81,11 @@ body {
   gap: 16px;
   text-align: center;
 }
+
+.thanh-nut {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
