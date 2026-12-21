@@ -97,3 +97,16 @@ body {
 .cot-bai strong {
   color: var(--color-accent-orange);
 }
+
+.cot-anh {
+  margin: 0;
+}
+
+.cot-anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-img);
+  box-shadow: var(--shadow-soft);
+  object-fit: cover;
+}
