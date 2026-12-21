@@ -120,3 +120,19 @@ body {
   color: var(--color-focus);
   text-underline-offset: 3px;
 }
+
+.o-anh:hover img,
+.o-anh:focus-visible img {
+  transform: scale(1.12);
+}
+
+.o-anh:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.gallery-footer a:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
