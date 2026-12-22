@@ -98,6 +98,7 @@ body {
   display: block;
   width: 100%;
   height: auto;
+  border: 1px solid rgba(201, 162, 39, 0.3);
   border-radius: var(--radius-box);
   box-shadow: var(--shadow-img);
   object-fit: cover;
