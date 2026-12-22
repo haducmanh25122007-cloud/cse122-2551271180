@@ -6,11 +6,11 @@
   --the: #f1f5f9;
   --vien: #e2e8f0;
   --nhan: #2563eb;
-  --nut-gat-nen: #cbd5e1;
-  --nut-tron: #ffffff;
+  --switch-track: #cbd5e1;
+  --switch-knob: #ffffff;
   --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
   --font-mono: "Consolas", "Courier New", monospace;
-  --radius-the: 10px;
+  --radius-card: 10px;
   --space-sm: 12px;
   --space-md: 20px;
   --transition-theme: 260ms ease;
@@ -23,8 +23,8 @@ body.toi {
   --the: #1e293b;
   --vien: #334155;
   --nhan: #60a5fa;
-  --nut-gat-nen: #60a5fa;
-  --nut-tron: #ffffff;
+  --switch-track: #60a5fa;
+  --switch-knob: #ffffff;
 }
 
 *,
@@ -35,6 +35,7 @@ body.toi {
 
 html,
 body {
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -42,7 +43,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  padding: 36px 20px;
+  padding: 36px var(--space-md);
   background-color: var(--nen);
   color: var(--chu);
   font-family: var(--font-sans);
@@ -50,13 +51,13 @@ body {
   transition: background-color var(--transition-theme), color var(--transition-theme);
 }
 
-.khung-trang {
+.theme-container {
   width: min(100%, 820px);
   min-width: 0;
   margin: 0 auto;
 }
 
-.thanh-dau {
+.theme-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -67,67 +68,67 @@ body {
   transition: border-color var(--transition-theme);
 }
 
-.thanh-dau h1 {
+.theme-header h1 {
   margin: 0;
   color: var(--chu);
   font-size: clamp(1.4rem, 2.5vw, 1.85rem);
   font-weight: 700;
 }
 
-.cong-gat {
+.theme-switch {
   position: relative;
   width: 64px;
   height: 32px;
   padding: 0;
   border: 0;
   border-radius: 999px;
-  background-color: var(--nut-gat-nen);
+  background-color: var(--switch-track);
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.22);
   cursor: pointer;
   flex-shrink: 0;
   transition: background-color var(--transition-theme), filter 160ms ease;
 }
 
-.cong-gat:hover {
+.theme-switch:hover {
   filter: brightness(1.06);
 }
 
-.cong-gat:focus-visible {
+.theme-switch:focus-visible {
   outline: 3px solid var(--nhan);
   outline-offset: 3px;
 }
 
-.nut-tron {
+.theme-knob {
   position: absolute;
   top: 4px;
   left: 4px;
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background-color: var(--nut-tron);
+  background-color: var(--switch-knob);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
   transition: transform var(--transition-theme);
 }
 
-body.toi .nut-tron {
+body.toi .theme-knob {
   transform: translateX(32px);
 }
 
-.noi-dung {
+.theme-main {
   margin-bottom: 6px;
 }
 
-.danh-sach-the {
+.feature-list {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-.the-thong-tin {
+.feature-card {
   min-width: 0;
-  padding: 20px 22px;
+  padding: var(--space-md) 22px;
   border: 1px solid var(--vien);
-  border-radius: var(--radius-the);
+  border-radius: var(--radius-card);
   background-color: var(--the);
   box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
   overflow-wrap: break-word;
@@ -137,15 +138,15 @@ body.toi .nut-tron {
     color var(--transition-theme);
 }
 
-.the-thong-tin:hover {
+.feature-card:hover {
   border-color: var(--nhan);
 }
 
-body.toi .the-thong-tin {
+body.toi .feature-card {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
 }
 
-.the-thong-tin h2 {
+.feature-card h2 {
   margin: 0 0 8px;
   color: var(--nhan);
   font-size: 1.12rem;
@@ -153,14 +154,14 @@ body.toi .the-thong-tin {
   line-height: 1.35;
 }
 
-.the-thong-tin p {
+.feature-card p {
   margin: 0;
   color: var(--chu);
   font-size: 0.96rem;
   line-height: 1.65;
 }
 
-.the-thong-tin code {
+.feature-card code {
   min-width: 0;
   padding: 1px 5px;
   border-radius: 4px;
@@ -171,7 +172,7 @@ body.toi .the-thong-tin {
   overflow-wrap: break-word;
 }
 
-.chan-trang {
+.theme-footer {
   margin-top: 18px;
   text-align: left;
 }
@@ -188,7 +189,7 @@ body.toi .the-thong-tin {
     padding: 24px 16px;
   }
 
-  .the-thong-tin {
+  .feature-card {
     padding: 18px;
   }
 }
@@ -198,16 +199,16 @@ body.toi .the-thong-tin {
     padding: 18px 14px;
   }
 
-  .thanh-dau {
+  .theme-header {
     margin-bottom: 18px;
-    padding-bottom: 12px;
+    padding-bottom: var(--space-sm);
   }
 
-  .the-thong-tin {
+  .feature-card {
     padding: 16px 14px;
   }
 
-  .the-thong-tin h2 {
+  .feature-card h2 {
     font-size: 1.05rem;
   }
 }
