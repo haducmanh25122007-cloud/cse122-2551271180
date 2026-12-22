@@ -7,7 +7,7 @@
   --color-accent-green: #2e7d32;
   --color-aside-bg: #f4fbf4;
   --color-border-subtle: #e5e7eb;
-  --font-serif: Georgia, "Times New Roman", serif;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
   --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
   --space-sm: 12px;
   --space-md: 24px;
@@ -55,8 +55,6 @@ body {
 
 .article-header {
   margin-bottom: var(--space-md);
-  padding-bottom: 12px;
-  border-bottom: 2px solid var(--color-border-subtle);
 }
 
 .article-header h1 {
@@ -70,7 +68,7 @@ body {
 .article-header h1 span {
   display: block;
   margin-top: 4px;
-  color: var(--color-accent-green);
+  color: var(--color-accent-orange);
   font-size: 0.6em;
   font-weight: 400;
 }
@@ -132,8 +130,9 @@ body {
 .huong-vi h2 {
   margin: 0 0 12px;
   color: var(--color-accent-green);
-  font-family: var(--font-sans);
+  font-family: var(--font-serif);
   font-size: 1.18rem;
+  font-style: italic;
   font-weight: 700;
   letter-spacing: 0.01em;
 }
@@ -143,7 +142,7 @@ body {
   padding-left: 22px;
   columns: 2;
   column-gap: 28px;
-  list-style-image: url("../images/icon_list_c.gif");
+  list-style-type: disc;
 }
 
 .huong-vi li {

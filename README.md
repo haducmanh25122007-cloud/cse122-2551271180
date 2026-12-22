@@ -20,7 +20,7 @@ npm start
 
 ## Cách sử dụng
 
-Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex15/` (thay `ex15` bằng số bài tương ứng `ex01`–`ex15` để xem từng bài).
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex18/` (thay `ex18` bằng số bài tương ứng `ex01`–`ex18` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -41,6 +41,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 15 | Máy tính bỏ túi đơn giản | [ex15](ex15/index.html) |
 | 16 | Danh sách việc cần làm (To-do List) | [ex16](ex16/index.html) |
 | 17 | Kiểm tra biểu mẫu đăng ký bằng JavaScript | [ex17](ex17/index.html) |
+| 18 | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | [ex18](ex18/index.html) |
 
 ## Ảnh chụp demo
 
@@ -71,6 +72,12 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 Biểu mẫu đăng ký tài khoản kiểm tra dữ liệu phía trình duyệt theo thời gian thực (`input`) và khi gửi (`submit`): kiểm tra Họ và tên (≥ 2 ký tự), Email bằng biểu thức chính quy, Mật khẩu (≥ 6 ký tự) và Xác nhận mật khẩu trùng khớp; phản hồi trực quan bằng viền xanh/đỏ và chặn gửi khi dữ liệu sai.
 
 ![Demo Bài 17 — Kiểm tra biểu mẫu đăng ký bằng JavaScript](ex17/images/demo.png)
+
+### Bài 18 — Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
+
+Trang bài báo ẩm thực dùng CSS Grid 2 cột (`2fr 1fr`, `gap: 24px`), tiêu đề chính 2 dòng màu cam đậm `#E65100`, chữ cái đầu rơi (`p:first-of-type::first-letter`, `3rem`) cho đoạn văn đầu tiên, ảnh `images/Diendien.jpg` bo góc `8px` và hộp `<aside>` “Hương vị miền Nam” viền xanh `#2E7D32` nền `#f4fbf4` chia danh sách 7 đặc sản thành 2 cột bằng `columns: 2`, hỗ trợ Responsive và Dark Mode.
+
+![Demo Bài 18 — Bài viết Bông điên điển và danh sách ẩm thực 2 cột](ex18/images/demo.png)
 
 ## Tác giả & Liên hệ
 
