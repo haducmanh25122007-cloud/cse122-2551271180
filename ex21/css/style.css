@@ -28,6 +28,7 @@
 
 html,
 body {
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -44,6 +45,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
 }
 
 .portal-layout {
@@ -64,9 +66,9 @@ img {
 }
 
 .banner,
-.menu-doc,
-.noi-dung-chinh,
-.cot-qc {
+.portal-nav,
+.portal-main,
+.portal-ads {
   min-width: 0;
   overflow-wrap: break-word;
 }
@@ -88,7 +90,7 @@ img {
 .banner-logo {
   width: 48px;
   height: 48px;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -102,19 +104,19 @@ img {
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
-.menu-doc {
+.portal-nav {
   grid-area: menu;
   background: linear-gradient(180deg, var(--color-menu-start), var(--color-menu-end));
   padding: 16px 0;
 }
 
-.menu-doc ul {
+.portal-nav ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.menu-doc a {
+.portal-nav a {
   display: block;
   padding: 11px 16px;
   color: var(--color-white);
@@ -125,12 +127,12 @@ img {
   transition: background-color 150ms ease;
 }
 
-.menu-doc a:hover,
-.menu-doc a.active {
+.portal-nav a:hover,
+.portal-nav a.active {
   background-color: rgba(255, 255, 255, 0.18);
 }
 
-.noi-dung-chinh {
+.portal-main {
   grid-area: main;
   display: flex;
   flex-direction: column;
@@ -138,7 +140,7 @@ img {
   background-color: var(--color-surface);
 }
 
-.noi-dung-chinh h2 {
+.portal-main h2 {
   margin: 0 0 14px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--color-border);
@@ -148,14 +150,14 @@ img {
   line-height: 1.3;
 }
 
-.hop-menu-con {
+.portal-submenu {
   margin-bottom: 16px;
   padding: 10px 16px;
   border-radius: var(--radius-sm);
   background-color: var(--color-submenu-bg);
 }
 
-.hop-menu-con ul {
+.portal-submenu ul {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -164,38 +166,38 @@ img {
   gap: 8px 18px;
 }
 
-.hop-menu-con li::before {
+.portal-submenu li::before {
   content: "• ";
   color: var(--color-submenu-text);
   font-weight: 700;
 }
 
-.hop-menu-con a {
+.portal-submenu a {
   color: var(--color-submenu-text);
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.hop-menu-con a:hover {
+.portal-submenu a:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.khung-noi-dung {
-  padding: 20px 22px;
+.exercise-box {
+  padding: var(--space-md) 22px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   background-color: var(--color-surface);
 }
 
-.khung-noi-dung p {
+.exercise-box p {
   margin: 0 0 14px;
   font-size: 0.96rem;
   line-height: 1.65;
 }
 
-.khung-noi-dung .noi-dung-giua {
+.exercise-box .exercise-centered {
   margin: 18px 0 8px;
   text-align: center;
   font-size: 1rem;
@@ -204,18 +206,18 @@ img {
   line-height: 1.75;
 }
 
-.cot-qc {
+.portal-ads {
   grid-area: qc;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: var(--space-sm);
   padding: 14px 10px;
   background-color: var(--color-surface);
   border-left: 1px solid var(--color-border);
 }
 
-.cot-qc img {
+.portal-ads img {
   display: block;
   width: 100%;
   height: auto;
@@ -225,13 +227,13 @@ img {
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
-.cot-qc img:hover {
+.portal-ads img:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
 }
 
-.menu-doc a:focus-visible,
-.hop-menu-con a:focus-visible {
+.portal-nav a:focus-visible,
+.portal-submenu a:focus-visible {
   outline: 3px solid var(--color-submenu-bg);
   outline-offset: -3px;
 }
@@ -245,21 +247,21 @@ img {
       "qc qc";
   }
 
-  .cot-qc {
+  .portal-ads {
     flex-direction: row;
     justify-content: center;
     border-left: 0;
     border-top: 1px solid var(--color-border);
   }
 
-  .cot-qc img {
+  .portal-ads img {
     max-width: 160px;
   }
 }
 
 @media (max-width: 640px) {
   body {
-    padding: 12px;
+    padding: var(--space-sm);
   }
 
   .portal-layout {
@@ -271,11 +273,11 @@ img {
       "qc";
   }
 
-  .noi-dung-chinh {
+  .portal-main {
     padding: 16px;
   }
 
-  .cot-qc {
+  .portal-ads {
     flex-wrap: wrap;
   }
 }
@@ -286,16 +288,14 @@ img {
     --color-surface: #1e293b;
     --color-border: #334155;
     --color-text: #f1f5f9;
-    --color-submenu-bg: #5c4312;
-    --color-submenu-text: #fef3c7;
   }
 
   .portal-layout {
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
   }
 
-  .noi-dung-chinh h2 {
-    color: #f87171;
+  .portal-main h2 {
+    color: var(--color-submenu-bg);
   }
 }
 
@@ -308,7 +308,7 @@ img {
     scroll-behavior: auto !important;
   }
 
-  .cot-qc img:hover {
+  .portal-ads img:hover {
     transform: none;
   }
 }
