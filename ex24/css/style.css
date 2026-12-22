@@ -53,7 +53,7 @@ body {
 
 .pricing-header,
 .pricing-page {
-  width: min(100%, 1020px);
+  width: min(100%, 980px);
   margin: 0 auto;
 }
 
@@ -71,7 +71,8 @@ body {
 }
 
 .pricing-subtitle {
-  margin: 0;
+  max-width: 620px;
+  margin: 0 auto;
   color: var(--color-muted);
   font-size: 0.98rem;
 }
