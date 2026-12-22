@@ -20,7 +20,7 @@ npm start
 
 ## Cách sử dụng
 
-Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex20/` (thay `ex20` bằng số bài tương ứng `ex01`–`ex20` để xem từng bài).
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex21/` (thay `ex21` bằng số bài tương ứng `ex01`–`ex21` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -44,6 +44,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 18 | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | [ex18](ex18/index.html) |
 | 19 | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | [ex19](ex19/index.html) |
 | 20 | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | [ex20](ex20/index.html) |
+| 21 | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [ex21](ex21/index.html) |
 
 ## Ảnh chụp demo
 
@@ -92,6 +93,12 @@ Trang giới thiệu địa danh bố cục CSS Grid 2 cột (`300px 1fr`, ảnh
 Ứng dụng thử nghiệm 13 hiệu ứng ảnh (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`) bằng CSS3 `filter`/`transform` và `<svg><filter id="song">`, khung trưng bày `.khung-anh` nền `#1c2226` bo góc `12px`, ảnh `images/hoahong.gif`, dòng chữ nghệ thuật in nghiêng vàng ánh kim *Special For You* (`background-clip: text`), nút active màu `#0d6efd` và chuyển động mượt bằng `transition`.
 
 ![Demo Bài 20 — Phòng thí nghiệm hiệu ứng ảnh CSS3 và SVG Filter](ex20/images/demo.png)
+
+### Bài 21 — Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+
+Cổng thông tin 4 vùng xây dựng bằng `grid-template-areas: "banner banner banner" "menu main qc"`: Banner trên cùng nền đỏ `#C62828` kết hợp `images/Nen_banner.jpg` và `images/LogoTT.gif`, menu dọc trái rộng `200px` chuyển sắc `#C62828 → #8E0000`, vùng nội dung chính với thanh submenu vàng `#FFE082` và khung bài tập, cột quảng cáo phải `160px` hiển thị `images/Qcao01.gif` và `images/Qcao02.gif`, tự động gộp về 1 cột trên di động.
+
+![Demo Bài 21 — Bố cục cổng thông tin 4 vùng với CSS Grid Areas](ex21/images/demo.png)
 
 ## Tác giả & Liên hệ
 
