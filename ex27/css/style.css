@@ -1,0 +1,11 @@
+:root {
+  color-scheme: light dark;
+  --scenic-danger: #dc3545;
+  --scenic-primary: #0d6efd;
+  --scenic-page-bg: #f8f9fa;
+  --scenic-surface: #ffffff;
+  --scenic-text: #212529;
+  --scenic-muted: #6c757d;
+  --scenic-border: rgba(15, 23, 42, 0.1);
+  --scenic-shadow-hover: 0 12px 26px rgba(220, 53, 69, 0.14);
+}
