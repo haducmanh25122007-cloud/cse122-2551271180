@@ -12,7 +12,7 @@
   --color-gold-mid: #f59e0b;
   --color-gold-end: #b45309;
   --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
-  --font-serif: Georgia, "Times New Roman", serif;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
   --space-sm: 10px;
   --space-md: 20px;
   --space-lg: 32px;
@@ -47,6 +47,11 @@
   pointer-events: none;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   min-width: 320px;
   min-height: 100vh;
@@ -61,8 +66,14 @@ body {
   line-height: 1.5;
 }
 
+img {
+  max-width: 100%;
+}
+
 .filter-lab {
   width: min(100%, 780px);
+  min-width: 0;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -71,7 +82,10 @@ body {
 
 .khung-anh {
   width: min(100%, 440px);
+  min-width: 0;
+  max-width: 100%;
   padding: 28px 24px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-frame);
   background-color: var(--color-frame-bg);
   box-shadow: var(--shadow-frame);
@@ -82,12 +96,14 @@ body {
   text-align: center;
 }
 
-.thanh-nut {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-sm);
+.anh-hoa {
+  display: block;
+  width: min(100%, 260px);
+  height: auto;
+  border-radius: 10px;
+  filter: grayscale(1);
+  transform: none;
+  transition: filter 280ms ease, transform 280ms ease, opacity 280ms ease;
 }
 
 .dong-chu {
@@ -104,13 +120,13 @@ body {
   color: transparent;
 }
 
-.anh-hoa {
-  display: block;
-  width: min(100%, 240px);
-  height: auto;
-  border-radius: 10px;
-  filter: grayscale(1);
-  transition: filter 280ms ease, transform 280ms ease, opacity 280ms ease;
+.thanh-nut {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
 }
 
 .nut-hieu-ung {
@@ -126,10 +142,29 @@ body {
   transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
+.nut-hieu-ung:hover {
+  background-color: var(--color-btn-hover);
+  border-color: var(--color-btn-active);
+  transform: translateY(-1px);
+}
+
 .nut-hieu-ung.active {
   border-color: var(--color-btn-active);
   background-color: var(--color-btn-active);
   color: var(--color-white);
+}
+
+.nut-hieu-ung.active:hover {
+  background-color: var(--color-btn-active);
+}
+
+.nut-hieu-ung:active {
+  transform: translateY(0);
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 3px solid var(--color-gold-mid);
+  outline-offset: 2px;
 }
 
 .anh-hoa.fx-gray { filter: grayscale(1); }
@@ -145,33 +180,6 @@ body {
 .anh-hoa.fx-wave { filter: url("#song"); }
 .anh-hoa.fx-mask { filter: sepia(1) hue-rotate(190deg) saturate(2.2); }
 .anh-hoa.fx-alpha { filter: opacity(0.45); }
-
-.khung-anh {
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.thanh-nut {
-  max-width: 720px;
-}
-
-.nut-hieu-ung:hover {
-  background-color: var(--color-btn-hover);
-  border-color: var(--color-btn-active);
-  transform: translateY(-1px);
-}
-
-.nut-hieu-ung.active:hover {
-  background-color: var(--color-btn-active);
-}
-
-.nut-hieu-ung:active {
-  transform: translateY(0);
-}
-
-.nut-hieu-ung:focus-visible {
-  outline: 3px solid var(--color-gold-mid);
-  outline-offset: 2px;
-}
 
 @media (max-width: 768px) {
   body {
@@ -201,21 +209,6 @@ body {
     padding: 7px 11px;
     font-size: 0.84rem;
   }
-}
-
-html,
-body {
-  overflow-x: clip;
-}
-
-img {
-  max-width: 100%;
-}
-
-.filter-lab,
-.khung-anh {
-  min-width: 0;
-  max-width: 100%;
 }
 
 @media (prefers-color-scheme: dark) {
