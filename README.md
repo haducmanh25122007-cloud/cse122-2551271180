@@ -20,7 +20,7 @@ npm start
 
 ## Cách sử dụng
 
-Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex22/` (thay `ex22` bằng số bài tương ứng `ex01`–`ex22` để xem từng bài).
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex23/` (thay `ex23` bằng số bài tương ứng `ex01`–`ex23` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -46,6 +46,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 20 | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | [ex20](ex20/index.html) |
 | 21 | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [ex21](ex21/index.html) |
 | 22 | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [ex22](ex22/index.html) |
+| 23 | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [ex23](ex23/index.html) |
 
 ## Ảnh chụp demo
 
@@ -106,6 +107,12 @@ Cổng thông tin 4 vùng xây dựng bằng `grid-template-areas: "banner banne
 Trang chuyển đổi giao diện Sáng / Tối định nghĩa hệ thống biến màu CSS trong `:root` (chế độ Sáng: nền `#ffffff`, chữ `#0f172a`, thẻ `#f8fafc`, điểm nhấn `#2563eb`) và ghi đè trong `body.toi` (chế độ Tối mặc định: nền `#0f172a`, chữ `#f1f5f9`, thẻ `#1e293b`, điểm nhấn `#60a5fa`). JavaScript (`js/script.js`) xử lý công tắc gạt `#themeToggle` bật/tắt class `.toi`, cập nhật thuộc tính trợ năng `aria-checked`, dòng trạng thái `#themeStatus`, hiệu ứng chuyển màu mượt bằng `transition` và lưu lựa chọn vào `localStorage`.
 
 ![Demo Bài 22 — Chuyển đổi giao diện Sáng Tối với CSS Variables và JS](ex22/images/demo.png)
+
+### Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+
+Thư viện ảnh 6 danh thắng Việt Nam (*Vịnh Hạ Long*, *Hang Sơn Đoòng*, *Thác Bản Giốc*, *Fansipan*, *Đồng bằng sông Cửu Long*, *Động Phong Nha*) dàn lưới CSS Grid 3 cột (`repeat(3, minmax(0, 1fr))`). Mỗi ô `.o-anh` bo góc `12px`, đổ bóng mềm, cắt tràn bằng `overflow: hidden`; ảnh cao `180px` dùng `object-fit: cover`, phóng to mượt `transform: scale(1.12)` khi rê chuột hoặc focus bàn phím (`transition: 0.4s ease`) cùng lớp phủ `.lop-phu` chuyển sắc `linear-gradient` ở đáy ảnh, tự động chuyển 2 cột (Tablet) và 1 cột (Mobile), hỗ trợ Dark Mode và `prefers-reduced-motion`.
+
+![Demo Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](ex23/images/demo.png)
 
 ## Tác giả & Liên hệ
 
