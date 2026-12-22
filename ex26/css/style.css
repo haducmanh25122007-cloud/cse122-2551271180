@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --club-success: #198754;
+  --club-page-bg: #f8f9fa;
+  --club-surface: #ffffff;
+  --club-text: #212529;
+  --club-muted: #6c757d;
+  --club-border: #dee2e6;
+  --club-focus-ring: rgba(25, 135, 84, 0.28);
+}
