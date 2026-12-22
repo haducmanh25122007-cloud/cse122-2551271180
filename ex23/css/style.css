@@ -91,6 +91,7 @@ body {
   letter-spacing: 0.01em;
   line-height: 1.35;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
 }
 
 .o-anh {
@@ -100,6 +101,11 @@ body {
   overflow: hidden;
   background-color: var(--color-surface);
   box-shadow: var(--shadow-card);
+  transition: box-shadow 240ms ease;
+}
+
+.o-anh:hover {
+  box-shadow: 0 12px 28px var(--color-shadow);
 }
 
 .o-anh img {
