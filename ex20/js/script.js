@@ -32,6 +32,7 @@
 
     roseImage.classList.remove(...FILTER_CLASSES);
     roseImage.classList.add(fxClass);
+    roseImage.dataset.activeFx = fxClass;
 
     filterButtons.forEach((btn) => {
       const isActive = btn.dataset.fx === fxClass;
@@ -50,10 +51,19 @@
     });
 
     btn.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+      let nextIndex = -1;
+      if (event.key === 'ArrowRight') {
+        nextIndex = (index + 1) % filterButtons.length;
+      } else if (event.key === 'ArrowLeft') {
+        nextIndex = (index - 1 + filterButtons.length) % filterButtons.length;
+      } else if (event.key === 'Home') {
+        nextIndex = 0;
+      } else if (event.key === 'End') {
+        nextIndex = filterButtons.length - 1;
+      }
+
+      if (nextIndex !== -1) {
         event.preventDefault();
-        const delta = event.key === 'ArrowRight' ? 1 : -1;
-        const nextIndex = (index + delta + filterButtons.length) % filterButtons.length;
         const nextBtn = filterButtons[nextIndex];
         nextBtn.focus();
         applyFilter(nextBtn.dataset.fx, nextBtn.textContent.trim());
