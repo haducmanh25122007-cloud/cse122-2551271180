@@ -16,7 +16,7 @@
           <h1 class="h4 fw-bold mb-0" id="resultsTableTitle">Bảng kết quả học tập</h1>
           <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
         </div>
-        <div class="table-responsive mb-5">
+        <div class="table-responsive mb-5" tabindex="0" aria-label="Bảng kết quả học tập sinh viên">
           <table class="table table-striped table-hover align-middle mb-0">
             <caption class="visually-hidden">Danh sách kết quả học tập sinh viên Học kỳ 2 - 2026</caption>
             <thead data-bs-theme="dark">
@@ -76,21 +76,22 @@
         <nav aria-label="Phân trang kết quả học tập">
           <ul class="pagination justify-content-center mb-0" id="studentPagination">
             <li class="page-item disabled">
-              <a class="page-link" href="#page-prev" tabindex="-1" aria-disabled="true" data-page="prev">Trước</a>
+              <a class="page-link" href="#page-prev" tabindex="-1" aria-disabled="true" aria-label="Trang trước" data-page="prev">Trước</a>
             </li>
             <li class="page-item active">
-              <a class="page-link" href="#page-1" aria-current="page" data-page="1">1</a>
+              <a class="page-link" href="#page-1" aria-current="page" aria-label="Trang 1" data-page="1">1</a>
             </li>
             <li class="page-item">
-              <a class="page-link" href="#page-2" data-page="2">2</a>
+              <a class="page-link" href="#page-2" aria-label="Trang 2" data-page="2">2</a>
             </li>
             <li class="page-item">
-              <a class="page-link" href="#page-3" data-page="3">3</a>
+              <a class="page-link" href="#page-3" aria-label="Trang 3" data-page="3">3</a>
             </li>
             <li class="page-item">
-              <a class="page-link" href="#page-next" data-page="next">Sau</a>
+              <a class="page-link" href="#page-next" aria-label="Trang sau" data-page="next">Sau</a>
             </li>
           </ul>
+          <p id="paginationStatus" class="visually-hidden" aria-live="polite">Đang hiển thị trang 1 trên 3</p>
         </nav>
       </div>
     </section>
