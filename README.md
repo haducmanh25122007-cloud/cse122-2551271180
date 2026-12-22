@@ -20,7 +20,7 @@ npm start
 
 ## Cách sử dụng
 
-Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex18/` (thay `ex18` bằng số bài tương ứng `ex01`–`ex18` để xem từng bài).
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex19/` (thay `ex19` bằng số bài tương ứng `ex01`–`ex19` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -42,6 +42,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 16 | Danh sách việc cần làm (To-do List) | [ex16](ex16/index.html) |
 | 17 | Kiểm tra biểu mẫu đăng ký bằng JavaScript | [ex17](ex17/index.html) |
 | 18 | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | [ex18](ex18/index.html) |
+| 19 | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | [ex19](ex19/index.html) |
 
 ## Ảnh chụp demo
 
@@ -78,6 +79,12 @@ Biểu mẫu đăng ký tài khoản kiểm tra dữ liệu phía trình duyệt
 Trang bài báo ẩm thực dùng CSS Grid 2 cột (`2fr 1fr`, `gap: 24px`), tiêu đề chính 2 dòng màu cam đậm `#E65100`, chữ cái đầu rơi (`p:first-of-type::first-letter`, `3rem`) cho đoạn văn đầu tiên, ảnh `images/Diendien.jpg` bo góc `8px` và hộp `<aside>` “Hương vị miền Nam” viền xanh `#2E7D32` nền `#f4fbf4` chia danh sách 7 đặc sản thành 2 cột bằng `columns: 2`, hỗ trợ Responsive và Dark Mode.
 
 ![Demo Bài 18 — Bài viết Bông điên điển và danh sách ẩm thực 2 cột](ex18/images/demo.png)
+
+### Bài 19 — Trang địa danh “Mũi Né – Huyền bí và quyến rũ”
+
+Trang giới thiệu địa danh bố cục CSS Grid 2 cột (`300px 1fr`, ảnh trái – chữ phải): ảnh `images/muine.jpg` bo góc `8px` có bóng đổ, tiêu đề vàng đồng `#C9A227` cỡ `28px` với hiệu ứng `text-shadow` nổi khối, khung nội dung viền nét đứt cam `2px dashed #E07B00` bo góc `8px`, tô đậm nghiêng màu đỏ đậm `#C62828` cho từ khóa địa danh *Phan Thiết* và *Hòn Rơm*, hỗ trợ Responsive và Dark Mode.
+
+![Demo Bài 19 — Trang địa danh Mũi Né Huyền bí và quyến rũ](ex19/images/demo.png)
 
 ## Tác giả & Liên hệ
 
