@@ -92,6 +92,7 @@ body {
 
 .place-media {
   margin: 0;
+  align-self: stretch;
 }
 
 .place-media img {
@@ -102,25 +103,6 @@ body {
   border-radius: var(--radius-box);
   box-shadow: var(--shadow-img);
   object-fit: cover;
-}
-
-.content-box {
-  padding: 20px 22px;
-  border: 2px dashed var(--color-border-orange);
-  border-radius: var(--radius-box);
-  background-color: var(--color-surface);
-}
-
-.place-footer a {
-  color: var(--color-border-orange);
-  text-underline-offset: 3px;
-}
-
-.place-media {
-  align-self: stretch;
-}
-
-.place-media img {
   transition: transform 240ms ease, box-shadow 240ms ease;
 }
 
@@ -130,11 +112,20 @@ body {
 }
 
 .content-box {
+  padding: 20px 22px;
+  border: 2px dashed var(--color-border-orange);
+  border-radius: var(--radius-box);
+  background-color: var(--color-surface);
   transition: border-color 200ms ease, box-shadow 200ms ease;
 }
 
 .content-box:hover {
   box-shadow: 0 6px 18px rgba(224, 123, 0, 0.12);
+}
+
+.place-footer a {
+  color: var(--color-border-orange);
+  text-underline-offset: 3px;
 }
 
 a:focus-visible {
