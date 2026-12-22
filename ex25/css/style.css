@@ -7,4 +7,17 @@
   --travel-muted: #6c757d;
   --travel-border: rgba(15, 23, 42, 0.08);
   --travel-shadow-hover: 0 12px 28px rgba(13, 110, 253, 0.14);
+  --travel-card-img-height: 180px;
+  --travel-transition: 200ms ease;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
