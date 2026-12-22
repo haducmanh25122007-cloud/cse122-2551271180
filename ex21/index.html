@@ -21,7 +21,7 @@
       <h1 id="portalTitle">Hệ thống bài tập Lập trình Web</h1>
     </header>
 
-    <nav class="menu-doc" aria-label="Danh mục bài tập">
+    <nav class="portal-nav" aria-label="Danh mục bài tập">
       <ul>
         <li><a href="#html-co-ban" class="active" aria-current="page">Ngôn ngữ HTML</a></li>
         <li><a href="#javascript">Ngôn ngữ JavaScript</a></li>
@@ -30,9 +30,9 @@
       </ul>
     </nav>
 
-    <main class="noi-dung-chinh" id="html-co-ban" aria-labelledby="portalTitle">
+    <main class="portal-main" id="html-co-ban" aria-labelledby="portalTitle">
       <h2>Bài tập HTML cơ bản</h2>
-      <nav class="hop-menu-con" aria-label="Menu bài tập con">
+      <nav class="portal-submenu" aria-label="Menu bài tập con">
         <ul>
           <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
           <li><a href="#phan-tich-chuoi">Phân tích chuỗi</a></li>
@@ -40,21 +40,22 @@
         </ul>
       </nav>
 
-      <article class="khung-noi-dung">
+      <article class="exercise-box">
         <p>Thiết kế trang web có nội dung như sau:</p>
-        <p class="noi-dung-giua">
+        <p class="exercise-centered">
           Trung Tâm Tin học – ĐH KHTN<br>
           Chào mừng các bạn đến với ngôn ngữ HTML
         </p>
       </article>
     </main>
 
-    <aside class="cot-qc" aria-label="Quảng cáo">
+    <aside class="portal-ads" aria-label="Quảng cáo">
       <img
         src="images/Qcao01.gif"
         alt="Quảng cáo 1 — Khóa học Lập trình Web"
         width="130"
         height="180"
+        loading="lazy"
         decoding="async"
       >
       <img
@@ -62,6 +63,7 @@
         alt="Quảng cáo 2 — Khóa học Lập trình Web"
         width="136"
         height="210"
+        loading="lazy"
         decoding="async"
       >
     </aside>
