@@ -18,15 +18,31 @@
   ];
 
   const roseImage = document.getElementById('roseImage');
-  const filterButtons = document.querySelectorAll('.nut-hieu-ung');
+  const filterButtons = Array.from(document.querySelectorAll('.nut-hieu-ung'));
   const statusEl = document.getElementById('activeFilterStatus');
 
   if (!roseImage || !filterButtons.length) {
     return;
   }
 
-  window.__ex20Ready = {
-    count: FILTER_CLASSES.length,
-    hasStatus: Boolean(statusEl),
-  };
+  function applyFilter(fxClass, label) {
+    if (!FILTER_CLASSES.includes(fxClass)) {
+      return;
+    }
+
+    roseImage.classList.remove(...FILTER_CLASSES);
+    roseImage.classList.add(fxClass);
+
+    filterButtons.forEach((btn) => {
+      const isActive = btn.dataset.fx === fxClass;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
+    });
+
+    if (statusEl && label) {
+      statusEl.textContent = `Hiệu ứng đang bật: ${label}`;
+    }
+  }
+
+  applyFilter('fx-gray', 'Gray');
 })();
