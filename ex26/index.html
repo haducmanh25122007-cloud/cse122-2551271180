@@ -37,7 +37,29 @@
               <option value="64HTTT1">64HTTT1</option>
             </select>
           </div>
-          <!-- Skills, goals, commitment, and actions added in Rounds 5–6 -->
+          <div class="col-12 form-group">
+            <span class="form-label fw-semibold d-block mb-3" id="skillGroupLabel">Kỹ năng yêu thích</span>
+            <div class="d-flex flex-wrap gap-7" role="radiogroup" aria-labelledby="skillGroupLabel">
+              <div class="form-field">
+                <input type="radio" class="radio" name="kn" id="knHtml" value="HTML5 / CSS3" checked>
+                <label for="knHtml">HTML5 / CSS3</label>
+              </div>
+              <div class="form-field">
+                <input type="radio" class="radio" name="kn" id="knJs" value="JavaScript">
+                <label for="knJs">JavaScript</label>
+              </div>
+              <div class="form-field">
+                <input type="radio" class="radio" name="kn" id="knBs" value="Bootstrap 6">
+                <label for="knBs">Bootstrap 6</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 form-field">
+            <label for="mucTieu" class="form-label fw-semibold">Mục tiêu tham gia</label>
+            <textarea id="mucTieu" name="mucTieu" class="form-control" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+          </div>
+          <!-- Commitment checkbox, action buttons, and result alert added in Round 6 -->
         </form>
       </div>
     </section>
