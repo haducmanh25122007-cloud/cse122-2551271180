@@ -14,7 +14,107 @@
   </header>
 
   <main class="container" aria-labelledby="exploreTitle">
-    <!-- Bootstrap 6 Carousel and Nav Pills / Tabs added in Rounds 4–6 -->
+    <div
+      id="trinh"
+      class="carousel carousel-overlay slide rounded overflow-hidden shadow"
+      data-bs-autoplay="true"
+      aria-label="Trình chiếu ảnh điểm đến Việt Nam"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item position-relative active">
+          <img
+            src="images/1-vinh-ha-long.jpg"
+            class="d-block w-100 carousel-slide-img"
+            alt="Cảnh quan Vịnh Hạ Long"
+            width="1280"
+            height="855"
+            decoding="async"
+          >
+          <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+            <h5>Vịnh Hạ Long</h5>
+            <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+          <img
+            src="images/2-son-doong.jpg"
+            class="d-block w-100 carousel-slide-img"
+            alt="Cảnh quan Hang Sơn Đoòng"
+            width="768"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+            <h5>Hang Sơn Đoòng</h5>
+            <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+          <img
+            src="images/3-thac-ban-gioc.jpg"
+            class="d-block w-100 carousel-slide-img"
+            alt="Cảnh quan Thác Bản Giốc"
+            width="1280"
+            height="960"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+            <h5>Thác Bản Giốc</h5>
+            <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-overlay-controls">
+        <button
+          class="btn-icon btn-subtle theme-secondary"
+          type="button"
+          data-bs-target="#trinh"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-icon-prev" aria-hidden="true"></span>
+          <span class="visually-hidden">Trước</span>
+        </button>
+
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#trinh"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1: Vịnh Hạ Long"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#trinh"
+            data-bs-slide-to="1"
+            aria-label="Slide 2: Hang Sơn Đoòng"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#trinh"
+            data-bs-slide-to="2"
+            aria-label="Slide 3: Thác Bản Giốc"
+          ></button>
+        </div>
+
+        <button
+          class="btn-icon btn-subtle theme-secondary"
+          type="button"
+          data-bs-target="#trinh"
+          data-bs-slide="next"
+        >
+          <span class="carousel-icon-next" aria-hidden="true"></span>
+          <span class="visually-hidden">Tiếp</span>
+        </button>
+      </div>
+    </div>
+    <!-- Nav Pills and Tab Content added in Round 5 -->
   </main>
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
