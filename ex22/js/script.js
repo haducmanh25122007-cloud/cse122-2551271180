@@ -33,6 +33,7 @@
 
   function syncTheme() {
     const isDark = document.body.classList.contains(DARK_CLASS);
+    document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
     toggleBtn.setAttribute('aria-checked', String(isDark));
     toggleBtn.title = isDark ? 'Chuyển sang chế độ Sáng' : 'Chuyển sang chế độ Tối';
     statusEl.textContent = isDark ? STATUS_TEXT.dark : STATUS_TEXT.light;
