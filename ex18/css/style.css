@@ -109,6 +109,7 @@ body {
   display: block;
   width: 100%;
   height: auto;
+  border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-img);
   box-shadow: var(--shadow-soft);
   object-fit: cover;
