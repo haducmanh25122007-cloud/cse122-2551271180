@@ -14,8 +14,17 @@
     return;
   }
 
-  window.__ex22ThemeConfig = {
-    darkClass: DARK_CLASS,
-    labels: STATUS_TEXT,
-  };
+  function syncTheme() {
+    const isDark = document.body.classList.contains(DARK_CLASS);
+    toggleBtn.setAttribute('aria-checked', String(isDark));
+    toggleBtn.title = isDark ? 'Chuyển sang chế độ Sáng' : 'Chuyển sang chế độ Tối';
+    statusEl.textContent = isDark ? STATUS_TEXT.dark : STATUS_TEXT.light;
+  }
+
+  function toggleTheme() {
+    document.body.classList.toggle(DARK_CLASS);
+    syncTheme();
+  }
+
+  syncTheme();
 })();
