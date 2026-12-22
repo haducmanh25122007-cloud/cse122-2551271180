@@ -125,8 +125,10 @@ body {
 .huong-vi h2 {
   margin: 0 0 12px;
   color: var(--color-accent-green);
-  font-size: 1.2rem;
+  font-family: var(--font-sans);
+  font-size: 1.18rem;
   font-weight: 700;
+  letter-spacing: 0.01em;
 }
 
 .huong-vi ul {
@@ -139,6 +141,7 @@ body {
 
 .huong-vi li {
   margin-bottom: 6px;
+  line-height: 1.65;
   break-inside: avoid;
 }
 
