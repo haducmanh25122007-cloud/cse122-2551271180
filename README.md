@@ -20,7 +20,7 @@ npm start
 
 ## Cách sử dụng
 
-Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex23/` (thay `ex23` bằng số bài tương ứng `ex01`–`ex23` để xem từng bài).
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex24/` (thay `ex24` bằng số bài tương ứng `ex01`–`ex24` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -47,6 +47,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 21 | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [ex21](ex21/index.html) |
 | 22 | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [ex22](ex22/index.html) |
 | 23 | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [ex23](ex23/index.html) |
+| 24 | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [ex24](ex24/index.html) |
 
 ## Ảnh chụp demo
 
@@ -113,6 +114,12 @@ Trang chuyển đổi giao diện Sáng / Tối định nghĩa hệ thống bi�
 Thư viện ảnh 6 danh thắng Việt Nam (*Vịnh Hạ Long*, *Hang Sơn Đoòng*, *Thác Bản Giốc*, *Fansipan*, *Đồng bằng sông Cửu Long*, *Động Phong Nha*) dàn lưới CSS Grid 3 cột (`repeat(3, minmax(0, 1fr))`). Mỗi ô `.o-anh` bo góc `12px`, đổ bóng mềm, cắt tràn bằng `overflow: hidden`; ảnh cao `180px` dùng `object-fit: cover`, phóng to mượt `transform: scale(1.12)` khi rê chuột hoặc focus bàn phím (`transition: 0.4s ease`) cùng lớp phủ `.lop-phu` chuyển sắc `linear-gradient` ở đáy ảnh, tự động chuyển 2 cột (Tablet) và 1 cột (Mobile), hỗ trợ Dark Mode và `prefers-reduced-motion`.
 
 ![Demo Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](ex23/images/demo.png)
+
+### Bài 24 — Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+
+Bảng giá khoá học 3 gói (**Starter** — `0 đ`, **Pro** — `499 k/tháng`, **Team** — `1.2 tr/tháng`) xây dựng hoàn toàn bằng CSS thuần (không nạp Bootstrap) với lưới 3 cột (`repeat(3, minmax(0, 1fr))`) và Flexbox dọc trong từng thẻ (`flex: 1` cho danh sách quyền lợi) giúp 3 thẻ cao bằng nhau và các nút CTA thẳng hàng ở đáy. Gói phổ biến `.plan.hot` (có quyền lợi *Bootstrap 6* theo cập nhật 10/12/2026) được nhấn nổi bằng viền `2px solid #4f46e5`, nâng cao `transform: translateY(-10px)`, đổ bóng `rgba(79, 70, 229, 0.22)` và nút `#4f46e5`; tự động chuyển 1 cột và bỏ `translateY` ở `≤ 768px`, hỗ trợ Dark Mode.
+
+![Demo Bài 24 — Bảng giá dịch vụ 3 gói chuyên nghiệp Pricing Table](ex24/images/demo.png)
 
 ## Tác giả & Liên hệ
 

@@ -3,10 +3,11 @@
   --color-page-bg: #f1f5f9;
   --color-surface: #ffffff;
   --color-border: #e2e8f0;
-  --color-text: #1e293b;
+  --color-text: #0f172a;
+  --color-feature: #334155;
   --color-muted: #64748b;
   --color-badge-bg: #eef2ff;
-  --color-badge-text: #4338ca;
+  --color-badge-text: #4f46e5;
   --color-hot: #4f46e5;
   --color-hot-hover: #4338ca;
   --color-hot-shadow: rgba(79, 70, 229, 0.22);
@@ -14,7 +15,7 @@
   --color-btn-hover: #e2e8f0;
   --color-white: #ffffff;
   --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
-  --radius-card: 14px;
+  --radius-card: 16px;
   --radius-btn: 10px;
   --radius-pill: 999px;
   --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.06);
@@ -40,11 +41,16 @@
   border: 0;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  padding: 40px 20px;
+  padding: 44px 20px;
   background-color: var(--color-page-bg);
   color: var(--color-text);
   font-family: var(--font-sans);
@@ -53,7 +59,7 @@ body {
 
 .pricing-header,
 .pricing-page {
-  width: min(100%, 980px);
+  width: min(100%, 960px);
   margin: 0 auto;
 }
 
@@ -65,7 +71,7 @@ body {
 .pricing-header h1 {
   margin: 0 0 8px;
   color: var(--color-text);
-  font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+  font-size: clamp(1.6rem, 2.8vw, 2.05rem);
   font-weight: 700;
   letter-spacing: -0.01em;
   line-height: 1.25;
@@ -75,85 +81,39 @@ body {
   max-width: 620px;
   margin: 0 auto;
   color: var(--color-muted);
-  font-size: 0.98rem;
+  font-size: 0.94rem;
+}
+
+.pricing-page {
+  padding-top: 10px;
+  padding-bottom: 16px;
 }
 
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 22px;
   align-items: stretch;
-}
-
-.plan-badge {
-  display: inline-block;
-  align-self: flex-start;
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-  background-color: var(--color-badge-bg);
-  color: var(--color-badge-text);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.plan-name {
-  margin: 14px 0 6px;
-  color: var(--color-text);
-  font-size: 1.35rem;
-  font-weight: 700;
-  line-height: 1.25;
-}
-
-.plan-price {
-  margin: 0 0 18px;
-  color: var(--color-muted);
-  font-size: 0.95rem;
-}
-
-.plan-price strong {
-  color: var(--color-text);
-  font-size: 2.35rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-}
-
-.plan-features {
-  flex: 1;
-  margin: 0 0 22px;
-  padding: 16px 0 0;
-  border-top: 1px solid var(--color-border);
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.plan-features li {
-  position: relative;
-  padding-left: 22px;
-  color: var(--color-text);
-  font-size: 0.95rem;
-}
-
-.plan-features li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  color: var(--color-hot);
-  font-weight: 700;
 }
 
 .plan {
   display: flex;
   flex-direction: column;
-  padding: 28px 24px;
+  align-items: center;
+  min-width: 0;
+  padding: 28px 24px 24px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);
   background-color: var(--color-surface);
   box-shadow: var(--shadow-card);
+  text-align: center;
+  overflow-wrap: break-word;
   transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.plan:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
 }
 
 .plan.hot {
@@ -162,52 +122,84 @@ body {
   box-shadow: var(--shadow-hot);
 }
 
-.plan.hot .plan-badge {
-  background-color: var(--color-hot);
-  color: var(--color-white);
+.plan.hot:hover {
+  transform: translateY(-14px);
+}
+
+.plan-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-badge-bg);
+  color: var(--color-badge-text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.plan-name {
+  margin: 14px 0 6px;
+  color: var(--color-text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.plan-price {
+  margin: 0 0 22px;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+}
+
+.plan-price strong {
+  color: var(--color-text);
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.plan-features {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-wrap: break-word;
+}
+
+.plan-features li {
+  color: var(--color-feature);
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
 
 .plan-btn {
   width: 100%;
   margin-top: auto;
-  padding: 12px 16px;
+  padding: 11px 16px;
   border: 0;
   border-radius: var(--radius-btn);
   background-color: var(--color-btn-bg);
   color: var(--color-text);
   font-family: inherit;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   font-weight: 700;
   cursor: pointer;
   transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
+.plan-btn:hover {
+  background-color: var(--color-btn-hover);
+}
+
 .plan-btn-hot {
   background-color: var(--color-hot);
   color: var(--color-white);
-}
-
-.pricing-page {
-  padding-top: 12px;
-  padding-bottom: 16px;
-}
-
-.pricing-footer a {
-  color: var(--color-hot);
-  text-underline-offset: 3px;
-}
-
-.plan:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
-}
-
-.plan.hot:hover {
-  transform: translateY(-14px);
-}
-
-.plan-btn:hover {
-  background-color: var(--color-btn-hover);
 }
 
 .plan-btn-hot:hover {
@@ -216,6 +208,11 @@ body {
 
 .plan-btn:active {
   transform: scale(0.98);
+}
+
+.pricing-footer a {
+  color: var(--color-hot);
+  text-underline-offset: 3px;
 }
 
 .plan-btn:focus-visible,
@@ -254,23 +251,13 @@ body {
   }
 }
 
-html,
-body {
-  overflow-x: clip;
-}
-
-.plan,
-.plan-features {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
-
 @media (prefers-color-scheme: dark) {
   :root {
     --color-page-bg: #0f172a;
     --color-surface: #1e293b;
     --color-border: #334155;
     --color-text: #f1f5f9;
+    --color-feature: #cbd5e1;
     --color-muted: #94a3b8;
     --color-badge-bg: #312e81;
     --color-badge-text: #c7d2fe;
@@ -282,10 +269,6 @@ body {
   .plan.hot {
     border-color: #6366f1;
     box-shadow: 0 18px 42px rgba(79, 70, 229, 0.35);
-  }
-
-  .plan-features li::before {
-    color: #818cf8;
   }
 }
 
