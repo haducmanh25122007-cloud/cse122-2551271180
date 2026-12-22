@@ -18,15 +18,15 @@
         <form id="frmClb" class="row g-5" data-bs-validate>
           <div class="md:col-6 form-field">
             <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
-            <input type="text" id="hoTen" name="hoTen" class="form-control" placeholder="Nguyễn Văn A" required>
+            <input type="text" id="hoTen" name="hoTen" class="form-control" placeholder="Nguyễn Văn A" autocomplete="name" required>
           </div>
           <div class="md:col-6 form-field">
             <label for="maSv" class="form-label fw-semibold">Mã sinh viên</label>
-            <input type="text" id="maSv" name="maSv" class="form-control" placeholder="2251172001" required>
+            <input type="text" id="maSv" name="maSv" class="form-control" placeholder="2251172001" inputmode="numeric" required>
           </div>
           <div class="md:col-6 form-field">
             <label for="email" class="form-label fw-semibold">Email</label>
-            <input type="email" id="email" name="email" class="form-control" placeholder="sv@tlu.edu.vn" required>
+            <input type="email" id="email" name="email" class="form-control" placeholder="sv@tlu.edu.vn" autocomplete="email" required>
           </div>
           <div class="md:col-6 form-field">
             <label for="lop" class="form-label fw-semibold">Lớp</label>
@@ -57,7 +57,7 @@
 
           <div class="col-12 form-field">
             <label for="mucTieu" class="form-label fw-semibold">Mục tiêu tham gia</label>
-            <textarea id="mucTieu" name="mucTieu" class="form-control" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+            <textarea id="mucTieu" name="mucTieu" class="form-control" rows="3" maxlength="300" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
           </div>
           <div class="col-12 form-field">
             <input type="checkbox" class="check" id="camKet" name="camKet" checked required>
@@ -74,6 +74,11 @@
       </div>
     </section>
   </main>
+
+  <footer class="container text-center fg-3 text-sm mt-5">
+    <p class="mb-0">&copy; 2026 Câu lạc bộ Lập trình Web — CSE.TLU</p>
+  </footer>
+
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
