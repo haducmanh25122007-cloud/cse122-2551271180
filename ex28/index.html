@@ -19,16 +19,18 @@
         id="trinh"
         class="carousel carousel-overlay slide rounded overflow-hidden shadow"
         data-bs-autoplay="true"
+        aria-roledescription="carousel"
         aria-label="Trình chiếu ảnh điểm đến Việt Nam"
       >
       <div class="carousel-inner">
-        <div class="carousel-item position-relative active">
+        <div class="carousel-item position-relative active" role="group" aria-roledescription="slide" aria-label="1 / 3">
           <img
             src="images/1-vinh-ha-long.jpg"
             class="d-block w-100 carousel-slide-img"
             alt="Cảnh quan Vịnh Hạ Long"
             width="1280"
             height="855"
+            fetchpriority="high"
             decoding="async"
           >
           <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
@@ -37,7 +39,7 @@
           </div>
         </div>
 
-        <div class="carousel-item position-relative">
+        <div class="carousel-item position-relative" role="group" aria-roledescription="slide" aria-label="2 / 3">
           <img
             src="images/2-son-doong.jpg"
             class="d-block w-100 carousel-slide-img"
@@ -53,7 +55,7 @@
           </div>
         </div>
 
-        <div class="carousel-item position-relative">
+        <div class="carousel-item position-relative" role="group" aria-roledescription="slide" aria-label="3 / 3">
           <img
             src="images/3-thac-ban-gioc.jpg"
             class="d-block w-100 carousel-slide-img"
@@ -76,6 +78,7 @@
           type="button"
           data-bs-target="#trinh"
           data-bs-slide="prev"
+          aria-label="Xem ảnh trước"
         >
           <span class="carousel-icon-prev" aria-hidden="true"></span>
           <span class="visually-hidden">Trước</span>
@@ -109,6 +112,7 @@
           type="button"
           data-bs-target="#trinh"
           data-bs-slide="next"
+          aria-label="Xem ảnh tiếp theo"
         >
           <span class="carousel-icon-next" aria-hidden="true"></span>
           <span class="visually-hidden">Tiếp</span>
