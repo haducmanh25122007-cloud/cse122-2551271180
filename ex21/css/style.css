@@ -38,7 +38,7 @@ body {
 }
 
 .portal-layout {
-  width: min(100%, 1140px);
+  width: min(100%, 1060px);
   min-height: 540px;
   margin: 0 auto;
   display: grid;
@@ -55,6 +55,7 @@ body {
 
 .banner {
   grid-area: banner;
+  min-height: 84px;
   display: flex;
   align-items: center;
   gap: 14px;
