@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --explore-primary: #0d6efd;
+  --explore-page-bg: #f8f9fa;
+  --explore-surface: #ffffff;
+  --explore-text: #212529;
+  --explore-muted: #6c757d;
+  --explore-border: #dee2e6;
+  --explore-caption-bg: rgba(0, 0, 0, 0.54);
+}
