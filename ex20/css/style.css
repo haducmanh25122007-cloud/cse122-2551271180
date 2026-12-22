@@ -49,6 +49,7 @@
 
 html,
 body {
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -68,6 +69,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
 }
 
 .filter-lab {
@@ -96,7 +98,7 @@ img {
   text-align: center;
 }
 
-.anh-hoa {
+.rose-photo {
   display: block;
   width: min(100%, 260px);
   height: auto;
@@ -106,7 +108,7 @@ img {
   transition: filter 280ms ease, transform 280ms ease, opacity 280ms ease;
 }
 
-.dong-chu {
+.caption-title {
   margin: 0;
   font-family: var(--font-serif);
   font-size: clamp(1.85rem, 4vw, 2.5rem);
@@ -120,7 +122,7 @@ img {
   color: transparent;
 }
 
-.thanh-nut {
+.filter-controls {
   width: 100%;
   max-width: 720px;
   display: flex;
@@ -129,7 +131,7 @@ img {
   gap: var(--space-sm);
 }
 
-.nut-hieu-ung {
+.filter-btn {
   padding: 8px 14px;
   border: 1px solid var(--color-btn-border);
   border-radius: var(--radius-btn);
@@ -142,44 +144,44 @@ img {
   transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
-.nut-hieu-ung:hover {
+.filter-btn:hover {
   background-color: var(--color-btn-hover);
   border-color: var(--color-btn-active);
   transform: translateY(-1px);
 }
 
-.nut-hieu-ung.active {
+.filter-btn.active {
   border-color: var(--color-btn-active);
   background-color: var(--color-btn-active);
   color: var(--color-white);
 }
 
-.nut-hieu-ung.active:hover {
+.filter-btn.active:hover {
   background-color: var(--color-btn-active);
 }
 
-.nut-hieu-ung:active {
+.filter-btn:active {
   transform: translateY(0);
 }
 
-.nut-hieu-ung:focus-visible {
+.filter-btn:focus-visible {
   outline: 3px solid var(--color-gold-mid);
   outline-offset: 2px;
 }
 
-.anh-hoa.fx-gray { filter: grayscale(1); }
-.anh-hoa.fx-xray { filter: grayscale(1) invert(1) contrast(1.2); }
-.anh-hoa.fx-invert { filter: invert(1); }
-.anh-hoa.fx-fliph { filter: none; transform: scaleX(-1); }
-.anh-hoa.fx-flipv { filter: none; transform: scaleY(-1); }
-.anh-hoa.fx-glow { filter: drop-shadow(0 0 14px #f59e0b) brightness(1.15); }
-.anh-hoa.fx-shadow { filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75)); }
-.anh-hoa.fx-bold-shadow { filter: drop-shadow(10px 10px 4px rgba(0, 0, 0, 0.92)) contrast(1.15); }
-.anh-hoa.fx-drop-shadow { filter: drop-shadow(8px 10px 14px rgba(13, 110, 253, 0.65)); }
-.anh-hoa.fx-blur { filter: blur(4px); }
-.anh-hoa.fx-wave { filter: url("#song"); }
-.anh-hoa.fx-mask { filter: sepia(1) hue-rotate(190deg) saturate(2.2); }
-.anh-hoa.fx-alpha { filter: opacity(0.45); }
+.rose-photo.fx-gray { filter: grayscale(1); }
+.rose-photo.fx-xray { filter: grayscale(1) invert(1) contrast(1.2); }
+.rose-photo.fx-invert { filter: invert(1); }
+.rose-photo.fx-fliph { filter: none; transform: scaleX(-1); }
+.rose-photo.fx-flipv { filter: none; transform: scaleY(-1); }
+.rose-photo.fx-glow { filter: drop-shadow(0 0 14px #f59e0b) brightness(1.15); }
+.rose-photo.fx-shadow { filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75)); }
+.rose-photo.fx-bold-shadow { filter: drop-shadow(10px 10px 4px rgba(0, 0, 0, 0.92)) contrast(1.15); }
+.rose-photo.fx-drop-shadow { filter: drop-shadow(8px 10px 14px rgba(13, 110, 253, 0.65)); }
+.rose-photo.fx-blur { filter: blur(4px); }
+.rose-photo.fx-wave { filter: url("#song"); }
+.rose-photo.fx-mask { filter: sepia(1) hue-rotate(190deg) saturate(2.2); }
+.rose-photo.fx-alpha { filter: opacity(0.45); }
 
 @media (max-width: 768px) {
   body {
@@ -191,7 +193,7 @@ img {
     padding: 22px 18px;
   }
 
-  .thanh-nut {
+  .filter-controls {
     gap: 8px;
   }
 }
@@ -205,7 +207,7 @@ img {
     padding: 18px 14px;
   }
 
-  .nut-hieu-ung {
+  .filter-btn {
     padding: 7px 11px;
     font-size: 0.84rem;
   }
@@ -214,7 +216,7 @@ img {
 @media (prefers-color-scheme: dark) {
   :root {
     --color-page-bg: #0b0f14;
-    --color-frame-bg: #182026;
+    --color-frame-bg: #1c2226;
     --color-btn-bg: #1f2933;
     --color-btn-hover: #2d3a45;
     --color-btn-border: #3b4a59;
@@ -226,7 +228,7 @@ img {
     box-shadow: 0 20px 44px rgba(0, 0, 0, 0.65);
   }
 
-  .nut-hieu-ung.active {
+  .filter-btn.active {
     box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.35);
   }
 }
