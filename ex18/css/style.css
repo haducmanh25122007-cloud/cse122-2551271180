@@ -55,6 +55,8 @@ body {
 
 .article-header {
   margin-bottom: var(--space-md);
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--color-border-subtle);
 }
 
 .article-header h1 {
@@ -68,6 +70,7 @@ body {
 .article-header h1 span {
   display: block;
   margin-top: 4px;
+  color: var(--color-accent-green);
   font-size: 0.6em;
   font-weight: 400;
 }
