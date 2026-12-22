@@ -9,11 +9,12 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-1 py-7">
+  <a class="visually-hidden-focusable skip-link" href="#mainContent">Chuyển đến nội dung chính</a>
   <header class="container mb-7">
     <h1 class="text-center fg-primary fw-bold mb-0" id="exploreTitle">Khám phá điểm đến</h1>
   </header>
 
-  <main class="container" aria-labelledby="exploreTitle">
+  <main id="mainContent" class="container" aria-labelledby="exploreTitle">
     <section aria-label="Trình chiếu ảnh điểm đến">
       <div
         id="trinh"
@@ -170,13 +171,13 @@
       </div>
 
       <div class="tab-content bg-body border p-7 mt-5 rounded shadow-sm">
-        <div class="tab-pane show active" id="t1" role="tabpanel" aria-labelledby="tab-t1">
+        <div class="tab-pane show active" id="t1" role="tabpanel" aria-labelledby="tab-t1" tabindex="0">
           <p class="mb-0">Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.</p>
         </div>
-        <div class="tab-pane" id="t2" role="tabpanel" aria-labelledby="tab-t2">
+        <div class="tab-pane" id="t2" role="tabpanel" aria-labelledby="tab-t2" tabindex="0">
           <p class="mb-0">Ngày 1: Hà Nội - Hạ Long. Ngày 2: Quảng Bình - Sơn Đoòng. Ngày 3: Cao Bằng - Bản Giốc.</p>
         </div>
-        <div class="tab-pane" id="t3" role="tabpanel" aria-labelledby="tab-t3">
+        <div class="tab-pane" id="t3" role="tabpanel" aria-labelledby="tab-t3" tabindex="0">
           <p class="mb-0">Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).</p>
         </div>
       </div>
