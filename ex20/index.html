@@ -25,38 +25,35 @@
     <section class="khung-anh" aria-label="Khung xem trước hiệu ứng ảnh">
       <img
         id="roseImage"
-        class="anh-hoa fx-gray"
+        class="rose-photo fx-gray"
         src="images/hoahong.gif"
         alt="Hoa hồng minh họa hiệu ứng CSS3 Filter và SVG Filter"
         width="400"
         height="400"
         decoding="async"
       >
-      <p class="dong-chu">Special For You</p>
+      <p class="caption-title">Special For You</p>
     </section>
 
-    <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
-      <button type="button" class="nut-hieu-ung active" data-fx="fx-gray" aria-pressed="true">Gray</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-xray" aria-pressed="false">Xray</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-invert" aria-pressed="false">Invert</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-fliph" aria-pressed="false">FlipH</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-flipv" aria-pressed="false">FlipV</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-glow" aria-pressed="false">Glow</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-shadow" aria-pressed="false">Shadow</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-bold-shadow" aria-pressed="false">Bold Shadow</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-drop-shadow" aria-pressed="false">DropShadow</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-blur" aria-pressed="false">Blur</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-wave" aria-pressed="false">Wave</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-mask" aria-pressed="false">Mask</button>
-      <button type="button" class="nut-hieu-ung" data-fx="fx-alpha" aria-pressed="false">Alpha</button>
+    <div class="filter-controls" role="group" aria-label="Chọn hiệu ứng ảnh">
+      <button type="button" class="filter-btn active" data-fx="fx-gray" aria-pressed="true">Gray</button>
+      <button type="button" class="filter-btn" data-fx="fx-xray" aria-pressed="false">Xray</button>
+      <button type="button" class="filter-btn" data-fx="fx-invert" aria-pressed="false">Invert</button>
+      <button type="button" class="filter-btn" data-fx="fx-fliph" aria-pressed="false">FlipH</button>
+      <button type="button" class="filter-btn" data-fx="fx-flipv" aria-pressed="false">FlipV</button>
+      <button type="button" class="filter-btn" data-fx="fx-glow" aria-pressed="false">Glow</button>
+      <button type="button" class="filter-btn" data-fx="fx-shadow" aria-pressed="false">Shadow</button>
+      <button type="button" class="filter-btn" data-fx="fx-bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" class="filter-btn" data-fx="fx-drop-shadow" aria-pressed="false">DropShadow</button>
+      <button type="button" class="filter-btn" data-fx="fx-blur" aria-pressed="false">Blur</button>
+      <button type="button" class="filter-btn" data-fx="fx-wave" aria-pressed="false">Wave</button>
+      <button type="button" class="filter-btn" data-fx="fx-mask" aria-pressed="false">Mask</button>
+      <button type="button" class="filter-btn" data-fx="fx-alpha" aria-pressed="false">Alpha</button>
     </div>
 
     <p id="activeFilterStatus" class="sr-only" aria-live="polite">Hiệu ứng đang bật: Gray</p>
   </main>
 
-  <footer class="lab-footer sr-only">
-    <p>Phòng thí nghiệm hiệu ứng ảnh CSS3 Filter và SVG Filter.</p>
-  </footer>
-  <script src="js/script.js" defer></script>
+  <script src="js/script.js"></script>
 </body>
 </html>

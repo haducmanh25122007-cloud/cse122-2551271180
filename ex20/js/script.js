@@ -18,7 +18,7 @@
   ];
 
   const roseImage = document.getElementById('roseImage');
-  const filterButtons = Array.from(document.querySelectorAll('.nut-hieu-ung'));
+  const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
   const statusEl = document.getElementById('activeFilterStatus');
 
   if (!roseImage || !filterButtons.length) {
