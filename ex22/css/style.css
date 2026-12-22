@@ -23,7 +23,7 @@ body.toi {
   --the: #1e293b;
   --vien: #334155;
   --nhan: #60a5fa;
-  --nut-gat-nen: #2563eb;
+  --nut-gat-nen: #60a5fa;
   --nut-tron: #ffffff;
 }
 
@@ -31,6 +31,11 @@ body.toi {
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: clip;
 }
 
 body {
@@ -47,6 +52,7 @@ body {
 
 .khung-trang {
   width: min(100%, 820px);
+  min-width: 0;
   margin: 0 auto;
 }
 
@@ -56,6 +62,9 @@ body {
   justify-content: space-between;
   gap: 16px;
   margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--vien);
+  transition: border-color var(--transition-theme);
 }
 
 .thanh-dau h1 {
@@ -73,9 +82,19 @@ body {
   border: 0;
   border-radius: 999px;
   background-color: var(--nut-gat-nen);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.22);
   cursor: pointer;
   flex-shrink: 0;
-  transition: background-color var(--transition-theme);
+  transition: background-color var(--transition-theme), filter 160ms ease;
+}
+
+.cong-gat:hover {
+  filter: brightness(1.06);
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 3px;
 }
 
 .nut-tron {
@@ -94,6 +113,10 @@ body.toi .nut-tron {
   transform: translateX(32px);
 }
 
+.noi-dung {
+  margin-bottom: 6px;
+}
+
 .danh-sach-the {
   display: flex;
   flex-direction: column;
@@ -101,20 +124,31 @@ body.toi .nut-tron {
 }
 
 .the-thong-tin {
+  min-width: 0;
   padding: 20px 22px;
   border: 1px solid var(--vien);
   border-radius: var(--radius-the);
   background-color: var(--the);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+  overflow-wrap: break-word;
   transition:
     background-color var(--transition-theme),
     border-color var(--transition-theme),
     color var(--transition-theme);
 }
 
+.the-thong-tin:hover {
+  border-color: var(--nhan);
+}
+
+body.toi .the-thong-tin {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
 .the-thong-tin h2 {
   margin: 0 0 8px;
   color: var(--nhan);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 700;
   line-height: 1.35;
 }
@@ -127,63 +161,26 @@ body.toi .nut-tron {
 }
 
 .the-thong-tin code {
-  padding: 2px 6px;
-  border: 1px solid var(--vien);
-  border-radius: 5px;
-  background-color: var(--nen);
-  color: var(--nhan);
+  min-width: 0;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background-color: rgba(148, 163, 184, 0.14);
+  color: var(--chu);
   font-family: var(--font-mono);
-  font-size: 0.88em;
+  font-size: 0.9em;
+  overflow-wrap: break-word;
 }
 
 .chan-trang {
-  margin-top: 22px;
-  padding-top: 14px;
-  border-top: 1px solid var(--vien);
-  text-align: center;
-  transition: border-color var(--transition-theme);
+  margin-top: 18px;
+  text-align: left;
 }
 
 #themeStatus {
   margin: 0;
   color: var(--chu-phu);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
-}
-
-.the-thong-tin {
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
-}
-
-body.toi .the-thong-tin {
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
-}
-
-.cong-gat {
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.22);
-}
-
-.thanh-dau {
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--vien);
-  transition: border-color var(--transition-theme);
-}
-
-.noi-dung {
-  margin-bottom: 6px;
-}
-
-.the-thong-tin:hover {
-  border-color: var(--nhan);
-}
-
-.cong-gat:hover {
-  filter: brightness(1.06);
-}
-
-.cong-gat:focus-visible {
-  outline: 3px solid var(--nhan);
-  outline-offset: 3px;
 }
 
 @media (max-width: 768px) {
@@ -192,7 +189,7 @@ body.toi .the-thong-tin {
   }
 
   .the-thong-tin {
-    padding: 18px 18px;
+    padding: 18px;
   }
 }
 
@@ -215,18 +212,6 @@ body.toi .the-thong-tin {
   }
 }
 
-html,
-body {
-  overflow-x: clip;
-}
-
-.khung-trang,
-.the-thong-tin,
-.the-thong-tin code {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
-
 @media (prefers-color-scheme: dark) {
   body.toi {
     color-scheme: dark;
@@ -235,15 +220,6 @@ body {
   body:not(.toi) {
     color-scheme: light;
   }
-}
-
-body.toi .the-thong-tin code {
-  background-color: #0b1220;
-  border-color: #475569;
-}
-
-body.toi .cong-gat {
-  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(96, 165, 250, 0.35);
 }
 
 @media (prefers-reduced-motion: reduce) {

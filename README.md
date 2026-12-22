@@ -20,7 +20,7 @@ npm start
 
 ## Cách sử dụng
 
-Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex21/` (thay `ex21` bằng số bài tương ứng `ex01`–`ex21` để xem từng bài).
+Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa chỉ `http://localhost:8000/ex22/` (thay `ex22` bằng số bài tương ứng `ex01`–`ex22` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -45,6 +45,7 @@ Sau khi khởi động máy chủ cục bộ, mở trình duyệt tại địa c
 | 19 | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | [ex19](ex19/index.html) |
 | 20 | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | [ex20](ex20/index.html) |
 | 21 | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [ex21](ex21/index.html) |
+| 22 | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [ex22](ex22/index.html) |
 
 ## Ảnh chụp demo
 
@@ -99,6 +100,12 @@ Trang giới thiệu địa danh bố cục CSS Grid 2 cột (`300px 1fr`, ảnh
 Cổng thông tin 4 vùng xây dựng bằng `grid-template-areas: "banner banner banner" "menu main qc"`: Banner trên cùng nền đỏ `#C62828` kết hợp `images/Nen_banner.jpg` và `images/LogoTT.gif`, menu dọc trái rộng `200px` chuyển sắc `#C62828 → #8E0000`, vùng nội dung chính với thanh submenu vàng `#FFE082` và khung bài tập, cột quảng cáo phải `160px` hiển thị `images/Qcao01.gif` và `images/Qcao02.gif`, tự động gộp về 1 cột trên di động.
 
 ![Demo Bài 21 — Bố cục cổng thông tin 4 vùng với CSS Grid Areas](ex21/images/demo.png)
+
+### Bài 22 — Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+
+Trang chuyển đổi giao diện Sáng / Tối định nghĩa hệ thống biến màu CSS trong `:root` (chế độ Sáng: nền `#ffffff`, chữ `#0f172a`, thẻ `#f8fafc`, điểm nhấn `#2563eb`) và ghi đè trong `body.toi` (chế độ Tối mặc định: nền `#0f172a`, chữ `#f1f5f9`, thẻ `#1e293b`, điểm nhấn `#60a5fa`). JavaScript (`js/script.js`) xử lý công tắc gạt `#themeToggle` bật/tắt class `.toi`, cập nhật thuộc tính trợ năng `aria-checked`, dòng trạng thái `#themeStatus`, hiệu ứng chuyển màu mượt bằng `transition` và lưu lựa chọn vào `localStorage`.
+
+![Demo Bài 22 — Chuyển đổi giao diện Sáng Tối với CSS Variables và JS](ex22/images/demo.png)
 
 ## Tác giả & Liên hệ
 
