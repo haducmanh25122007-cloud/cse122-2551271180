@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --results-primary: #0d6efd;
+  --results-page-bg: #f8f9fa;
+  --results-surface: #ffffff;
+  --results-text: #212529;
+  --results-muted: #6c757d;
+  --results-border: #dee2e6;
+  --results-row-hover: rgba(13, 110, 253, 0.06);
+}
