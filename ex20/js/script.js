@@ -44,5 +44,22 @@
     }
   }
 
+  filterButtons.forEach((btn, index) => {
+    btn.addEventListener('click', () => {
+      applyFilter(btn.dataset.fx, btn.textContent.trim());
+    });
+
+    btn.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        const delta = event.key === 'ArrowRight' ? 1 : -1;
+        const nextIndex = (index + delta + filterButtons.length) % filterButtons.length;
+        const nextBtn = filterButtons[nextIndex];
+        nextBtn.focus();
+        applyFilter(nextBtn.dataset.fx, nextBtn.textContent.trim());
+      }
+    });
+  });
+
   applyFilter('fx-gray', 'Gray');
 })();
