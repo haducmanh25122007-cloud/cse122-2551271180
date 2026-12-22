@@ -9,11 +9,12 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-1 py-7">
+  <a class="visually-hidden-focusable skip-link" href="#mainContent">Chuyển đến nội dung chính</a>
   <header class="container mb-7">
     <h1 class="h2 text-center fg-danger fw-bold mb-0" id="scenicTitle">Danh lam thắng cảnh</h1>
   </header>
 
-  <main class="container" aria-labelledby="scenicTitle">
+  <main id="mainContent" class="container" aria-labelledby="scenicTitle">
     <section class="row g-7" aria-label="Danh sách 3 danh lam thắng cảnh">
       <div class="sm:col-6 lg:col-4">
         <article class="card h-100 shadow-sm">
@@ -128,7 +129,7 @@
         </details>
       </div>
     </section>
-    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle" aria-describedby="mdBody">
       <div class="dialog-header">
         <h5 class="dialog-title" id="mdTitle">Thông tin địa danh</h5>
         <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
