@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --travel-primary: #0d6efd;
+  --travel-surface: #ffffff;
+  --travel-page-bg: #f8f9fa;
+  --travel-text: #212529;
+  --travel-muted: #6c757d;
+  --travel-border: rgba(15, 23, 42, 0.08);
+  --travel-shadow-hover: 0 12px 28px rgba(13, 110, 253, 0.14);
+}
