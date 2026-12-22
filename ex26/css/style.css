@@ -7,4 +7,17 @@
   --club-muted: #6c757d;
   --club-border: #dee2e6;
   --club-focus-ring: rgba(25, 135, 84, 0.28);
+  --club-card-max-width: 720px;
+  --club-transition: 180ms ease;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
