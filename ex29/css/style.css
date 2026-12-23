@@ -125,3 +125,13 @@ footer {
   outline: 3px solid var(--results-primary);
   outline-offset: 2px;
 }
+
+@media (max-width: 768px) {
+  .card-body {
+    padding: 1.25rem;
+  }
+
+  .table-responsive .table {
+    font-size: 0.92rem;
+  }
+}
