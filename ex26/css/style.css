@@ -158,3 +158,13 @@ footer {
     margin-inline-end: 0 !important;
   }
 }
+
+.club-card,
+.club-card .card-header,
+.club-card .card-body,
+#frmClb .form-control,
+#frmClb .form-label {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
