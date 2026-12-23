@@ -114,3 +114,21 @@ footer {
   font-size: 0.88rem;
   letter-spacing: 0.01em;
 }
+
+.nav-pills .nav-link:not(.active):hover {
+  color: var(--explore-primary);
+}
+
+#trinh .carousel-overlay-controls .btn-icon:hover {
+  transform: scale(1.06);
+}
+
+#trinh .carousel-overlay-controls .btn-icon:active {
+  transform: scale(0.96);
+}
+
+button:focus-visible,
+.tab-pane:focus-visible {
+  outline: 3px solid var(--explore-primary);
+  outline-offset: 2px;
+}
