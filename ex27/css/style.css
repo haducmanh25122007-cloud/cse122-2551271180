@@ -54,3 +54,10 @@ main {
   letter-spacing: -0.01em;
   line-height: 1.25;
 }
+
+.card {
+  min-width: 0;
+  background-color: var(--scenic-surface);
+  border-color: var(--scenic-border);
+  overflow: hidden;
+}
