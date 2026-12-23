@@ -85,3 +85,12 @@ main {
 .table tbody td {
   font-variant-numeric: tabular-nums;
 }
+
+.table .badge {
+  min-width: 58px;
+  font-weight: 600;
+}
+
+.table-hover > tbody > tr:hover > * {
+  background-color: var(--results-row-hover);
+}
