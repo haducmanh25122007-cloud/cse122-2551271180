@@ -22,3 +22,29 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--scenic-page-bg);
+  color: var(--scenic-text);
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1080;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background-color: var(--scenic-danger);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
