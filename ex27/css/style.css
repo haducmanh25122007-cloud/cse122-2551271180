@@ -8,4 +8,17 @@
   --scenic-muted: #6c757d;
   --scenic-border: rgba(15, 23, 42, 0.1);
   --scenic-shadow-hover: 0 12px 26px rgba(220, 53, 69, 0.14);
+  --scenic-img-height: 175px;
+  --scenic-transition: 200ms ease;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
