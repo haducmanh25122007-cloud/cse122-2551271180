@@ -90,3 +90,17 @@ main {
   object-fit: cover;
   object-position: center;
 }
+
+.nav-pills .nav-link {
+  font-weight: 500;
+  transition: background-color var(--explore-transition), color var(--explore-transition);
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--explore-primary);
+  color: #ffffff;
+}
+
+#trinh .carousel-overlay-controls .btn-icon {
+  transition: background-color var(--explore-transition), transform var(--explore-transition);
+}
