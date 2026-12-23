@@ -55,3 +55,14 @@ main {
 .navbar-nav .nav-link {
   transition: opacity var(--travel-transition), color var(--travel-transition);
 }
+
+#hero {
+  background-color: var(--travel-surface);
+  border: 1px solid var(--travel-border);
+}
+
+#destinations .card {
+  background-color: var(--travel-surface);
+  border-color: var(--travel-border);
+  overflow: hidden;
+}
