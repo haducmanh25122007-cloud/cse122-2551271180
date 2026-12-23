@@ -110,3 +110,22 @@ main .card {
   border-top-color: var(--admin-border);
   font-size: 0.88rem;
 }
+
+#students .card {
+  transition: transform var(--admin-transition), box-shadow var(--admin-transition);
+}
+
+#students .card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--admin-card-shadow-hover);
+}
+
+.btn-solid:active {
+  transform: scale(0.98);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--admin-primary);
+  outline-offset: 2px;
+}
