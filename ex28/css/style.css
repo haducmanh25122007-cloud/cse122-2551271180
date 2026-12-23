@@ -58,3 +58,13 @@ main {
   letter-spacing: -0.01em;
   line-height: 1.25;
 }
+
+#trinh {
+  border: 1px solid var(--explore-border);
+  background-color: #000000;
+}
+
+.tab-content {
+  background-color: var(--explore-surface);
+  border-color: var(--explore-border);
+}
