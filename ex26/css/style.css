@@ -102,3 +102,9 @@ body {
   line-height: 1.5;
   overflow-wrap: break-word;
 }
+
+footer {
+  color: var(--club-muted);
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
+}
