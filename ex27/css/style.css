@@ -88,3 +88,22 @@ main {
   object-fit: cover;
   object-position: center;
 }
+
+#ac .accordion-icon {
+  flex-shrink: 0;
+  transition: transform var(--scenic-transition);
+}
+
+#ac .accordion-item[open] .accordion-icon {
+  transform: rotate(180deg);
+}
+
+#md {
+  background-color: var(--scenic-surface);
+  color: var(--scenic-text);
+  border-color: var(--scenic-border);
+}
+
+#mdBody {
+  line-height: 1.65;
+}
