@@ -7,4 +7,18 @@
   --admin-muted: #6c757d;
   --admin-border: rgba(15, 23, 42, 0.08);
   --admin-card-shadow-hover: 0 10px 24px rgba(15, 23, 42, 0.08);
+  --admin-sidebar-width: 230px;
+  --admin-progress-height: 6px;
+  --admin-transition: 180ms ease;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
