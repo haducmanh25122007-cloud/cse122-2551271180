@@ -104,3 +104,13 @@ main {
 #trinh .carousel-overlay-controls .btn-icon {
   transition: background-color var(--explore-transition), transform var(--explore-transition);
 }
+
+.tab-content {
+  min-height: 92px;
+}
+
+footer {
+  color: var(--explore-muted);
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
+}
