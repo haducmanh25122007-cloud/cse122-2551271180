@@ -52,3 +52,9 @@ main {
   font-weight: 600;
   text-decoration: none;
 }
+
+#exploreTitle {
+  color: var(--explore-primary);
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
