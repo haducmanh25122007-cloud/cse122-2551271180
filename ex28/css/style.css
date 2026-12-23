@@ -7,4 +7,18 @@
   --explore-muted: #6c757d;
   --explore-border: #dee2e6;
   --explore-caption-bg: rgba(0, 0, 0, 0.54);
+  --explore-max-width: 900px;
+  --explore-slide-height: 360px;
+  --explore-transition: 200ms ease;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
