@@ -7,4 +7,17 @@
   --results-muted: #6c757d;
   --results-border: #dee2e6;
   --results-row-hover: rgba(13, 110, 253, 0.06);
+  --results-max-width: 980px;
+  --results-transition: 180ms ease;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
