@@ -125,3 +125,17 @@ button:focus-visible {
   outline: 3px solid var(--travel-primary);
   outline-offset: 2px;
 }
+
+@media (max-width: 992px) {
+  #hero {
+    padding: 1.5rem;
+  }
+
+  #destinations .card-body {
+    padding: 1rem;
+  }
+
+  .card-img-top {
+    height: 165px;
+  }
+}
