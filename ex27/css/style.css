@@ -154,3 +154,26 @@ summary:focus-visible {
     padding: 0.9rem 1rem;
   }
 }
+
+@media (max-width: 576px) {
+  body {
+    padding-block: 1rem;
+  }
+
+  #scenicTitle {
+    font-size: 1.5rem;
+  }
+
+  .card-img-top {
+    height: 190px;
+  }
+
+  #ac .accordion-header {
+    font-size: 0.95rem;
+    padding: 0.85rem 1rem;
+  }
+
+  #md {
+    width: calc(100% - 1.5rem);
+  }
+}
