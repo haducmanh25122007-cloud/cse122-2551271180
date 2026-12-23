@@ -48,3 +48,9 @@ main {
   font-weight: 600;
   text-decoration: none;
 }
+
+#scenicTitle {
+  color: var(--scenic-danger);
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
