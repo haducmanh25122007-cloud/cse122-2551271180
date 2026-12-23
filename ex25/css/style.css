@@ -90,3 +90,13 @@ main {
   object-fit: cover;
   object-position: center;
 }
+
+#destinations .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+#destinations .card-body .btn-outline {
+  margin-top: auto;
+  transition: background-color var(--travel-transition), color var(--travel-transition), border-color var(--travel-transition);
+}
