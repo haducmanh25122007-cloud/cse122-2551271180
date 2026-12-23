@@ -33,6 +33,7 @@ body {
 
 main {
   flex: 1 0 auto;
+  min-width: 0;
 }
 
 .container {
@@ -55,6 +56,12 @@ main {
 .card {
   background-color: var(--results-surface);
   border-color: var(--results-border);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.card-body {
+  min-width: 0;
 }
 
 #resultsTableTitle {
@@ -70,6 +77,8 @@ main {
 .table-responsive {
   border: 1px solid var(--results-border);
   border-radius: 6px;
+  max-width: 100%;
+  overscroll-behavior-x: contain;
 }
 
 .table-responsive .table {
@@ -93,6 +102,11 @@ main {
 
 .table-hover > tbody > tr:hover > * {
   background-color: var(--results-row-hover);
+}
+
+.pagination {
+  flex-wrap: wrap;
+  row-gap: 0.5rem;
 }
 
 .pagination .page-link {
