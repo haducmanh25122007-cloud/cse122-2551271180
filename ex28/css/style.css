@@ -83,3 +83,10 @@ main {
   color: var(--explore-text);
   line-height: 1.65;
 }
+
+#trinh .carousel-item img {
+  width: 100%;
+  height: var(--explore-slide-height);
+  object-fit: cover;
+  object-position: center;
+}
