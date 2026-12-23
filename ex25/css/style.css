@@ -82,3 +82,11 @@ main {
   color: var(--travel-text);
   font-weight: 600;
 }
+
+.card-img-top {
+  display: block;
+  width: 100%;
+  height: var(--travel-card-img-height);
+  object-fit: cover;
+  object-position: center;
+}
