@@ -105,3 +105,9 @@ main {
   border-color: var(--results-primary);
   color: #ffffff;
 }
+
+footer {
+  color: var(--results-muted);
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
+}
