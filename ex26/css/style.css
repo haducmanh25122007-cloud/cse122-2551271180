@@ -108,3 +108,18 @@ footer {
   font-size: 0.88rem;
   letter-spacing: 0.01em;
 }
+
+#frmClb .btn-solid:hover {
+  filter: brightness(0.95);
+}
+
+#frmClb .btn-solid:active {
+  transform: scale(0.98);
+}
+
+#frmClb .btn-solid:focus-visible,
+#frmClb .radio:focus-visible,
+#frmClb .check:focus-visible {
+  outline: 3px solid var(--club-success);
+  outline-offset: 2px;
+}
