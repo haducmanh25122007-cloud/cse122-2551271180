@@ -65,3 +65,13 @@ body {
 #frmClb .form-field label {
   cursor: pointer;
 }
+
+#frmClb .form-label {
+  color: var(--club-text);
+  font-size: 0.94rem;
+}
+
+#frmClb .form-control::placeholder {
+  color: var(--club-muted);
+  opacity: 0.85;
+}
