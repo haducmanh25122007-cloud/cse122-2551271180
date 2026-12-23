@@ -80,3 +80,11 @@ main {
   color: var(--scenic-text);
   line-height: 1.6;
 }
+
+.card-img-top {
+  display: block;
+  width: 100%;
+  height: var(--scenic-img-height);
+  object-fit: cover;
+  object-position: center;
+}
