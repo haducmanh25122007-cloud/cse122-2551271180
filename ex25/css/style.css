@@ -106,3 +106,22 @@ main {
   font-size: 0.92rem;
   letter-spacing: 0.01em;
 }
+
+#destinations .card {
+  transition: transform var(--travel-transition), box-shadow var(--travel-transition);
+}
+
+#destinations .card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--travel-shadow-hover);
+}
+
+#destinations .btn-outline:active {
+  transform: scale(0.98);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--travel-primary);
+  outline-offset: 2px;
+}
