@@ -68,3 +68,18 @@ main {
   background-color: var(--explore-surface);
   border-color: var(--explore-border);
 }
+
+#trinh .carousel-item .position-absolute {
+  background-color: var(--explore-caption-bg);
+  max-width: calc(100% - 32px);
+}
+
+#trinh .carousel-item h5 {
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.tab-pane p {
+  color: var(--explore-text);
+  line-height: 1.65;
+}
