@@ -132,3 +132,18 @@ button:focus-visible,
   outline: 3px solid var(--explore-primary);
   outline-offset: 2px;
 }
+
+@media (max-width: 768px) {
+  #trinh .carousel-item img {
+    height: 290px;
+  }
+
+  #trinh .carousel-item .position-absolute {
+    padding: 0.5rem 1rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .tab-content {
+    padding: 1.15rem;
+  }
+}
