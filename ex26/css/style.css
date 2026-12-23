@@ -133,3 +133,28 @@ footer {
     gap: 0.75rem 1.25rem;
   }
 }
+
+@media (max-width: 576px) {
+  body {
+    padding-block: 1rem;
+  }
+
+  .club-card .card-header {
+    padding: 0.85rem 1rem;
+  }
+
+  .club-card .card-body {
+    padding: 1rem;
+  }
+
+  #frmClb .text-end {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+
+  #frmClb .text-end .btn-solid {
+    width: 100%;
+    margin-inline-end: 0 !important;
+  }
+}
