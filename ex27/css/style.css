@@ -177,3 +177,15 @@ summary:focus-visible {
     width: calc(100% - 1.5rem);
   }
 }
+
+.card-body,
+#ac .accordion-header,
+#ac .accordion-body,
+#md .dialog-body {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+#md {
+  max-width: min(500px, calc(100vw - 1.5rem));
+}
