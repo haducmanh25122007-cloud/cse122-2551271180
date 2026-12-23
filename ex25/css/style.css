@@ -164,3 +164,15 @@ button:focus-visible {
     font-size: 0.86rem;
   }
 }
+
+.navbar,
+#hero,
+#destinations .card,
+#destinations .card-body {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+#menu.drawer {
+  max-width: 100vw;
+}
