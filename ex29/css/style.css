@@ -111,3 +111,17 @@ footer {
   font-size: 0.88rem;
   letter-spacing: 0.01em;
 }
+
+.pagination .page-item:not(.active):not(.disabled) .page-link:hover {
+  color: var(--results-primary);
+}
+
+.pagination .page-link:active {
+  transform: scale(0.97);
+}
+
+.pagination .page-link:focus-visible,
+.table-responsive:focus-visible {
+  outline: 3px solid var(--results-primary);
+  outline-offset: 2px;
+}
