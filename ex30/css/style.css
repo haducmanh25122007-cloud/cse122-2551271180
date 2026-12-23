@@ -46,6 +46,9 @@ body {
 .sidebar {
   width: var(--admin-sidebar-width);
   flex: 0 0 auto;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .sidebar .nav-link {
@@ -65,6 +68,13 @@ main.col {
 main .card {
   background-color: var(--admin-surface);
   border: 1px solid var(--admin-border);
+  min-width: 0;
+  max-width: 100%;
+}
+
+#students > div,
+#students .card-body {
+  min-width: 0;
 }
 
 #dashboardTitle {
@@ -100,6 +110,11 @@ main .card {
   border-color: var(--admin-border);
 }
 
+#assignments .list-group-item > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 #assignments .badge {
   font-weight: 600;
   white-space: nowrap;
@@ -109,6 +124,7 @@ main .card {
   color: var(--admin-muted);
   border-top-color: var(--admin-border);
   font-size: 0.88rem;
+  overflow-wrap: anywhere;
 }
 
 #students .card {
