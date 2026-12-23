@@ -147,3 +147,38 @@ button:focus-visible,
     padding: 1.15rem;
   }
 }
+
+@media (max-width: 576px) {
+  body {
+    padding-block: 1rem;
+  }
+
+  #exploreTitle {
+    font-size: 1.55rem;
+  }
+
+  #trinh .carousel-item img {
+    height: 220px;
+  }
+
+  #trinh .carousel-item .position-absolute {
+    padding: 0.45rem 0.75rem;
+    margin-bottom: 2rem;
+    font-size: 0.85rem;
+  }
+
+  #trinh .carousel-item h5 {
+    font-size: 1rem;
+  }
+
+  .nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .nav-pills .nav-link {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.88rem;
+  }
+}
