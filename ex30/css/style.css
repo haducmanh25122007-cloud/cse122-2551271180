@@ -87,3 +87,20 @@ main .card {
   height: var(--admin-progress-height);
   border-radius: 999px;
 }
+
+#assignments .card-header {
+  background-color: var(--admin-surface);
+  color: var(--admin-text);
+  border-bottom-color: var(--admin-border);
+}
+
+#assignments .list-group-item {
+  gap: 12px;
+  background-color: var(--admin-surface);
+  border-color: var(--admin-border);
+}
+
+#assignments .badge {
+  font-weight: 600;
+  white-space: nowrap;
+}
