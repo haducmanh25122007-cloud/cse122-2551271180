@@ -66,3 +66,19 @@ main {
   border-color: var(--travel-border);
   overflow: hidden;
 }
+
+#heroTitle {
+  color: var(--travel-text);
+  letter-spacing: -0.02em;
+}
+
+#hero p,
+#destinations .card-text {
+  color: var(--travel-muted);
+  line-height: 1.55;
+}
+
+#destinations .card-title {
+  color: var(--travel-text);
+  font-weight: 600;
+}
