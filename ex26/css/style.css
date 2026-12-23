@@ -56,3 +56,12 @@ body {
   border-bottom-color: var(--club-success);
   letter-spacing: 0.01em;
 }
+
+#frmClb .form-field,
+#frmClb .form-group {
+  min-width: 0;
+}
+
+#frmClb .form-field label {
+  cursor: pointer;
+}
