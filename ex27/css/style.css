@@ -61,3 +61,22 @@ main {
   border-color: var(--scenic-border);
   overflow: hidden;
 }
+
+.card-title {
+  color: var(--scenic-text);
+  font-weight: 600;
+}
+
+.card-text {
+  color: var(--scenic-muted);
+  line-height: 1.55;
+}
+
+#ac .accordion-header {
+  font-weight: 600;
+}
+
+#ac .accordion-body {
+  color: var(--scenic-text);
+  line-height: 1.6;
+}
