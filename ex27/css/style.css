@@ -140,3 +140,17 @@ summary:focus-visible {
   outline: 3px solid var(--scenic-primary);
   outline-offset: 2px;
 }
+
+@media (max-width: 992px) {
+  .card-img-top {
+    height: 165px;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  #ac .accordion-body {
+    padding: 0.9rem 1rem;
+  }
+}
