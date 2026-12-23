@@ -75,3 +75,19 @@ body {
   color: var(--club-muted);
   opacity: 0.85;
 }
+
+#frmClb textarea.form-control {
+  resize: vertical;
+  min-height: 92px;
+}
+
+#frmClb .form-control,
+#frmClb .radio,
+#frmClb .check {
+  transition: border-color var(--club-transition), box-shadow var(--club-transition);
+}
+
+#frmClb .form-control:focus {
+  border-color: var(--club-success);
+  box-shadow: 0 0 0 0.22rem var(--club-focus-ring);
+}
