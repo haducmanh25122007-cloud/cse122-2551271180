@@ -81,3 +81,9 @@ main .card {
   color: var(--admin-text);
   font-size: 0.96rem;
 }
+
+.progress {
+  --bs-progress-height: var(--admin-progress-height);
+  height: var(--admin-progress-height);
+  border-radius: 999px;
+}
