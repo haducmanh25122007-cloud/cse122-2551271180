@@ -91,3 +91,14 @@ body {
   border-color: var(--club-success);
   box-shadow: 0 0 0 0.22rem var(--club-focus-ring);
 }
+
+#frmClb .btn-solid {
+  font-weight: 600;
+  transition: transform var(--club-transition), filter var(--club-transition);
+}
+
+#ketQua {
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
