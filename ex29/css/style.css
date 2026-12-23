@@ -135,3 +135,26 @@ footer {
     font-size: 0.92rem;
   }
 }
+
+@media (max-width: 576px) {
+  body {
+    padding-block: 1rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  #resultsTableTitle {
+    font-size: 1.25rem;
+  }
+
+  .badge-lg {
+    font-size: 0.82rem;
+  }
+
+  .pagination .page-link {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.88rem;
+  }
+}
