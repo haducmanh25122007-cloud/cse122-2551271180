@@ -121,3 +121,22 @@ footer {
   font-size: 0.88rem;
   letter-spacing: 0.01em;
 }
+
+.card {
+  transition: transform var(--scenic-transition), box-shadow var(--scenic-transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--scenic-shadow-hover);
+}
+
+.btn-solid:active {
+  transform: scale(0.98);
+}
+
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--scenic-primary);
+  outline-offset: 2px;
+}
