@@ -66,3 +66,12 @@ main {
   font-weight: 600;
   white-space: nowrap;
 }
+
+.table-responsive {
+  border: 1px solid var(--results-border);
+  border-radius: 6px;
+}
+
+.table-responsive .table {
+  min-width: 600px;
+}
