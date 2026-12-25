@@ -75,6 +75,8 @@
               data-title="Vịnh Hạ Long"
               data-season="Tháng 3–5 &amp; 9–11"
               data-tip="Gợi ý 2 ngày 1 đêm trên du thuyền, chèo kayak hang Luồn và ngắm bình minh trên boong tàu."
+              aria-controls="destinationPreview"
+              aria-expanded="false"
               aria-label="Xem thêm về Vịnh Hạ Long"
             >Xem thêm</a>
           </div>
@@ -101,6 +103,8 @@
               data-title="Thác Bản Giốc"
               data-season="Tháng 9–10 (mùa nước đẹp)"
               data-tip="Gợi ý kết hợp động Ngườm Ngao và chùa Phật Tích Trúc Lâm Bản Giốc trong hành trình 2 ngày 1 đêm."
+              aria-controls="destinationPreview"
+              aria-expanded="false"
               aria-label="Xem thêm về Thác Bản Giốc"
             >Xem thêm</a>
           </div>
@@ -127,6 +131,8 @@
               data-title="Đỉnh Fansipan"
               data-season="Tháng 10–12 &amp; 3–4"
               data-tip="Nên đi cáp treo buổi sáng sớm để săn biển mây và mang áo khoác giữ ấm khi nhiệt độ xuống dưới 12°C."
+              aria-controls="destinationPreview"
+              aria-expanded="false"
               aria-label="Xem thêm về Đỉnh Fansipan"
             >Xem thêm</a>
           </div>
@@ -185,6 +191,19 @@
       });
     });
 
+    const syncPreviewExpanded = (activeLink) => {
+      previewLinks.forEach((item) => {
+        item.setAttribute('aria-expanded', item === activeLink ? 'true' : 'false');
+      });
+    };
+
+    const closePreview = () => {
+      if (!previewBox || previewBox.classList.contains('d-none')) return;
+      previewBox.classList.add('d-none');
+      syncPreviewExpanded(null);
+      lastTrigger?.focus();
+    };
+
     previewLinks.forEach((link) => {
       link.addEventListener('click', (event) => {
         if (!previewBox || !previewTitle || !previewSeason || !previewTip) return;
@@ -194,14 +213,17 @@
         previewSeason.textContent = `Mùa đẹp nhất: ${link.dataset.season || 'Quanh năm'}`;
         previewTip.textContent = link.dataset.tip || '';
         previewBox.classList.remove('d-none');
+        syncPreviewExpanded(link);
         previewBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     });
 
-    previewClose?.addEventListener('click', () => {
-      if (!previewBox) return;
-      previewBox.classList.add('d-none');
-      lastTrigger?.focus();
+    previewClose?.addEventListener('click', closePreview);
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closePreview();
+      }
     });
   </script>
 </body>
