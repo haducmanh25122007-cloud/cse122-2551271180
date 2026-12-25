@@ -186,4 +186,26 @@ button:focus-visible {
     --travel-border: rgba(148, 163, 184, 0.24);
     --travel-shadow-hover: 0 12px 28px rgba(13, 110, 253, 0.28);
   }
+
+  #hero,
+  #destinations .card {
+    background-color: var(--travel-surface);
+    border-color: var(--travel-border);
+  }
+
+  #menu.drawer {
+    background-color: var(--travel-surface);
+    color: var(--travel-text);
+    border-color: var(--travel-border);
+  }
+
+  #destinations .card-body .btn-outline {
+    color: #93c5fd;
+    border-color: var(--travel-primary);
+  }
+
+  #destinations .card-body .btn-outline:hover {
+    background-color: var(--travel-primary);
+    color: #ffffff;
+  }
 }
