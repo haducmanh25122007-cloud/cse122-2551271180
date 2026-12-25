@@ -14,7 +14,6 @@
 
 html,
 body {
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -54,13 +53,13 @@ main {
   text-decoration: none;
 }
 
-#exploreTitle {
+.explore-title {
   color: var(--explore-primary);
   letter-spacing: -0.01em;
   line-height: 1.25;
 }
 
-#trinh {
+.explore-carousel {
   border: 1px solid var(--explore-border);
   background-color: #000000;
   max-width: 100%;
@@ -75,14 +74,15 @@ main {
   overflow-wrap: anywhere;
 }
 
-#trinh .carousel-item .position-absolute {
+.explore-caption {
   background-color: var(--explore-caption-bg);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   max-width: calc(100% - 32px);
   overflow-wrap: anywhere;
-  backdrop-filter: blur(2px);
+  backdrop-filter: blur(4px);
 }
 
-#trinh .carousel-item h5 {
+.explore-caption h5 {
   margin-bottom: 4px;
   font-weight: 700;
 }
@@ -92,7 +92,7 @@ main {
   line-height: 1.65;
 }
 
-#trinh .carousel-item img {
+.explore-carousel .carousel-item img {
   display: block;
   width: 100%;
   height: var(--explore-slide-height);
@@ -110,7 +110,7 @@ main {
   color: #ffffff;
 }
 
-#trinh .carousel-overlay-controls .btn-icon {
+.explore-carousel .carousel-overlay-controls .btn-icon {
   transition: background-color var(--explore-transition), transform var(--explore-transition);
 }
 
@@ -124,11 +124,11 @@ footer {
   color: var(--explore-primary);
 }
 
-#trinh .carousel-overlay-controls .btn-icon:hover {
+.explore-carousel .carousel-overlay-controls .btn-icon:hover {
   transform: scale(1.06);
 }
 
-#trinh .carousel-overlay-controls .btn-icon:active {
+.explore-carousel .carousel-overlay-controls .btn-icon:active {
   transform: scale(0.96);
 }
 
@@ -139,11 +139,11 @@ button:focus-visible,
 }
 
 @media (max-width: 768px) {
-  #trinh .carousel-item img {
+  .explore-carousel .carousel-item img {
     height: 290px;
   }
 
-  #trinh .carousel-item .position-absolute {
+  .explore-caption {
     padding: 0.5rem 1rem;
     margin-bottom: 2.25rem;
   }
@@ -158,21 +158,21 @@ button:focus-visible,
     padding-block: 1rem;
   }
 
-  #exploreTitle {
+  .explore-title {
     font-size: 1.55rem;
   }
 
-  #trinh .carousel-item img {
+  .explore-carousel .carousel-item img {
     height: 220px;
   }
 
-  #trinh .carousel-item .position-absolute {
+  .explore-caption {
     padding: 0.45rem 0.75rem;
     margin-bottom: 2rem;
     font-size: 0.85rem;
   }
 
-  #trinh .carousel-item h5 {
+  .explore-caption h5 {
     font-size: 1rem;
   }
 
@@ -198,11 +198,11 @@ button:focus-visible,
     --explore-caption-bg: rgba(15, 23, 42, 0.74);
   }
 
-  #exploreTitle {
+  .explore-title {
     color: #93c5fd;
   }
 
-  #trinh,
+  .explore-carousel,
   .tab-content {
     border-color: var(--explore-border);
   }
@@ -224,12 +224,12 @@ button:focus-visible,
 
 @media (prefers-reduced-motion: reduce) {
   .nav-pills .nav-link,
-  #trinh .carousel-overlay-controls .btn-icon {
+  .explore-carousel .carousel-overlay-controls .btn-icon {
     transition: none;
   }
 
-  #trinh .carousel-overlay-controls .btn-icon:hover,
-  #trinh .carousel-overlay-controls .btn-icon:active {
+  .explore-carousel .carousel-overlay-controls .btn-icon:hover,
+  .explore-carousel .carousel-overlay-controls .btn-icon:active {
     transform: none;
   }
 }
