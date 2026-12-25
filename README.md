@@ -1,75 +1,68 @@
-# CSE122 — Bài tập thực hành Lập trình Web cơ bản
+# CSE122 — Thực hành Lập trình Web cơ bản
 
 ## Mô tả
 
-Repository lưu trữ mã nguồn các bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)**, mỗi bài đặt độc lập trong `exXX/` theo chuẩn nộp KTZSmartLMS.
+Mã nguồn 30 bài thực hành môn **CSE122**, đặt độc lập trong `ex01/`–`ex30/` theo chuẩn KTZSmartLMS.
 
 ## Công nghệ sử dụng
 
-HTML5 Semantic · CSS3 (`:root`, Grid/Flexbox, Responsive, Dark Mode, `prefers-reduced-motion`) · JavaScript ES6+ · Bootstrap 6 (`6.0.0-alpha.2` CDN, ES module).
+HTML5 Semantic · CSS3 (`:root`, Grid/Flex, Responsive, Dark Mode) · JS ES6+ (`defer`/module) · Bootstrap 6 (`6.0.0-alpha.2` CDN).
 
 ## Cài đặt & Chạy
-
-Không cần cài thư viện ngoài. Chạy máy chủ cục bộ tại gốc repo:
 
 ```sh
 python -m http.server 8000
 ```
 
-hoặc: `npm start`
+hoặc `npm start`
 
 ## Tác giả & Liên hệ
 
-- **Họ và tên:** Hà Đức Mạnh
-- **Mã sinh viên:** `2551271180`
+- **Họ tên:** Hà Đức Mạnh · **MSV:** `2551271180`
 - **GitHub:** <a href="https://github.com/haducmanh25122007-cloud/cse122-2551271180" target="_blank" rel="noopener noreferrer">haducmanh25122007-cloud/cse122-2551271180</a>
 - **Email:** `haducmanh25122007@gmail.com`
 
 ## Cách sử dụng
 
-Mở trình duyệt tại `http://localhost:8000/ex30/` (thay `ex30` bằng `ex01`–`ex30` để xem từng bài).
+Mở `http://localhost:8000/exXX/` (`ex01`–`ex30`).
 
-| Bài | Nội dung | Mã nguồn |
-| --- | --- | --- |
-| 01–05 | [ex01](ex01/index.html) Thơ · [ex02](ex02/index.html) TQ · [ex03](ex03/index.html) Hạ Long · [ex04](ex04/index.html) Đà Nẵng · [ex05](ex05/index.html) Hoa tươi | `ex01`–`ex05` |
-| 06–10 | [ex06](ex06/index.html) Ẩm thực · [ex07](ex07/index.html) Double Rich · [ex08](ex08/index.html) Portal · [ex09](ex09/index.html) Hồ sơ · [ex10](ex10/index.html) Liên hệ | `ex06`–`ex10` |
-| 11–15 | [ex11](ex11/index.html) Gallery · [ex12](ex12/index.html) Lịch · [ex13](ex13/index.html) Đồng hồ · [ex14](ex14/index.html) 6 kỳ quan · [ex15](ex15/index.html) Máy tính | `ex11`–`ex15` |
-| 16–19 | [ex16](ex16/index.html) To-do · [ex17](ex17/index.html) Form JS · [ex18](ex18/index.html) Điên điển · [ex19](ex19/index.html) Mũi Né | `ex16`–`ex19` |
-| 20–24 | [ex20](ex20/index.html) CSS3/SVG · [ex21](ex21/index.html) Grid Areas · [ex22](ex22/index.html) Sáng/Tối · [ex23](ex23/index.html) Hover Zoom · [ex24](ex24/index.html) Pricing | `ex20`–`ex24` |
-| 25 | Trang du lịch với Navbar Drawer & Grid | [ex25/index.html](ex25/index.html) |
-| 26 | Form đăng ký CLB Lập trình Web | [ex26/index.html](ex26/index.html) |
-| 27 | Danh lam thắng cảnh (Modal & Accordion) | [ex27/index.html](ex27/index.html) |
-| 28 | Khám phá điểm đến (Carousel & Tabs) | [ex28/index.html](ex28/index.html) |
-| 29 | Bảng kết quả học tập & Phân trang | [ex29/index.html](ex29/index.html) |
-| 30 | Bảng điều khiển quản trị Admin Dashboard | [ex30/index.html](ex30/index.html) |
-
-- **Ảnh demo Bài 20–24:** [ex20](docs/demos/ex20.png) · [ex21](docs/demos/ex21.png) · [ex22](docs/demos/ex22.png) · [ex23](docs/demos/ex23.png) · [ex24](docs/demos/ex24.png)
-
-## Thông số thiết kế & Demo (Bài 25–30)
-
-| Bài | Trọng tâm Bootstrap 6 & Tương tác |
+| Nhóm | Liên kết |
 | --- | --- |
-| **ex25** | Navbar `lg:navbar-expand bg-primary` + Drawer `#menu`, Hero `.p-7.rounded-5`, lưới 3 cột `.md:col-4`, ảnh `180px`, xem nhanh `#destinationPreview` + `Escape`, hover zoom |
-| **ex26** | Card `.club-card` rộng `720px`, `#frmClb` (`row g-5`), `select.form-control`, `.radio`/`.check`, ES6+ `js/script.js` (`defer`), đếm `0/300`, `#ketQua` + reset |
-| **ex27** | Lưới `sm:col-6 lg:col-4`, ảnh `175px`, `<dialog id="md">` (`show.bs.dialog`, `#mdDuration`, Esc/backdrop), Accordion `#ac` |
-| **ex28** | Khung `900px`, Carousel `#trinh` ảnh `360px` (`#slideCounter`, phím mũi tên), Pills + Tabs `#t1`–`#t3`, 3 ảnh gốc |
-| **ex29** | `.table-responsive`, `thead` tối, Badge `Học kỳ 2 - 2026`, phân trang 3 trang/15 SV (`#paginationSummary`, phím mũi tên) |
-| **ex30** | Sidebar `230px`, 4 KPI (`.progress` `6px`), `list-group-flush` 4 chương, `<dialog id="addAssignmentDialog">` thêm bài tập |
+| 01–06 | [ex01](ex01/index.html) · [ex02](ex02/index.html) · [ex03](ex03/index.html) · [ex04](ex04/index.html) · [ex05](ex05/index.html) · [ex06](ex06/index.html) |
+| 07–12 | [ex07](ex07/index.html) · [ex08](ex08/index.html) · [ex09](ex09/index.html) · [ex10](ex10/index.html) · [ex11](ex11/index.html) · [ex12](ex12/index.html) |
+| 13–18 | [ex13](ex13/index.html) · [ex14](ex14/index.html) · [ex15](ex15/index.html) · [ex16](ex16/index.html) · [ex17](ex17/index.html) · [ex18](ex18/index.html) |
+| 19–25 | [ex19](ex19/index.html) · [ex20](ex20/index.html) · [ex21](ex21/index.html) · [ex22](ex22/index.html) · [ex23](ex23/index.html) · [ex24](ex24/index.html) · [ex25](ex25/index.html) |
 
-### Bài 25 — CSE.TLU Travel
-![Demo Bài 25](docs/demos/ex25.png)
+Demo 20–25: [20](docs/demos/ex20.png) · [21](docs/demos/ex21.png) · [22](docs/demos/ex22.png) · [23](docs/demos/ex23.png) · [24](docs/demos/ex24.png) · [25](docs/demos/ex25.png)
 
-### Bài 26 — Đăng ký CLB Lập trình Web
-![Demo Bài 26](docs/demos/ex26.png)
+## Chi tiết Bài 26–30 (Bootstrap 6)
 
-### Bài 27 — Danh lam thắng cảnh
-![Demo Bài 27](docs/demos/ex27.png)
+### Bài 26 — Form đăng ký CLB Lập trình Web
+- **Tệp:** `ex26/{index.html,css/style.css,js/script.js}` (`defer`).
+- **Tính năng:** `.club-card` `720px`, `form.row.g-5`, `data-bs-validate`, `select.form-control`, `.radio`/`.check`, ES6+ validate, đếm `0/300`, `#ketQua` (`role="alert"`), reset, Dark Mode.
+- **Responsive:** `1440`/`768`/`390px` (0 tràn ngang, giữ `p-7`/`py-7`).
+- ![Demo 26](docs/demos/ex26.png)
 
-### Bài 28 — Khám phá điểm đến
-![Demo Bài 28](docs/demos/ex28.png)
+### Bài 27 — Danh lam thắng cảnh (Card, Dialog & Accordion)
+- **Tệp:** `ex27/{index.html,css/style.css,js/script.js,images/}` (3 ảnh gốc).
+- **Tính năng:** `sm:col-6 lg:col-4`, ảnh cố định `175px`, `<dialog id="md">` (`show.bs.dialog`, ARIA, focus return), Accordion `<details name="ac">`, Dark Mode.
+- **Responsive:** `1440` (3 cột) · `768` (2 cột) · `390px` (1 cột, ảnh `175px`, 0 tràn).
+- ![Demo 27](docs/demos/ex27.png)
 
-### Bài 29 — Bảng kết quả học tập
-![Demo Bài 29](docs/demos/ex29.png)
+### Bài 28 — Khám phá điểm đến (Carousel & Tabs)
+- **Tệp:** `ex28/{index.html,css/style.css,js/script.js,images/}` (3 ảnh gốc).
+- **Tính năng:** Khung `900px`, Carousel `#trinh` `360px` (`bg-black bg-opacity-50`, `#slideCounter`, `aria-controls`), Nav Pills + `#t1`–`#t3`, phím mũi tên, Dark Mode giữ `#0d6efd`.
+- **Responsive:** `1440`/`768`/`390px` (ảnh `360px`, pills xuống dòng, 0 tràn).
+- ![Demo 28](docs/demos/ex28.png)
+
+### Bài 29 — Bảng kết quả học tập & Phân trang
+- **Tệp:** `ex29/{index.html,css/style.css,js/script.js}` (module).
+- **Tính năng:** `.table-responsive`, `thead data-bs-theme="dark"`, badge `Học kỳ 2 - 2026`, 3 trang/15 SV, `aria-current="page"`, phím mũi tên/`Home`/`End`, Dark Mode.
+- **Responsive:** `1440`/`768`/`390px` (cuộn bảng nội bộ, 0 tràn trang).
+- ![Demo 29](docs/demos/ex29.png)
 
 ### Bài 30 — Admin Dashboard
-![Demo Bài 30](docs/demos/ex30.png)
+- **Tệp:** `ex30/{index.html,css/style.css,js/script.js}` (module).
+- **Tính năng:** Sidebar `230px`, 4 KPI `border-0` (`.progress` `6px`), `list-group-flush` (header `bg-white`), `<dialog id="addAssignmentDialog">`, notice đóng được, Dark Mode.
+- **Responsive:** `1440`/`768px` (sidebar `230px`, 4 KPI) · `390px` (menu 2×2, 0 tràn).
+- ![Demo 30](docs/demos/ex30.png)
