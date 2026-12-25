@@ -146,6 +146,23 @@ main .card {
   overflow-wrap: anywhere;
 }
 
+.dashboard-notice {
+  border: 1px solid var(--admin-primary);
+  overflow-wrap: break-word;
+}
+
+.dashboard-dialog {
+  background-color: var(--admin-surface);
+  color: var(--admin-text);
+  border-color: var(--admin-border);
+  width: min(460px, calc(100vw - 1.5rem));
+}
+
+.dashboard-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(3px);
+}
+
 .btn-solid:active {
   transform: scale(0.98);
 }
@@ -232,6 +249,34 @@ button:focus-visible {
   .dashboard-footer {
     color: var(--admin-muted);
     border-top-color: var(--admin-border);
+  }
+
+  .dashboard-notice {
+    background-color: rgba(13, 110, 253, 0.16);
+    color: var(--admin-text);
+    border-color: var(--admin-primary);
+  }
+
+  .dashboard-dialog {
+    background-color: var(--admin-surface);
+    color: var(--admin-text);
+    border-color: var(--admin-border);
+  }
+
+  .dashboard-dialog::backdrop {
+    background-color: rgba(2, 6, 23, 0.72);
+  }
+
+  .dashboard-dialog .dialog-header,
+  .dashboard-dialog .dialog-footer {
+    border-color: var(--admin-border);
+  }
+
+  .dashboard-dialog .form-control,
+  .dashboard-dialog select option {
+    background-color: #0f172a;
+    color: var(--admin-text);
+    border-color: var(--admin-border);
   }
 }
 
