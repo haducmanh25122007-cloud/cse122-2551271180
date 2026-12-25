@@ -80,6 +80,15 @@ body {
   min-height: 92px;
 }
 
+.club-form select.form-control {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.club-form select.form-control::picker-icon {
+  display: none;
+}
+
 .club-char-counter {
   margin-top: 0.3rem;
   font-size: 0.8rem;
