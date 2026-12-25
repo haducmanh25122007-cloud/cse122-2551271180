@@ -65,6 +65,7 @@ main {
   background-color: var(--travel-surface);
   border-color: var(--travel-border);
   overflow: hidden;
+  transition: transform var(--travel-transition), box-shadow var(--travel-transition);
 }
 
 #heroTitle {
@@ -108,10 +109,6 @@ main {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   font-size: 0.92rem;
   letter-spacing: 0.01em;
-}
-
-#destinations .card {
-  transition: transform var(--travel-transition), box-shadow var(--travel-transition);
 }
 
 #destinations .card:hover {
