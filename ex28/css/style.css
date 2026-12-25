@@ -222,3 +222,15 @@ button:focus-visible,
     color: #93c5fd;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-pills .nav-link,
+  #trinh .carousel-overlay-controls .btn-icon {
+    transition: none;
+  }
+
+  #trinh .carousel-overlay-controls .btn-icon:hover,
+  #trinh .carousel-overlay-controls .btn-icon:active {
+    transform: none;
+  }
+}
