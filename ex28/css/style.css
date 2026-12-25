@@ -71,6 +71,7 @@ main {
   background-color: var(--explore-surface);
   border-color: var(--explore-border);
   min-width: 0;
+  min-height: 92px;
   overflow-wrap: anywhere;
 }
 
@@ -111,10 +112,6 @@ main {
 
 #trinh .carousel-overlay-controls .btn-icon {
   transition: background-color var(--explore-transition), transform var(--explore-transition);
-}
-
-.tab-content {
-  min-height: 92px;
 }
 
 footer {
