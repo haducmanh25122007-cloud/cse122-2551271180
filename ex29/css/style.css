@@ -88,15 +88,18 @@ main {
 .table thead th {
   font-weight: 600;
   white-space: nowrap;
+  padding-block: 0.75rem;
 }
 
 .table tbody th,
 .table tbody td {
   font-variant-numeric: tabular-nums;
+  padding-block: 0.7rem;
 }
 
 .table .badge {
-  min-width: 58px;
+  min-width: 62px;
+  text-align: center;
   font-weight: 600;
 }
 
