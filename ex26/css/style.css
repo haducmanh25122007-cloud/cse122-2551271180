@@ -168,3 +168,14 @@ footer {
   max-width: 100%;
   overflow-wrap: break-word;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --club-page-bg: #0f172a;
+    --club-surface: #1e293b;
+    --club-text: #f1f5f9;
+    --club-muted: #cbd5e1;
+    --club-border: #334155;
+    --club-focus-ring: rgba(25, 135, 84, 0.42);
+  }
+}
