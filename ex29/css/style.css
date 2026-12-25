@@ -13,7 +13,6 @@
 
 html,
 body {
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -64,9 +63,16 @@ main {
   min-width: 0;
 }
 
-#resultsTableTitle {
+.results-title {
   color: var(--results-text);
   letter-spacing: -0.01em;
+}
+
+.results-summary {
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--results-muted);
+  font-variant-numeric: tabular-nums;
 }
 
 .badge-lg {
@@ -162,7 +168,7 @@ footer {
     padding: 1rem;
   }
 
-  #resultsTableTitle {
+  .results-title {
     font-size: 1.25rem;
   }
 
@@ -199,6 +205,14 @@ footer {
   .table tbody td {
     color: var(--results-text);
     border-color: var(--results-border);
+  }
+
+  .table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: rgba(148, 163, 184, 0.08);
+  }
+
+  .table-hover > tbody > tr:hover > * {
+    background-color: var(--results-row-hover);
   }
 
   .pagination .page-item:not(.active) .page-link {
