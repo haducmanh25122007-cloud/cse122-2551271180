@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bài 25 — Trang chủ giới thiệu điểm đến du lịch CSE.TLU Travel sử dụng Bootstrap 6 Navbar Drawer và Grid 12 cột.">
+  <meta name="theme-color" content="#0d6efd">
   <title>Bài 25 — CSE.TLU Travel</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
@@ -69,8 +70,11 @@
             <h5 class="card-title">Vịnh Hạ Long</h5>
             <p class="card-text fg-3">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
             <a
-              href="#destinations"
-              class="btn-outline theme-primary btn-sm align-self-start"
+              href="#destinationPreview"
+              class="btn-outline theme-primary btn-sm align-self-start btn-preview"
+              data-title="Vịnh Hạ Long"
+              data-season="Tháng 3–5 &amp; 9–11"
+              data-tip="Gợi ý 2 ngày 1 đêm trên du thuyền, chèo kayak hang Luồn và ngắm bình minh trên boong tàu."
               aria-label="Xem thêm về Vịnh Hạ Long"
             >Xem thêm</a>
           </div>
@@ -92,8 +96,11 @@
             <h5 class="card-title">Thác Bản Giốc</h5>
             <p class="card-text fg-3">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
             <a
-              href="#destinations"
-              class="btn-outline theme-primary btn-sm align-self-start"
+              href="#destinationPreview"
+              class="btn-outline theme-primary btn-sm align-self-start btn-preview"
+              data-title="Thác Bản Giốc"
+              data-season="Tháng 9–10 (mùa nước đẹp)"
+              data-tip="Gợi ý kết hợp động Ngườm Ngao và chùa Phật Tích Trúc Lâm Bản Giốc trong hành trình 2 ngày 1 đêm."
               aria-label="Xem thêm về Thác Bản Giốc"
             >Xem thêm</a>
           </div>
@@ -115,14 +122,28 @@
             <h5 class="card-title">Đỉnh Fansipan</h5>
             <p class="card-text fg-3">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
             <a
-              href="#destinations"
-              class="btn-outline theme-primary btn-sm align-self-start"
+              href="#destinationPreview"
+              class="btn-outline theme-primary btn-sm align-self-start btn-preview"
+              data-title="Đỉnh Fansipan"
+              data-season="Tháng 10–12 &amp; 3–4"
+              data-tip="Nên đi cáp treo buổi sáng sớm để săn biển mây và mang áo khoác giữ ấm khi nhiệt độ xuống dưới 12°C."
               aria-label="Xem thêm về Đỉnh Fansipan"
             >Xem thêm</a>
           </div>
         </article>
       </div>
     </section>
+
+    <aside id="destinationPreview" class="alert theme-primary mt-7 mb-0 d-none destination-preview" role="status" aria-live="polite" aria-labelledby="previewTitle">
+      <div class="d-flex justify-content-between align-items-start gap-3">
+        <div>
+          <h2 class="fs-lg fw-bold mb-1" id="previewTitle">Gợi ý điểm đến</h2>
+          <p class="mb-1 destination-preview-season" id="previewSeason"></p>
+          <p class="mb-0" id="previewTip"></p>
+        </div>
+        <button type="button" class="btn-close destination-preview-close" aria-label="Đóng gợi ý điểm đến"></button>
+      </div>
+    </aside>
   </main>
 
   <footer id="contact" class="bg-black fg-white text-center py-5 mt-7 travel-footer">
@@ -132,5 +153,56 @@
   </footer>
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const drawer = document.getElementById('menu');
+    const navLinks = Array.from(document.querySelectorAll('.navbar-nav .nav-link'));
+    const previewLinks = Array.from(document.querySelectorAll('.btn-preview'));
+    const previewBox = document.getElementById('destinationPreview');
+    const previewTitle = document.getElementById('previewTitle');
+    const previewSeason = document.getElementById('previewSeason');
+    const previewTip = document.getElementById('previewTip');
+    const previewClose = previewBox?.querySelector('.destination-preview-close');
+    let lastTrigger = null;
+
+    const setActiveNav = (activeLink) => {
+      navLinks.forEach((link) => {
+        const isCurrent = link === activeLink;
+        link.classList.toggle('active', isCurrent);
+        if (isCurrent) {
+          link.setAttribute('aria-current', 'page');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    };
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setActiveNav(link);
+        if (drawer?.open) {
+          drawer.close();
+        }
+      });
+    });
+
+    previewLinks.forEach((link) => {
+      link.addEventListener('click', (event) => {
+        if (!previewBox || !previewTitle || !previewSeason || !previewTip) return;
+        event.preventDefault();
+        lastTrigger = link;
+        previewTitle.textContent = link.dataset.title || 'Điểm đến nổi bật';
+        previewSeason.textContent = `Mùa đẹp nhất: ${link.dataset.season || 'Quanh năm'}`;
+        previewTip.textContent = link.dataset.tip || '';
+        previewBox.classList.remove('d-none');
+        previewBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    });
+
+    previewClose?.addEventListener('click', () => {
+      if (!previewBox) return;
+      previewBox.classList.add('d-none');
+      lastTrigger?.focus();
+    });
+  </script>
 </body>
 </html>

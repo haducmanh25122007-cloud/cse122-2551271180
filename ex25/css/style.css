@@ -92,6 +92,25 @@ main {
   flex-shrink: 0;
   object-fit: cover;
   object-position: center;
+  transition: transform 320ms ease;
+}
+
+.travel-destinations .card:hover .card-img-top {
+  transform: scale(1.04);
+}
+
+.destination-preview {
+  border: 1px solid var(--travel-primary);
+  overflow-wrap: break-word;
+}
+
+.destination-preview-season {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.destination-preview-close {
+  flex-shrink: 0;
 }
 
 .travel-destinations .card-body {
@@ -199,16 +218,28 @@ button:focus-visible {
     background-color: var(--travel-primary);
     color: #ffffff;
   }
+
+  .destination-preview {
+    background-color: rgba(13, 110, 253, 0.16);
+    color: var(--travel-text);
+    border-color: var(--travel-primary);
+  }
+
+  .destination-preview-close {
+    filter: invert(1);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .navbar-nav .nav-link,
+  .card-img-top,
   .travel-destinations .card,
   .travel-destinations .card-body .btn-outline {
     transition: none;
   }
 
   .travel-destinations .card:hover,
+  .travel-destinations .card:hover .card-img-top,
   .travel-destinations .btn-outline:active {
     transform: none;
   }
