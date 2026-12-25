@@ -13,7 +13,6 @@
 
 html,
 body {
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -56,31 +55,31 @@ main {
   transition: opacity var(--travel-transition), color var(--travel-transition);
 }
 
-#hero {
+.travel-hero {
   background-color: var(--travel-surface);
   border: 1px solid var(--travel-border);
 }
 
-#destinations .card {
+.travel-destinations .card {
   background-color: var(--travel-surface);
   border-color: var(--travel-border);
   overflow: hidden;
   transition: transform var(--travel-transition), box-shadow var(--travel-transition);
 }
 
-#heroTitle {
+.travel-hero-title {
   color: var(--travel-text);
   letter-spacing: -0.02em;
 }
 
-#hero p,
-#destinations .card-text {
+.travel-hero p,
+.travel-destinations .card-text {
   color: var(--travel-muted);
   line-height: 1.55;
   margin-bottom: 1rem;
 }
 
-#destinations .card-title {
+.travel-destinations .card-title {
   color: var(--travel-text);
   font-weight: 600;
   margin-bottom: 0.5rem;
@@ -95,28 +94,28 @@ main {
   object-position: center;
 }
 
-#destinations .card-body {
+.travel-destinations .card-body {
   display: flex;
   flex-direction: column;
 }
 
-#destinations .card-body .btn-outline {
+.travel-destinations .card-body .btn-outline {
   margin-top: auto;
   transition: background-color var(--travel-transition), color var(--travel-transition), border-color var(--travel-transition);
 }
 
-#contact {
+.travel-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   font-size: 0.92rem;
   letter-spacing: 0.01em;
 }
 
-#destinations .card:hover {
+.travel-destinations .card:hover {
   transform: translateY(-4px);
   box-shadow: var(--travel-shadow-hover);
 }
 
-#destinations .btn-outline:active {
+.travel-destinations .btn-outline:active {
   transform: scale(0.98);
 }
 
@@ -126,17 +125,25 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+.navbar,
+.travel-hero,
+.travel-destinations .card,
+.travel-destinations .card-body {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.travel-drawer {
+  max-width: 100vw;
+}
+
 @media (max-width: 992px) {
-  #hero {
+  .travel-hero {
     padding: 1.5rem;
   }
 
-  #destinations .card-body {
+  .travel-destinations .card-body {
     padding: 1rem;
-  }
-
-  .card-img-top {
-    height: 165px;
   }
 }
 
@@ -145,36 +152,20 @@ button:focus-visible {
     padding-inline: 1rem;
   }
 
-  #hero {
+  .travel-hero {
     padding: 1.25rem;
     margin-bottom: 1.25rem;
   }
 
-  #heroTitle {
+  .travel-hero-title {
     font-size: 1.65rem;
     line-height: 1.25;
   }
 
-  .card-img-top {
-    height: 190px;
-  }
-
-  #contact {
+  .travel-footer {
     padding-inline: 1rem;
     font-size: 0.86rem;
   }
-}
-
-.navbar,
-#hero,
-#destinations .card,
-#destinations .card-body {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
-
-#menu.drawer {
-  max-width: 100vw;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -187,24 +178,24 @@ button:focus-visible {
     --travel-shadow-hover: 0 12px 28px rgba(13, 110, 253, 0.28);
   }
 
-  #hero,
-  #destinations .card {
+  .travel-hero,
+  .travel-destinations .card {
     background-color: var(--travel-surface);
     border-color: var(--travel-border);
   }
 
-  #menu.drawer {
+  .travel-drawer {
     background-color: var(--travel-surface);
     color: var(--travel-text);
     border-color: var(--travel-border);
   }
 
-  #destinations .card-body .btn-outline {
+  .travel-destinations .card-body .btn-outline {
     color: #93c5fd;
     border-color: var(--travel-primary);
   }
 
-  #destinations .card-body .btn-outline:hover {
+  .travel-destinations .card-body .btn-outline:hover {
     background-color: var(--travel-primary);
     color: #ffffff;
   }
@@ -212,13 +203,13 @@ button:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
   .navbar-nav .nav-link,
-  #destinations .card,
-  #destinations .card-body .btn-outline {
+  .travel-destinations .card,
+  .travel-destinations .card-body .btn-outline {
     transition: none;
   }
 
-  #destinations .card:hover,
-  #destinations .btn-outline:active {
+  .travel-destinations .card:hover,
+  .travel-destinations .btn-outline:active {
     transform: none;
   }
 }
