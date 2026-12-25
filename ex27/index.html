@@ -138,7 +138,10 @@
         <h5 class="dialog-title" id="mdTitle">Thông tin địa danh</h5>
         <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
       </div>
-      <div class="dialog-body scenic-dialog-body" id="mdBody"></div>
+      <div class="dialog-body scenic-dialog-body" id="mdBody">
+        <span id="mdDuration" class="badge theme-danger mb-3 d-none scenic-dialog-duration"></span>
+        <p id="mdInfo" class="mb-0"></p>
+      </div>
       <div class="dialog-footer">
         <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
       </div>
@@ -153,13 +156,26 @@
   <script type="module">
     const dialog = document.getElementById('md');
     const dialogTitle = document.getElementById('mdTitle');
-    const dialogBody = document.getElementById('mdBody');
+    const dialogDuration = document.getElementById('mdDuration');
+    const dialogInfo = document.getElementById('mdInfo');
 
-    if (dialog && dialogTitle && dialogBody) {
+    if (dialog && dialogTitle && dialogDuration && dialogInfo) {
+      let lastTrigger = null;
+
       dialog.addEventListener('show.bs.dialog', (event) => {
         const trigger = event.relatedTarget;
+        lastTrigger = trigger instanceof HTMLElement ? trigger : null;
         dialogTitle.textContent = trigger?.dataset.title || 'Thông tin địa danh';
-        dialogBody.textContent = trigger?.dataset.info || 'Đang cập nhật thông tin chi tiết.';
+
+        const duration = trigger?.dataset.duration?.trim() || '';
+        dialogDuration.textContent = duration ? `Thời lượng: ${duration}` : '';
+        dialogDuration.classList.toggle('d-none', !duration);
+
+        dialogInfo.textContent = trigger?.dataset.info || 'Đang cập nhật thông tin chi tiết.';
+      });
+
+      dialog.addEventListener('close', () => {
+        lastTrigger?.focus();
       });
     }
   </script>

@@ -133,6 +133,11 @@ main {
   line-height: 1.65;
 }
 
+.scenic-dialog-duration {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
 footer {
   color: var(--scenic-muted);
   font-size: 0.88rem;
