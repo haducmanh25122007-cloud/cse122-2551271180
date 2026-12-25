@@ -27,7 +27,7 @@ hoặc: `npm start`
 
 ## Cách sử dụng
 
-Mở trình duyệt tại `http://localhost:8000/ex25/` (thay `ex25` bằng `ex01`–`ex25` để xem từng bài).
+Mở trình duyệt tại `http://localhost:8000/ex26/` (thay `ex26` bằng `ex01`–`ex26` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -37,6 +37,7 @@ Mở trình duyệt tại `http://localhost:8000/ex25/` (thay `ex25` bằng `ex0
 | 16–19 | [ex16](ex16/index.html) To-do · [ex17](ex17/index.html) Form JS · [ex18](ex18/index.html) Điên điển · [ex19](ex19/index.html) Mũi Né | `ex16`–`ex19` |
 | 20–24 | [ex20](ex20/index.html) CSS3/SVG · [ex21](ex21/index.html) Grid Areas · [ex22](ex22/index.html) Sáng/Tối · [ex23](ex23/index.html) Hover Zoom · [ex24](ex24/index.html) Pricing | `ex20`–`ex24` |
 | 25 | Trang du lịch với Navbar Drawer & Grid | [ex25/index.html](ex25/index.html) |
+| 26 | Form đăng ký CLB Lập trình Web | [ex26/index.html](ex26/index.html) |
 
 - **Ảnh demo Bài 20–24:** [ex20](docs/demos/ex20.png) · [ex21](docs/demos/ex21.png) · [ex22](docs/demos/ex22.png) · [ex23](docs/demos/ex23.png) · [ex24](docs/demos/ex24.png)
 
@@ -45,6 +46,10 @@ Mở trình duyệt tại `http://localhost:8000/ex25/` (thay `ex25` bằng `ex0
 | Bài | Trọng tâm Bootstrap 6 & Tương tác |
 | --- | --- |
 | **ex25** | Navbar `lg:navbar-expand bg-primary` + Drawer `#menu`, Hero `.p-7.rounded-5`, lưới 3 cột `.md:col-4`, ảnh `180px`, xem nhanh `#destinationPreview` + `Escape`, hover zoom |
+| **ex26** | Card `.club-card` rộng `720px`, `#frmClb` (`row g-5`), `select.form-control`, `.radio`/`.check`, ES6+ `js/script.js` (`defer`), đếm `0/300`, `#ketQua` + reset |
 
 ### Bài 25 — CSE.TLU Travel
 ![Demo Bài 25](docs/demos/ex25.png)
+
+### Bài 26 — Đăng ký CLB Lập trình Web
+![Demo Bài 26](docs/demos/ex26.png)
