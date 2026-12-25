@@ -206,4 +206,21 @@ button:focus-visible {
     --admin-border: rgba(148, 163, 184, 0.24);
     --admin-card-shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.35);
   }
+
+  main .card,
+  #assignments .card-header,
+  #assignments .list-group-item {
+    background-color: var(--admin-surface);
+    color: var(--admin-text);
+    border-color: var(--admin-border);
+  }
+
+  .progress {
+    background-color: rgba(148, 163, 184, 0.22);
+  }
+
+  #reports {
+    color: var(--admin-muted);
+    border-top-color: var(--admin-border);
+  }
 }
