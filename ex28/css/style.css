@@ -6,15 +6,10 @@
   --explore-text: #212529;
   --explore-muted: #6c757d;
   --explore-border: #dee2e6;
-  --explore-caption-bg: rgba(0, 0, 0, 0.54);
+  --explore-caption-bg: rgba(0, 0, 0, 0.5);
   --explore-max-width: 900px;
   --explore-slide-height: 360px;
   --explore-transition: 200ms ease;
-}
-
-html,
-body {
-  overflow-x: clip;
 }
 
 img {
@@ -75,7 +70,6 @@ main {
 }
 
 .explore-caption {
-  background-color: var(--explore-caption-bg);
   border: 1px solid rgba(255, 255, 255, 0.16);
   max-width: calc(100% - 32px);
   overflow-wrap: anywhere;
@@ -171,37 +165,12 @@ button:focus-visible,
   outline-offset: 2px;
 }
 
-@media (max-width: 768px) {
-  .explore-carousel .carousel-item img {
-    height: 290px;
-  }
-
-  .explore-caption {
-    padding: 0.5rem 1rem;
-    margin-bottom: 2.25rem;
-  }
-
-  .tab-content {
-    padding: 1.15rem;
-  }
-}
-
 @media (max-width: 576px) {
-  body {
-    padding-block: 1rem;
-  }
-
   .explore-title {
     font-size: 1.55rem;
   }
 
-  .explore-carousel .carousel-item img {
-    height: 220px;
-  }
-
   .explore-caption {
-    padding: 0.45rem 0.75rem;
-    margin-bottom: 2rem;
     font-size: 0.85rem;
   }
 
@@ -228,11 +197,6 @@ button:focus-visible,
     --explore-text: #f1f5f9;
     --explore-muted: #cbd5e1;
     --explore-border: rgba(148, 163, 184, 0.24);
-    --explore-caption-bg: rgba(15, 23, 42, 0.74);
-  }
-
-  .explore-title {
-    color: #93c5fd;
   }
 
   .explore-carousel,
