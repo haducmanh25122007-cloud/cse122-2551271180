@@ -198,4 +198,27 @@ button:focus-visible,
     --explore-border: rgba(148, 163, 184, 0.24);
     --explore-caption-bg: rgba(15, 23, 42, 0.74);
   }
+
+  #exploreTitle {
+    color: #93c5fd;
+  }
+
+  #trinh,
+  .tab-content {
+    border-color: var(--explore-border);
+  }
+
+  .tab-content {
+    background-color: var(--explore-surface);
+    color: var(--explore-text);
+  }
+
+  .nav-pills .nav-link:not(.active) {
+    color: var(--explore-muted);
+  }
+
+  .nav-pills .nav-link:not(.active):hover {
+    background-color: rgba(148, 163, 184, 0.14);
+    color: #93c5fd;
+  }
 }
