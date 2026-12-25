@@ -199,4 +199,25 @@ summary:focus-visible {
     --scenic-border: rgba(148, 163, 184, 0.24);
     --scenic-shadow-hover: 0 12px 26px rgba(220, 53, 69, 0.28);
   }
+
+  .card,
+  #md,
+  #ac .accordion-item {
+    background-color: var(--scenic-surface);
+    color: var(--scenic-text);
+    border-color: var(--scenic-border);
+  }
+
+  #md .dialog-header,
+  #md .dialog-footer {
+    border-color: var(--scenic-border);
+  }
+
+  #ac .accordion-header {
+    color: var(--scenic-text);
+  }
+
+  #ac .accordion-item[open] > .accordion-header {
+    color: #93c5fd;
+  }
 }
