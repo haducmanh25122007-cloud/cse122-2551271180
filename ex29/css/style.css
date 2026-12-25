@@ -172,3 +172,14 @@ footer {
     font-size: 0.88rem;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --results-page-bg: #0f172a;
+    --results-surface: #1e293b;
+    --results-text: #f1f5f9;
+    --results-muted: #cbd5e1;
+    --results-border: rgba(148, 163, 184, 0.24);
+    --results-row-hover: rgba(13, 110, 253, 0.16);
+  }
+}
