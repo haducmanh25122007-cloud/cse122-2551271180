@@ -209,3 +209,16 @@ button:focus-visible {
     color: #ffffff;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar-nav .nav-link,
+  #destinations .card,
+  #destinations .card-body .btn-outline {
+    transition: none;
+  }
+
+  #destinations .card:hover,
+  #destinations .btn-outline:active {
+    transform: none;
+  }
+}
