@@ -176,3 +176,14 @@ button:focus-visible {
 #menu.drawer {
   max-width: 100vw;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --travel-surface: #1e293b;
+    --travel-page-bg: #0f172a;
+    --travel-text: #f1f5f9;
+    --travel-muted: #cbd5e1;
+    --travel-border: rgba(148, 163, 184, 0.24);
+    --travel-shadow-hover: 0 12px 28px rgba(13, 110, 253, 0.28);
+  }
+}
