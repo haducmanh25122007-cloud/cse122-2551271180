@@ -40,6 +40,8 @@
             class="btn-solid theme-primary btn-sm btn-add-assignment"
             data-bs-toggle="dialog"
             data-bs-target="#addAssignmentDialog"
+            aria-haspopup="dialog"
+            aria-controls="addAssignmentDialog"
             aria-label="Thêm bài tập mới"
           >+ Thêm bài tập</button>
         </div>
@@ -167,91 +169,6 @@
   </dialog>
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script type="module">
-    const navLinks = Array.from(document.querySelectorAll('.sidebar .nav-link'));
-    const setActiveLink = (activeLink) => {
-      navLinks.forEach((link) => {
-        const isActive = link === activeLink;
-        link.classList.toggle('active', isActive);
-        link.classList.toggle('bg-primary', isActive);
-        link.classList.toggle('rounded', isActive);
-        link.classList.toggle('fg-opacity-50', !isActive);
-        if (isActive) {
-          link.setAttribute('aria-current', 'page');
-        } else {
-          link.removeAttribute('aria-current');
-        }
-      });
-    };
-
-    navLinks.forEach((link) => {
-      link.addEventListener('click', () => {
-        setActiveLink(link);
-      });
-    });
-
-    const addDialog = document.getElementById('addAssignmentDialog');
-    const addForm = document.getElementById('addAssignmentForm');
-    const nameInput = document.getElementById('assignmentName');
-    const statusSelect = document.getElementById('assignmentStatus');
-    const chapterList = document.querySelector('.chapter-progress .list-group');
-    const notice = document.getElementById('dashboardNotice');
-    const noticeText = document.getElementById('dashboardNoticeText');
-    const noticeClose = notice?.querySelector('.dashboard-notice-close');
-    const addBtn = document.querySelector('.btn-add-assignment');
-
-    if (addDialog && addForm && nameInput && statusSelect && chapterList && notice && noticeText) {
-      addDialog.addEventListener('show.bs.dialog', () => {
-        addForm.reset();
-        nameInput.setCustomValidity('');
-        window.requestAnimationFrame(() => nameInput.focus());
-      });
-
-      addDialog.addEventListener('click', (event) => {
-        if (event.target === addDialog) {
-          addDialog.close();
-        }
-      });
-
-      noticeClose?.addEventListener('click', () => {
-        notice.classList.add('d-none');
-        noticeText.textContent = '';
-        addBtn?.focus();
-      });
-
-      nameInput.addEventListener('input', () => {
-        nameInput.setCustomValidity('');
-      });
-
-      addForm.addEventListener('submit', (event) => {
-        event.preventDefault();
-        const title = nameInput.value.trim();
-        if (!title) {
-          nameInput.setCustomValidity('Vui lòng nhập tên bài tập hoặc chương.');
-          nameInput.focus();
-          addForm.reportValidity();
-          return;
-        }
-
-        const [badgeTheme, badgeLabel] = statusSelect.value.split('|');
-        const li = document.createElement('li');
-        li.className = 'list-group-item d-flex justify-content-between align-items-center';
-
-        const titleSpan = document.createElement('span');
-        titleSpan.textContent = title;
-        const badgeSpan = document.createElement('span');
-        badgeSpan.className = `badge ${badgeTheme}`;
-        badgeSpan.textContent = badgeLabel;
-
-        li.append(titleSpan, badgeSpan);
-        chapterList.appendChild(li);
-
-        noticeText.textContent = `Đã thêm "${title}" (${badgeLabel}) vào danh sách tiến độ.`;
-        notice.classList.remove('d-none');
-        addDialog.close();
-        addBtn?.focus();
-      });
-    }
-  </script>
+  <script type="module" src="js/script.js"></script>
 </body>
 </html>
