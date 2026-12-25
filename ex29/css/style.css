@@ -214,3 +214,13 @@ footer {
     opacity: 0.72;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .pagination .page-link {
+    transition: none;
+  }
+
+  .pagination .page-link:active {
+    transform: none;
+  }
+}
