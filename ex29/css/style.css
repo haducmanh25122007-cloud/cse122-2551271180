@@ -84,11 +84,16 @@ main {
   border: 1px solid var(--results-border);
   border-radius: 6px;
   max-width: 100%;
+  overflow-y: hidden;
   overscroll-behavior-x: contain;
 }
 
 .table-responsive .table {
   min-width: 600px;
+}
+
+.table-responsive .table tbody tr:last-child > * {
+  border-bottom-width: 0;
 }
 
 .table thead th {
