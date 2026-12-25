@@ -27,7 +27,7 @@ hoặc: `npm start`
 
 ## Cách sử dụng
 
-Mở trình duyệt tại `http://localhost:8000/ex29/` (thay `ex29` bằng `ex01`–`ex29` để xem từng bài).
+Mở trình duyệt tại `http://localhost:8000/ex30/` (thay `ex30` bằng `ex01`–`ex30` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -41,6 +41,7 @@ Mở trình duyệt tại `http://localhost:8000/ex29/` (thay `ex29` bằng `ex0
 | 27 | Danh lam thắng cảnh (Modal & Accordion) | [ex27/index.html](ex27/index.html) |
 | 28 | Khám phá điểm đến (Carousel & Tabs) | [ex28/index.html](ex28/index.html) |
 | 29 | Bảng kết quả học tập & Phân trang | [ex29/index.html](ex29/index.html) |
+| 30 | Bảng điều khiển quản trị Admin Dashboard | [ex30/index.html](ex30/index.html) |
 
 - **Ảnh demo Bài 20–24:** [ex20](docs/demos/ex20.png) · [ex21](docs/demos/ex21.png) · [ex22](docs/demos/ex22.png) · [ex23](docs/demos/ex23.png) · [ex24](docs/demos/ex24.png)
 
@@ -53,6 +54,7 @@ Mở trình duyệt tại `http://localhost:8000/ex29/` (thay `ex29` bằng `ex0
 | **ex27** | Lưới `sm:col-6 lg:col-4`, ảnh `175px`, `<dialog id="md">` (`show.bs.dialog`, `#mdDuration`, Esc/backdrop), Accordion `#ac` |
 | **ex28** | Khung `900px`, Carousel `#trinh` ảnh `360px` (`#slideCounter`, phím mũi tên), Pills + Tabs `#t1`–`#t3`, 3 ảnh gốc |
 | **ex29** | `.table-responsive`, `thead` tối, Badge `Học kỳ 2 - 2026`, phân trang 3 trang/15 SV (`#paginationSummary`, phím mũi tên) |
+| **ex30** | Sidebar `230px`, 4 KPI (`.progress` `6px`), `list-group-flush` 4 chương, `<dialog id="addAssignmentDialog">` thêm bài tập |
 
 ### Bài 25 — CSE.TLU Travel
 ![Demo Bài 25](docs/demos/ex25.png)
@@ -68,3 +70,6 @@ Mở trình duyệt tại `http://localhost:8000/ex29/` (thay `ex29` bằng `ex0
 
 ### Bài 29 — Bảng kết quả học tập
 ![Demo Bài 29](docs/demos/ex29.png)
+
+### Bài 30 — Admin Dashboard
+![Demo Bài 30](docs/demos/ex30.png)
