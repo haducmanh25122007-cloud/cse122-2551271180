@@ -207,3 +207,16 @@ footer {
     border-color: var(--club-success);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  #frmClb .form-control,
+  #frmClb .radio,
+  #frmClb .check,
+  #frmClb .btn-solid {
+    transition: none;
+  }
+
+  #frmClb .btn-solid:active {
+    transform: none;
+  }
+}
