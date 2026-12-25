@@ -4,17 +4,13 @@
   --admin-page-bg: #f8f9fa;
   --admin-surface: #ffffff;
   --admin-text: #212529;
+  --admin-header-text: #212529;
   --admin-muted: #6c757d;
   --admin-border: rgba(15, 23, 42, 0.08);
   --admin-card-shadow-hover: 0 10px 24px rgba(15, 23, 42, 0.08);
   --admin-sidebar-width: 230px;
   --admin-progress-height: 6px;
   --admin-transition: 180ms ease;
-}
-
-html,
-body {
-  overflow-x: clip;
 }
 
 img {
@@ -66,7 +62,6 @@ main.col {
 
 main .card {
   background-color: var(--admin-surface);
-  border: 1px solid var(--admin-border);
   min-width: 0;
   max-width: 100%;
 }
@@ -115,9 +110,8 @@ main .card {
 }
 
 .chapter-progress .card-header {
-  background-color: var(--admin-surface);
-  color: var(--admin-text);
-  border-bottom-color: var(--admin-border);
+  color: var(--admin-header-text);
+  border-bottom: 1px solid var(--admin-border);
 }
 
 .chapter-progress .list-group-item {
@@ -163,6 +157,16 @@ main .card {
   backdrop-filter: blur(3px);
 }
 
+.dashboard-dialog select.form-control {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Prevent duplicate select caret alongside Bootstrap 6's SVG arrow on Chromium */
+.dashboard-dialog select.form-control::picker-icon {
+  display: none;
+}
+
 .btn-solid:active {
   transform: scale(0.98);
 }
@@ -173,31 +177,15 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
-@media (max-width: 992px) {
-  .sidebar {
-    width: 196px;
-  }
-
-  main.col {
-    padding: 1.25rem;
-  }
-
-  .kpi-grid .card-body {
-    padding: 1rem;
-  }
-}
-
 @media (max-width: 767.98px) {
   .sidebar {
     width: 100%;
-    padding: 1rem;
   }
 
   .sidebar .nav {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 0.35rem;
-    margin-top: 0.75rem;
   }
 
   .sidebar .nav-item {
@@ -210,17 +198,12 @@ button:focus-visible {
     font-size: 0.9rem;
   }
 
-  main.col {
-    padding: 1rem;
-  }
-
   .dashboard-title {
     font-size: 1.35rem;
   }
 
   .chapter-progress .list-group-item {
     flex-wrap: wrap;
-    padding: 0.75rem 1rem;
   }
 }
 
@@ -234,8 +217,12 @@ button:focus-visible {
     --admin-card-shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.35);
   }
 
-  main .card,
-  .chapter-progress .card-header,
+  main .card {
+    background-color: var(--admin-surface);
+    color: var(--admin-text);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+  }
+
   .chapter-progress .list-group-item {
     background-color: var(--admin-surface);
     color: var(--admin-text);
