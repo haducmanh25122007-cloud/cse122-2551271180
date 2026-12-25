@@ -1,67 +1,71 @@
-(function () {
+(() => {
   'use strict';
 
-  var form = document.getElementById('frmClb');
-  var fullNameInput = document.getElementById('hoTen');
-  var studentIdInput = document.getElementById('maSv');
-  var classSelect = document.getElementById('lop');
-  var resultAlert = document.getElementById('ketQua');
+  const form = document.getElementById('frmClb');
+  const fullNameInput = document.getElementById('hoTen');
+  const studentIdInput = document.getElementById('maSv');
+  const classSelect = document.getElementById('lop');
+  const goalInput = document.getElementById('mucTieu');
+  const goalCounter = document.getElementById('goalCounter');
+  const resultAlert = document.getElementById('ketQua');
 
   if (!form || !fullNameInput || !studentIdInput || !classSelect || !resultAlert) {
     return;
   }
 
-  function getSelectedSkill() {
-    var checked = form.querySelector('input[name="kn"]:checked');
+  const maxGoalLength = Number(goalInput?.getAttribute('maxlength')) || 300;
+
+  const getSelectedSkill = () => {
+    const checked = form.querySelector('input[name="kn"]:checked');
     return checked ? checked.value : 'HTML5 / CSS3';
-  }
+  };
 
-  function buildSuccessMessage(fullName, studentId, className, skill) {
-    return (
-      'Đăng ký thành công: ' +
-      fullName +
-      ' (' +
-      studentId +
-      ' - ' +
-      className +
-      ') | Kỹ năng: ' +
-      skill
-    );
-  }
+  const buildSuccessMessage = (fullName, studentId, className, skill) =>
+    `Đăng ký thành công: ${fullName} (${studentId} - ${className}) | Kỹ năng: ${skill}`;
 
-  function showResult(message) {
+  const showResult = (message) => {
     resultAlert.textContent = message;
     resultAlert.classList.remove('d-none');
-  }
+  };
 
-  function hideResult() {
+  const hideResult = () => {
     resultAlert.textContent = '';
     resultAlert.classList.add('d-none');
-  }
+  };
 
-  function validateNotBlank(input, message) {
+  const updateGoalCounter = () => {
+    if (!goalInput || !goalCounter) return;
+    goalCounter.textContent = `${goalInput.value.length}/${maxGoalLength}`;
+  };
+
+  const validateNotBlank = (input, message) => {
     input.setCustomValidity(input.value.trim() ? '' : message);
-  }
+  };
 
-  fullNameInput.addEventListener('input', function () {
+  fullNameInput.addEventListener('input', () => {
     fullNameInput.setCustomValidity('');
   });
 
-  studentIdInput.addEventListener('input', function () {
+  studentIdInput.addEventListener('input', () => {
     studentIdInput.setCustomValidity('');
   });
 
-  form.addEventListener('submit', function (event) {
+  goalInput?.addEventListener('input', updateGoalCounter);
+
+  form.addEventListener('submit', (event) => {
     event.preventDefault();
     validateNotBlank(fullNameInput, 'Vui lòng nhập họ và tên hợp lệ.');
     validateNotBlank(studentIdInput, 'Vui lòng nhập mã sinh viên hợp lệ.');
 
     if (!form.checkValidity()) {
       hideResult();
+      const firstInvalid = form.querySelector(':invalid');
+      firstInvalid?.focus();
       form.reportValidity();
       return;
     }
-    var message = buildSuccessMessage(
+
+    const message = buildSuccessMessage(
       fullNameInput.value.trim(),
       studentIdInput.value.trim(),
       classSelect.value,
@@ -70,9 +74,12 @@
     showResult(message);
   });
 
-  form.addEventListener('reset', function () {
+  form.addEventListener('reset', () => {
     fullNameInput.setCustomValidity('');
     studentIdInput.setCustomValidity('');
     hideResult();
+    window.requestAnimationFrame(updateGoalCounter);
   });
+
+  updateGoalCounter();
 })();
