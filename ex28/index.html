@@ -210,7 +210,18 @@
     };
 
     if (carousel) {
+      const prevBtn = carousel.querySelector('[data-bs-slide="prev"]');
+      const nextBtn = carousel.querySelector('[data-bs-slide="next"]');
       carousel.addEventListener('slid.bs.carousel', updateSlideInfo);
+      carousel.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft' && prevBtn) {
+          event.preventDefault();
+          prevBtn.click();
+        } else if (event.key === 'ArrowRight' && nextBtn) {
+          event.preventDefault();
+          nextBtn.click();
+        }
+      });
       const observer = new MutationObserver(updateSlideInfo);
       [...slides, ...indicators].forEach((el) => {
         observer.observe(el, { attributes: true, attributeFilter: ['class', 'aria-current'] });
