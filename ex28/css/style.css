@@ -188,3 +188,14 @@ button:focus-visible,
     font-size: 0.88rem;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --explore-page-bg: #0f172a;
+    --explore-surface: #1e293b;
+    --explore-text: #f1f5f9;
+    --explore-muted: #cbd5e1;
+    --explore-border: rgba(148, 163, 184, 0.24);
+    --explore-caption-bg: rgba(15, 23, 42, 0.74);
+  }
+}
