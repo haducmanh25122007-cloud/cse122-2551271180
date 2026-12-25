@@ -27,7 +27,7 @@ hoặc: `npm start`
 
 ## Cách sử dụng
 
-Mở trình duyệt tại `http://localhost:8000/ex28/` (thay `ex28` bằng `ex01`–`ex28` để xem từng bài).
+Mở trình duyệt tại `http://localhost:8000/ex29/` (thay `ex29` bằng `ex01`–`ex29` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -40,6 +40,7 @@ Mở trình duyệt tại `http://localhost:8000/ex28/` (thay `ex28` bằng `ex0
 | 26 | Form đăng ký CLB Lập trình Web | [ex26/index.html](ex26/index.html) |
 | 27 | Danh lam thắng cảnh (Modal & Accordion) | [ex27/index.html](ex27/index.html) |
 | 28 | Khám phá điểm đến (Carousel & Tabs) | [ex28/index.html](ex28/index.html) |
+| 29 | Bảng kết quả học tập & Phân trang | [ex29/index.html](ex29/index.html) |
 
 - **Ảnh demo Bài 20–24:** [ex20](docs/demos/ex20.png) · [ex21](docs/demos/ex21.png) · [ex22](docs/demos/ex22.png) · [ex23](docs/demos/ex23.png) · [ex24](docs/demos/ex24.png)
 
@@ -51,6 +52,7 @@ Mở trình duyệt tại `http://localhost:8000/ex28/` (thay `ex28` bằng `ex0
 | **ex26** | Card `.club-card` rộng `720px`, `#frmClb` (`row g-5`), `select.form-control`, `.radio`/`.check`, ES6+ `js/script.js` (`defer`), đếm `0/300`, `#ketQua` + reset |
 | **ex27** | Lưới `sm:col-6 lg:col-4`, ảnh `175px`, `<dialog id="md">` (`show.bs.dialog`, `#mdDuration`, Esc/backdrop), Accordion `#ac` |
 | **ex28** | Khung `900px`, Carousel `#trinh` ảnh `360px` (`#slideCounter`, phím mũi tên), Pills + Tabs `#t1`–`#t3`, 3 ảnh gốc |
+| **ex29** | `.table-responsive`, `thead` tối, Badge `Học kỳ 2 - 2026`, phân trang 3 trang/15 SV (`#paginationSummary`, phím mũi tên) |
 
 ### Bài 25 — CSE.TLU Travel
 ![Demo Bài 25](docs/demos/ex25.png)
@@ -63,3 +65,6 @@ Mở trình duyệt tại `http://localhost:8000/ex28/` (thay `ex28` bằng `ex0
 
 ### Bài 28 — Khám phá điểm đến
 ![Demo Bài 28](docs/demos/ex28.png)
+
+### Bài 29 — Bảng kết quả học tập
+![Demo Bài 29](docs/demos/ex29.png)
