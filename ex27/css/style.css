@@ -221,3 +221,15 @@ summary:focus-visible {
     color: #93c5fd;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  #ac .accordion-icon {
+    transition: none;
+  }
+
+  .card:hover,
+  .btn-solid:active {
+    transform: none;
+  }
+}
