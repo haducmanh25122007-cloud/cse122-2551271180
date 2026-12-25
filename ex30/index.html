@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bài 30 — Bảng điều khiển quản trị CSE.TLU Admin Dashboard xây dựng bằng Bootstrap 6.">
+  <meta name="theme-color" content="#0d6efd">
   <title>Bài 30 — CSE.TLU Admin Dashboard</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
@@ -33,11 +34,11 @@
       </aside>
       <main class="col p-7" id="overview" tabindex="-1" aria-labelledby="dashboardTitle">
         <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-7">
-          <h1 class="h3 fw-bold mb-0" id="dashboardTitle">Bảng điều khiển học phần Web</h1>
-          <button type="button" class="btn-solid theme-primary btn-sm" aria-label="Thêm bài tập mới">+ Thêm bài tập</button>
+          <h1 class="h3 fw-bold mb-0 dashboard-title" id="dashboardTitle">Bảng điều khiển học phần Web</h1>
+          <button type="button" class="btn-solid theme-primary btn-sm btn-add-assignment" aria-label="Thêm bài tập mới">+ Thêm bài tập</button>
         </div>
 
-        <section class="row g-5 mb-7" id="students" aria-label="Thống kê chỉ số học phần">
+        <section class="row g-5 mb-7 kpi-grid" id="students" aria-label="Thống kê chỉ số học phần">
           <div class="md:col-3">
             <article class="card shadow-sm border-0 h-100">
               <div class="card-body">
@@ -86,7 +87,7 @@
             </article>
           </div>
         </section>
-        <section class="card shadow-sm border-0" id="assignments" aria-labelledby="chapterProgressTitle">
+        <section class="card shadow-sm border-0 chapter-progress" id="assignments" aria-labelledby="chapterProgressTitle">
           <div class="card-header bg-white fw-bold" id="chapterProgressTitle">Tiến độ theo chương</div>
           <ul class="list-group list-group-flush" aria-label="Danh sách tiến độ các chương học">
             <li class="list-group-item d-flex justify-content-between align-items-center">
@@ -108,7 +109,7 @@
           </ul>
         </section>
 
-        <footer id="reports" class="fg-3 text-sm mt-7 pt-3 border-top">
+        <footer id="reports" class="fg-3 text-sm mt-7 pt-3 border-top dashboard-footer">
           <p class="mb-0">&copy; 2026 CSE.TLU Admin — Học phần Phát triển ứng dụng Web cơ bản</p>
         </footer>
       </main>

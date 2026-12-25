@@ -14,7 +14,6 @@
 
 html,
 body {
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -72,33 +71,41 @@ main .card {
   max-width: 100%;
 }
 
-#students > div,
-#students .card-body {
-  min-width: 0;
-}
-
-#students .card-body {
-  display: flex;
-  flex-direction: column;
-}
-
-#students .card-body .progress {
-  margin-top: auto;
-}
-
-#dashboardTitle {
+.dashboard-title {
   color: var(--admin-text);
   letter-spacing: -0.01em;
 }
 
-#students .card-body h3 {
+.btn-add-assignment {
+  white-space: nowrap;
+}
+
+.kpi-grid > div {
+  min-width: 0;
+}
+
+.kpi-grid .card {
+  transition: transform var(--admin-transition), box-shadow var(--admin-transition);
+}
+
+.kpi-grid .card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--admin-card-shadow-hover);
+}
+
+.kpi-grid .card-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.kpi-grid .card-body h3 {
   font-variant-numeric: tabular-nums;
   line-height: 1.25;
 }
 
-#assignments .list-group-item {
-  color: var(--admin-text);
-  font-size: 0.96rem;
+.kpi-grid .card-body .progress {
+  margin-top: auto;
 }
 
 .progress {
@@ -107,43 +114,36 @@ main .card {
   border-radius: 999px;
 }
 
-#assignments .card-header {
+.chapter-progress .card-header {
   background-color: var(--admin-surface);
   color: var(--admin-text);
   border-bottom-color: var(--admin-border);
 }
 
-#assignments .list-group-item {
+.chapter-progress .list-group-item {
   gap: 12px;
   background-color: var(--admin-surface);
+  color: var(--admin-text);
   border-color: var(--admin-border);
+  font-size: 0.96rem;
 }
 
-#assignments .list-group-item > span:first-child {
+.chapter-progress .list-group-item > span:first-child {
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
-#assignments .badge {
+.chapter-progress .badge {
   font-weight: 600;
   white-space: nowrap;
   flex-shrink: 0;
 }
 
-#reports {
+.dashboard-footer {
   color: var(--admin-muted);
   border-top-color: var(--admin-border);
   font-size: 0.88rem;
   overflow-wrap: anywhere;
-}
-
-#students .card {
-  transition: transform var(--admin-transition), box-shadow var(--admin-transition);
-}
-
-#students .card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--admin-card-shadow-hover);
 }
 
 .btn-solid:active {
@@ -165,7 +165,7 @@ button:focus-visible {
     padding: 1.25rem;
   }
 
-  #students .card-body {
+  .kpi-grid .card-body {
     padding: 1rem;
   }
 }
@@ -173,14 +173,14 @@ button:focus-visible {
 @media (max-width: 767.98px) {
   .sidebar {
     width: 100%;
-    padding: 1rem !important;
+    padding: 1rem;
   }
 
   .sidebar .nav {
-    flex-direction: row !important;
+    flex-direction: row;
     flex-wrap: wrap;
-    gap: 0.35rem !important;
-    margin-top: 0.75rem !important;
+    gap: 0.35rem;
+    margin-top: 0.75rem;
   }
 
   .sidebar .nav-item {
@@ -188,7 +188,7 @@ button:focus-visible {
   }
 
   .sidebar .nav-link {
-    justify-content: center !important;
+    justify-content: center;
     padding: 0.45rem 0.6rem;
     font-size: 0.9rem;
   }
@@ -197,11 +197,11 @@ button:focus-visible {
     padding: 1rem;
   }
 
-  #dashboardTitle {
+  .dashboard-title {
     font-size: 1.35rem;
   }
 
-  #assignments .list-group-item {
+  .chapter-progress .list-group-item {
     flex-wrap: wrap;
     padding: 0.75rem 1rem;
   }
@@ -218,8 +218,8 @@ button:focus-visible {
   }
 
   main .card,
-  #assignments .card-header,
-  #assignments .list-group-item {
+  .chapter-progress .card-header,
+  .chapter-progress .list-group-item {
     background-color: var(--admin-surface);
     color: var(--admin-text);
     border-color: var(--admin-border);
@@ -229,7 +229,7 @@ button:focus-visible {
     background-color: rgba(148, 163, 184, 0.22);
   }
 
-  #reports {
+  .dashboard-footer {
     color: var(--admin-muted);
     border-top-color: var(--admin-border);
   }
@@ -237,11 +237,11 @@ button:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
   .sidebar .nav-link,
-  #students .card {
+  .kpi-grid .card {
     transition: none;
   }
 
-  #students .card:hover,
+  .kpi-grid .card:hover,
   .btn-solid:active {
     transform: none;
   }
