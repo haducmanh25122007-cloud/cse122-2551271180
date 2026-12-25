@@ -189,3 +189,14 @@ summary:focus-visible {
 #md {
   max-width: min(500px, calc(100vw - 1.5rem));
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --scenic-page-bg: #0f172a;
+    --scenic-surface: #1e293b;
+    --scenic-text: #f1f5f9;
+    --scenic-muted: #cbd5e1;
+    --scenic-border: rgba(148, 163, 184, 0.24);
+    --scenic-shadow-hover: 0 12px 26px rgba(220, 53, 69, 0.28);
+  }
+}
