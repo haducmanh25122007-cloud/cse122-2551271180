@@ -12,11 +12,6 @@
   --scenic-transition: 200ms ease;
 }
 
-html,
-body {
-  overflow-x: clip;
-}
-
 img {
   max-width: 100%;
   height: auto;
@@ -167,28 +162,13 @@ summary:focus-visible {
   overflow-wrap: break-word;
 }
 
-@media (max-width: 992px) {
-  .card-body {
-    padding: 1rem;
-  }
-
-  .scenic-accordion .accordion-body {
-    padding: 0.9rem 1rem;
-  }
-}
-
 @media (max-width: 576px) {
-  body {
-    padding-block: 1rem;
-  }
-
   .scenic-title {
     font-size: 1.5rem;
   }
 
   .scenic-accordion .accordion-header {
     font-size: 0.95rem;
-    padding: 0.85rem 1rem;
   }
 
   .scenic-dialog {
@@ -228,6 +208,7 @@ summary:focus-visible {
   }
 
   .scenic-accordion .accordion-item[open] > .accordion-header {
+    background-color: rgba(13, 110, 253, 0.2);
     color: #93c5fd;
   }
 }
