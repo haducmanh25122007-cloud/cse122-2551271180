@@ -178,4 +178,32 @@ footer {
     --club-border: #334155;
     --club-focus-ring: rgba(25, 135, 84, 0.42);
   }
+
+  .club-card {
+    background-color: var(--club-surface);
+    border-color: var(--club-border);
+  }
+
+  #frmClb .form-control {
+    background-color: #0f172a;
+    color: var(--club-text);
+    border-color: var(--club-border);
+  }
+
+  #frmClb .form-control::placeholder {
+    color: var(--club-muted);
+    opacity: 0.72;
+  }
+
+  #frmClb .radio,
+  #frmClb .check {
+    background-color: #0f172a;
+    border-color: #64748b;
+  }
+
+  #ketQua {
+    background-color: rgba(25, 135, 84, 0.2);
+    color: #bbf7d0;
+    border-color: var(--club-success);
+  }
 }
