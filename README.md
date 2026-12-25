@@ -27,7 +27,7 @@ hoặc: `npm start`
 
 ## Cách sử dụng
 
-Mở trình duyệt tại `http://localhost:8000/ex26/` (thay `ex26` bằng `ex01`–`ex26` để xem từng bài).
+Mở trình duyệt tại `http://localhost:8000/ex27/` (thay `ex27` bằng `ex01`–`ex27` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -38,6 +38,7 @@ Mở trình duyệt tại `http://localhost:8000/ex26/` (thay `ex26` bằng `ex0
 | 20–24 | [ex20](ex20/index.html) CSS3/SVG · [ex21](ex21/index.html) Grid Areas · [ex22](ex22/index.html) Sáng/Tối · [ex23](ex23/index.html) Hover Zoom · [ex24](ex24/index.html) Pricing | `ex20`–`ex24` |
 | 25 | Trang du lịch với Navbar Drawer & Grid | [ex25/index.html](ex25/index.html) |
 | 26 | Form đăng ký CLB Lập trình Web | [ex26/index.html](ex26/index.html) |
+| 27 | Danh lam thắng cảnh (Modal & Accordion) | [ex27/index.html](ex27/index.html) |
 
 - **Ảnh demo Bài 20–24:** [ex20](docs/demos/ex20.png) · [ex21](docs/demos/ex21.png) · [ex22](docs/demos/ex22.png) · [ex23](docs/demos/ex23.png) · [ex24](docs/demos/ex24.png)
 
@@ -47,9 +48,13 @@ Mở trình duyệt tại `http://localhost:8000/ex26/` (thay `ex26` bằng `ex0
 | --- | --- |
 | **ex25** | Navbar `lg:navbar-expand bg-primary` + Drawer `#menu`, Hero `.p-7.rounded-5`, lưới 3 cột `.md:col-4`, ảnh `180px`, xem nhanh `#destinationPreview` + `Escape`, hover zoom |
 | **ex26** | Card `.club-card` rộng `720px`, `#frmClb` (`row g-5`), `select.form-control`, `.radio`/`.check`, ES6+ `js/script.js` (`defer`), đếm `0/300`, `#ketQua` + reset |
+| **ex27** | Lưới `sm:col-6 lg:col-4`, ảnh `175px`, `<dialog id="md">` (`show.bs.dialog`, `#mdDuration`, Esc/backdrop), Accordion `#ac` |
 
 ### Bài 25 — CSE.TLU Travel
 ![Demo Bài 25](docs/demos/ex25.png)
 
 ### Bài 26 — Đăng ký CLB Lập trình Web
 ![Demo Bài 26](docs/demos/ex26.png)
+
+### Bài 27 — Danh lam thắng cảnh
+![Demo Bài 27](docs/demos/ex27.png)
