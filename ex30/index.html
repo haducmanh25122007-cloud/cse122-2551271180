@@ -44,7 +44,12 @@
           >+ Thêm bài tập</button>
         </div>
 
-        <div id="dashboardNotice" class="alert theme-primary mb-5 d-none dashboard-notice" role="status" aria-live="polite"></div>
+        <div id="dashboardNotice" class="alert theme-primary mb-5 d-none dashboard-notice" role="status" aria-live="polite">
+          <div class="d-flex justify-content-between align-items-center gap-3">
+            <span id="dashboardNoticeText"></span>
+            <button type="button" class="btn-close dashboard-notice-close" aria-label="Đóng thông báo"></button>
+          </div>
+        </div>
 
         <section class="row g-5 mb-7 kpi-grid" id="students" aria-label="Thống kê chỉ số học phần">
           <div class="md:col-3">
@@ -191,12 +196,27 @@
     const statusSelect = document.getElementById('assignmentStatus');
     const chapterList = document.querySelector('.chapter-progress .list-group');
     const notice = document.getElementById('dashboardNotice');
+    const noticeText = document.getElementById('dashboardNoticeText');
+    const noticeClose = notice?.querySelector('.dashboard-notice-close');
     const addBtn = document.querySelector('.btn-add-assignment');
 
-    if (addDialog && addForm && nameInput && statusSelect && chapterList && notice) {
+    if (addDialog && addForm && nameInput && statusSelect && chapterList && notice && noticeText) {
       addDialog.addEventListener('show.bs.dialog', () => {
         addForm.reset();
         nameInput.setCustomValidity('');
+        window.requestAnimationFrame(() => nameInput.focus());
+      });
+
+      addDialog.addEventListener('click', (event) => {
+        if (event.target === addDialog) {
+          addDialog.close();
+        }
+      });
+
+      noticeClose?.addEventListener('click', () => {
+        notice.classList.add('d-none');
+        noticeText.textContent = '';
+        addBtn?.focus();
       });
 
       nameInput.addEventListener('input', () => {
@@ -226,7 +246,7 @@
         li.append(titleSpan, badgeSpan);
         chapterList.appendChild(li);
 
-        notice.textContent = `Đã thêm "${title}" (${badgeLabel}) vào danh sách tiến độ.`;
+        noticeText.textContent = `Đã thêm "${title}" (${badgeLabel}) vào danh sách tiến độ.`;
         notice.classList.remove('d-none');
         addDialog.close();
         addBtn?.focus();
