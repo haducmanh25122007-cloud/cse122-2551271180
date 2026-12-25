@@ -14,7 +14,6 @@
 
 html,
 body {
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -49,7 +48,7 @@ main {
   text-decoration: none;
 }
 
-#scenicTitle {
+.scenic-title {
   color: var(--scenic-danger);
   letter-spacing: -0.01em;
   line-height: 1.25;
@@ -78,49 +77,60 @@ main {
   line-height: 1.55;
 }
 
-#ac .accordion-header {
-  font-weight: 600;
-}
-
-#ac .accordion-body {
-  color: var(--scenic-text);
-  line-height: 1.6;
-}
-
 .card-img-top {
   display: block;
   width: 100%;
   height: var(--scenic-img-height);
+  flex-shrink: 0;
   object-fit: cover;
   object-position: center;
+  transition: transform 320ms ease;
 }
 
-#ac .accordion-icon {
+.card:hover .card-img-top {
+  transform: scale(1.04);
+}
+
+.scenic-accordion {
+  border-color: var(--scenic-border);
+}
+
+.scenic-accordion .accordion-header {
+  font-weight: 600;
+}
+
+.scenic-accordion .accordion-body {
+  color: var(--scenic-text);
+  line-height: 1.6;
+}
+
+.scenic-accordion .accordion-icon {
   flex-shrink: 0;
   transition: transform var(--scenic-transition);
 }
 
-#ac .accordion-item[open] .accordion-icon {
+.scenic-accordion .accordion-item[open] .accordion-icon {
   transform: rotate(180deg);
 }
 
-#md {
+.scenic-accordion .accordion-item[open] > .accordion-header {
+  color: var(--scenic-primary);
+}
+
+.scenic-dialog {
   background-color: var(--scenic-surface);
   color: var(--scenic-text);
   border-color: var(--scenic-border);
   max-width: min(500px, calc(100vw - 1.5rem));
 }
 
-#mdBody {
+.scenic-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(3px);
+}
+
+.scenic-dialog-body {
   line-height: 1.65;
-}
-
-#ac {
-  border-color: var(--scenic-border);
-}
-
-#ac .accordion-item[open] > .accordion-header {
-  color: var(--scenic-primary);
 }
 
 footer {
@@ -144,16 +154,20 @@ summary:focus-visible {
   outline-offset: 2px;
 }
 
-@media (max-width: 992px) {
-  .card-img-top {
-    height: 165px;
-  }
+.card-body,
+.scenic-accordion .accordion-header,
+.scenic-accordion .accordion-body,
+.scenic-dialog .dialog-body {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
 
+@media (max-width: 992px) {
   .card-body {
     padding: 1rem;
   }
 
-  #ac .accordion-body {
+  .scenic-accordion .accordion-body {
     padding: 0.9rem 1rem;
   }
 }
@@ -163,30 +177,18 @@ summary:focus-visible {
     padding-block: 1rem;
   }
 
-  #scenicTitle {
+  .scenic-title {
     font-size: 1.5rem;
   }
 
-  .card-img-top {
-    height: 190px;
-  }
-
-  #ac .accordion-header {
+  .scenic-accordion .accordion-header {
     font-size: 0.95rem;
     padding: 0.85rem 1rem;
   }
 
-  #md {
+  .scenic-dialog {
     width: calc(100% - 1.5rem);
   }
-}
-
-.card-body,
-#ac .accordion-header,
-#ac .accordion-body,
-#md .dialog-body {
-  min-width: 0;
-  overflow-wrap: break-word;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -200,34 +202,40 @@ summary:focus-visible {
   }
 
   .card,
-  #md,
-  #ac .accordion-item {
+  .scenic-dialog,
+  .scenic-accordion .accordion-item {
     background-color: var(--scenic-surface);
     color: var(--scenic-text);
     border-color: var(--scenic-border);
   }
 
-  #md .dialog-header,
-  #md .dialog-footer {
+  .scenic-dialog::backdrop {
+    background-color: rgba(2, 6, 23, 0.72);
+  }
+
+  .scenic-dialog .dialog-header,
+  .scenic-dialog .dialog-footer {
     border-color: var(--scenic-border);
   }
 
-  #ac .accordion-header {
+  .scenic-accordion .accordion-header {
     color: var(--scenic-text);
   }
 
-  #ac .accordion-item[open] > .accordion-header {
+  .scenic-accordion .accordion-item[open] > .accordion-header {
     color: #93c5fd;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .card,
-  #ac .accordion-icon {
+  .card-img-top,
+  .scenic-accordion .accordion-icon {
     transition: none;
   }
 
   .card:hover,
+  .card:hover .card-img-top,
   .btn-solid:active {
     transform: none;
   }
