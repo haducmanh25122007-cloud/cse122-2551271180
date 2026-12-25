@@ -76,17 +76,20 @@ main {
 #destinations .card-text {
   color: var(--travel-muted);
   line-height: 1.55;
+  margin-bottom: 1rem;
 }
 
 #destinations .card-title {
   color: var(--travel-text);
   font-weight: 600;
+  margin-bottom: 0.5rem;
 }
 
 .card-img-top {
   display: block;
   width: 100%;
   height: var(--travel-card-img-height);
+  flex-shrink: 0;
   object-fit: cover;
   object-position: center;
 }
