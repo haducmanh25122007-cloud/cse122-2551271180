@@ -182,4 +182,35 @@ footer {
     --results-border: rgba(148, 163, 184, 0.24);
     --results-row-hover: rgba(13, 110, 253, 0.16);
   }
+
+  .card {
+    background-color: var(--results-surface);
+    border-color: var(--results-border);
+  }
+
+  .table-responsive {
+    border-color: var(--results-border);
+  }
+
+  .table tbody th,
+  .table tbody td {
+    color: var(--results-text);
+    border-color: var(--results-border);
+  }
+
+  .pagination .page-item:not(.active) .page-link {
+    background-color: #0f172a;
+    color: var(--results-text);
+    border-color: var(--results-border);
+  }
+
+  .pagination .page-item:not(.active):not(.disabled) .page-link:hover {
+    background-color: rgba(13, 110, 253, 0.18);
+    color: #93c5fd;
+  }
+
+  .pagination .page-item.disabled .page-link {
+    color: #94a3b8;
+    opacity: 0.72;
+  }
 }
