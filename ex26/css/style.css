@@ -11,11 +11,6 @@
   --club-transition: 180ms ease;
 }
 
-html,
-body {
-  overflow-x: clip;
-}
-
 img {
   max-width: 100%;
   height: auto;
@@ -85,6 +80,7 @@ body {
   appearance: none;
 }
 
+/* Prevent duplicate select caret alongside Bootstrap 6's SVG arrow on Chromium */
 .club-form select.form-control::picker-icon {
   display: none;
 }
@@ -161,29 +157,7 @@ footer {
   overflow-wrap: break-word;
 }
 
-@media (max-width: 768px) {
-  .club-card .card-body {
-    padding: 1.25rem;
-  }
-
-  .club-form .d-flex.flex-wrap {
-    gap: 0.75rem 1.25rem;
-  }
-}
-
 @media (max-width: 576px) {
-  body {
-    padding-block: 1rem;
-  }
-
-  .club-card .card-header {
-    padding: 0.85rem 1rem;
-  }
-
-  .club-card .card-body {
-    padding: 1rem;
-  }
-
   .club-actions {
     display: flex;
     flex-direction: column-reverse;
