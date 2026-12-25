@@ -34,9 +34,31 @@
     resultAlert.classList.remove('d-none');
   }
 
+  function hideResult() {
+    resultAlert.textContent = '';
+    resultAlert.classList.add('d-none');
+  }
+
+  function validateNotBlank(input, message) {
+    input.setCustomValidity(input.value.trim() ? '' : message);
+  }
+
+  fullNameInput.addEventListener('input', function () {
+    fullNameInput.setCustomValidity('');
+  });
+
+  studentIdInput.addEventListener('input', function () {
+    studentIdInput.setCustomValidity('');
+  });
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
+    validateNotBlank(fullNameInput, 'Vui lòng nhập họ và tên hợp lệ.');
+    validateNotBlank(studentIdInput, 'Vui lòng nhập mã sinh viên hợp lệ.');
+
     if (!form.checkValidity()) {
+      hideResult();
+      form.reportValidity();
       return;
     }
     var message = buildSuccessMessage(
@@ -46,5 +68,11 @@
       getSelectedSkill()
     );
     showResult(message);
+  });
+
+  form.addEventListener('reset', function () {
+    fullNameInput.setCustomValidity('');
+    studentIdInput.setCustomValidity('');
+    hideResult();
   });
 })();
