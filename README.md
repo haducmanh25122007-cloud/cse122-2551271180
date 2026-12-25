@@ -27,7 +27,7 @@ hoặc: `npm start`
 
 ## Cách sử dụng
 
-Mở trình duyệt tại `http://localhost:8000/ex27/` (thay `ex27` bằng `ex01`–`ex27` để xem từng bài).
+Mở trình duyệt tại `http://localhost:8000/ex28/` (thay `ex28` bằng `ex01`–`ex28` để xem từng bài).
 
 | Bài | Nội dung | Mã nguồn |
 | --- | --- | --- |
@@ -39,6 +39,7 @@ Mở trình duyệt tại `http://localhost:8000/ex27/` (thay `ex27` bằng `ex0
 | 25 | Trang du lịch với Navbar Drawer & Grid | [ex25/index.html](ex25/index.html) |
 | 26 | Form đăng ký CLB Lập trình Web | [ex26/index.html](ex26/index.html) |
 | 27 | Danh lam thắng cảnh (Modal & Accordion) | [ex27/index.html](ex27/index.html) |
+| 28 | Khám phá điểm đến (Carousel & Tabs) | [ex28/index.html](ex28/index.html) |
 
 - **Ảnh demo Bài 20–24:** [ex20](docs/demos/ex20.png) · [ex21](docs/demos/ex21.png) · [ex22](docs/demos/ex22.png) · [ex23](docs/demos/ex23.png) · [ex24](docs/demos/ex24.png)
 
@@ -49,6 +50,7 @@ Mở trình duyệt tại `http://localhost:8000/ex27/` (thay `ex27` bằng `ex0
 | **ex25** | Navbar `lg:navbar-expand bg-primary` + Drawer `#menu`, Hero `.p-7.rounded-5`, lưới 3 cột `.md:col-4`, ảnh `180px`, xem nhanh `#destinationPreview` + `Escape`, hover zoom |
 | **ex26** | Card `.club-card` rộng `720px`, `#frmClb` (`row g-5`), `select.form-control`, `.radio`/`.check`, ES6+ `js/script.js` (`defer`), đếm `0/300`, `#ketQua` + reset |
 | **ex27** | Lưới `sm:col-6 lg:col-4`, ảnh `175px`, `<dialog id="md">` (`show.bs.dialog`, `#mdDuration`, Esc/backdrop), Accordion `#ac` |
+| **ex28** | Khung `900px`, Carousel `#trinh` ảnh `360px` (`#slideCounter`, phím mũi tên), Pills + Tabs `#t1`–`#t3`, 3 ảnh gốc |
 
 ### Bài 25 — CSE.TLU Travel
 ![Demo Bài 25](docs/demos/ex25.png)
@@ -58,3 +60,6 @@ Mở trình duyệt tại `http://localhost:8000/ex27/` (thay `ex27` bằng `ex0
 
 ### Bài 27 — Danh lam thắng cảnh
 ![Demo Bài 27](docs/demos/ex27.png)
+
+### Bài 28 — Khám phá điểm đến
+![Demo Bài 28](docs/demos/ex28.png)
