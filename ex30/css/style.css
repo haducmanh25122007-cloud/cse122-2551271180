@@ -224,3 +224,15 @@ button:focus-visible {
     border-top-color: var(--admin-border);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar .nav-link,
+  #students .card {
+    transition: none;
+  }
+
+  #students .card:hover,
+  .btn-solid:active {
+    transform: none;
+  }
+}
