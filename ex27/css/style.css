@@ -60,6 +60,12 @@ main {
   background-color: var(--scenic-surface);
   border-color: var(--scenic-border);
   overflow: hidden;
+  transition: transform var(--scenic-transition), box-shadow var(--scenic-transition);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
 }
 
 .card-title {
@@ -102,6 +108,7 @@ main {
   background-color: var(--scenic-surface);
   color: var(--scenic-text);
   border-color: var(--scenic-border);
+  max-width: min(500px, calc(100vw - 1.5rem));
 }
 
 #mdBody {
@@ -120,10 +127,6 @@ footer {
   color: var(--scenic-muted);
   font-size: 0.88rem;
   letter-spacing: 0.01em;
-}
-
-.card {
-  transition: transform var(--scenic-transition), box-shadow var(--scenic-transition);
 }
 
 .card:hover {
@@ -184,10 +187,6 @@ summary:focus-visible {
 #md .dialog-body {
   min-width: 0;
   overflow-wrap: break-word;
-}
-
-#md {
-  max-width: min(500px, calc(100vw - 1.5rem));
 }
 
 @media (prefers-color-scheme: dark) {
