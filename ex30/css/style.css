@@ -1,15 +1,9 @@
 :root {
   color-scheme: light dark;
   --admin-primary: #0d6efd;
-  --admin-page-bg: #f8f9fa;
-  --admin-surface: #ffffff;
-  --admin-text: #212529;
   --admin-header-text: #212529;
-  --admin-muted: #6c757d;
-  --admin-border: rgba(15, 23, 42, 0.08);
   --admin-card-shadow-hover: 0 10px 24px rgba(15, 23, 42, 0.08);
-  --admin-sidebar-width: 230px;
-  --admin-progress-height: 6px;
+  --admin-backdrop: rgba(15, 23, 42, 0.52);
   --admin-transition: 180ms ease;
 }
 
@@ -21,8 +15,6 @@ img {
 body {
   min-width: 320px;
   min-height: 100vh;
-  background-color: var(--admin-page-bg);
-  color: var(--admin-text);
 }
 
 .skip-link:focus {
@@ -39,7 +31,7 @@ body {
 }
 
 .sidebar {
-  width: var(--admin-sidebar-width);
+  width: 230px;
   flex: 0 0 auto;
   min-width: 0;
   max-width: 100%;
@@ -61,13 +53,11 @@ main.col {
 }
 
 main .card {
-  background-color: var(--admin-surface);
   min-width: 0;
   max-width: 100%;
 }
 
 .dashboard-title {
-  color: var(--admin-text);
   letter-spacing: -0.01em;
 }
 
@@ -104,21 +94,17 @@ main .card {
 }
 
 .progress {
-  --bs-progress-height: var(--admin-progress-height);
-  height: var(--admin-progress-height);
+  --bs-progress-height: 6px;
+  height: 6px;
   border-radius: 999px;
 }
 
 .chapter-progress .card-header {
   color: var(--admin-header-text);
-  border-bottom: 1px solid var(--admin-border);
 }
 
 .chapter-progress .list-group-item {
   gap: 12px;
-  background-color: var(--admin-surface);
-  color: var(--admin-text);
-  border-color: var(--admin-border);
   font-size: 0.96rem;
 }
 
@@ -134,8 +120,6 @@ main .card {
 }
 
 .dashboard-footer {
-  color: var(--admin-muted);
-  border-top-color: var(--admin-border);
   font-size: 0.88rem;
   overflow-wrap: anywhere;
 }
@@ -146,25 +130,12 @@ main .card {
 }
 
 .dashboard-dialog {
-  background-color: var(--admin-surface);
-  color: var(--admin-text);
-  border-color: var(--admin-border);
   width: min(460px, calc(100vw - 1.5rem));
 }
 
 .dashboard-dialog::backdrop {
-  background-color: rgba(15, 23, 42, 0.52);
+  background-color: var(--admin-backdrop);
   backdrop-filter: blur(3px);
-}
-
-.dashboard-dialog select.form-control {
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-/* Prevent duplicate select caret alongside Bootstrap 6's SVG arrow on Chromium */
-.dashboard-dialog select.form-control::picker-icon {
-  display: none;
 }
 
 .btn-solid:active {
@@ -209,61 +180,8 @@ button:focus-visible {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --admin-page-bg: #0f172a;
-    --admin-surface: #1e293b;
-    --admin-text: #f1f5f9;
-    --admin-muted: #cbd5e1;
-    --admin-border: rgba(148, 163, 184, 0.24);
     --admin-card-shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.35);
-  }
-
-  main .card {
-    background-color: var(--admin-surface);
-    color: var(--admin-text);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
-  }
-
-  .chapter-progress .list-group-item {
-    background-color: var(--admin-surface);
-    color: var(--admin-text);
-    border-color: var(--admin-border);
-  }
-
-  .progress {
-    background-color: rgba(148, 163, 184, 0.22);
-  }
-
-  .dashboard-footer {
-    color: var(--admin-muted);
-    border-top-color: var(--admin-border);
-  }
-
-  .dashboard-notice {
-    background-color: rgba(13, 110, 253, 0.16);
-    color: var(--admin-text);
-    border-color: var(--admin-primary);
-  }
-
-  .dashboard-dialog {
-    background-color: var(--admin-surface);
-    color: var(--admin-text);
-    border-color: var(--admin-border);
-  }
-
-  .dashboard-dialog::backdrop {
-    background-color: rgba(2, 6, 23, 0.72);
-  }
-
-  .dashboard-dialog .dialog-header,
-  .dashboard-dialog .dialog-footer {
-    border-color: var(--admin-border);
-  }
-
-  .dashboard-dialog .form-control,
-  .dashboard-dialog select option {
-    background-color: #0f172a;
-    color: var(--admin-text);
-    border-color: var(--admin-border);
+    --admin-backdrop: rgba(2, 6, 23, 0.72);
   }
 }
 

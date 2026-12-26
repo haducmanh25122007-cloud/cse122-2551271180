@@ -136,7 +136,7 @@
       <h5 class="dialog-title fw-bold mb-0" id="addAssignmentTitle">Thêm bài tập / chương mới</h5>
       <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
     </div>
-    <form id="addAssignmentForm">
+    <form id="addAssignmentForm" novalidate>
       <div class="dialog-body d-flex flex-column gap-4">
         <div class="form-field">
           <label for="assignmentName" class="form-label fw-semibold">Tên bài tập hoặc chương</label>
@@ -148,8 +148,10 @@
             placeholder="Ví dụ: Chương 5: Thực hành tổng hợp"
             required
             aria-required="true"
+            aria-describedby="assignmentNameFeedback"
             maxlength="80"
           >
+          <div id="assignmentNameFeedback" class="invalid-feedback">Vui lòng nhập tên bài tập hoặc chương.</div>
         </div>
         <div class="form-field">
           <label for="assignmentStatus" class="form-label fw-semibold">Trạng thái tiến độ</label>
