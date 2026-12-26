@@ -1,3 +1,10 @@
+const darkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+const syncColorScheme = (event) => {
+  document.documentElement.setAttribute('data-bs-theme', event.matches ? 'dark' : 'light');
+};
+syncColorScheme(darkScheme);
+darkScheme.addEventListener('change', syncColorScheme);
+
 const pagination = document.getElementById('studentPagination');
 const tableBody = document.querySelector('table tbody');
 const summary = document.getElementById('paginationSummary');

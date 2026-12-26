@@ -1,13 +1,7 @@
 :root {
   color-scheme: light dark;
   --results-primary: #0d6efd;
-  --results-page-bg: #f8f9fa;
-  --results-surface: #ffffff;
-  --results-text: #212529;
-  --results-muted: #6c757d;
-  --results-border: #dee2e6;
   --results-row-hover: rgba(13, 110, 253, 0.06);
-  --results-max-width: 980px;
   --results-transition: 180ms ease;
 }
 
@@ -21,8 +15,6 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: var(--results-page-bg);
-  color: var(--results-text);
 }
 
 main {
@@ -31,7 +23,7 @@ main {
 }
 
 .container {
-  max-width: var(--results-max-width);
+  max-width: 980px;
 }
 
 .skip-link:focus {
@@ -48,8 +40,6 @@ main {
 }
 
 .card {
-  background-color: var(--results-surface);
-  border-color: var(--results-border);
   min-width: 0;
   max-width: 100%;
 }
@@ -59,14 +49,13 @@ main {
 }
 
 .results-title {
-  color: var(--results-text);
   letter-spacing: -0.01em;
 }
 
 .results-summary {
   margin-top: 0.65rem;
   font-size: 0.85rem;
-  color: var(--results-muted);
+  color: var(--bs-secondary-color);
   font-variant-numeric: tabular-nums;
 }
 
@@ -76,7 +65,7 @@ main {
 }
 
 .table-responsive {
-  border: 1px solid var(--results-border);
+  border: 1px solid var(--bs-border-color);
   border-radius: 6px;
   max-width: 100%;
   overflow-y: hidden;
@@ -123,18 +112,6 @@ main {
   transition: background-color var(--results-transition), color var(--results-transition), border-color var(--results-transition);
 }
 
-.pagination .page-item.active .page-link {
-  background-color: var(--results-primary);
-  border-color: var(--results-primary);
-  color: #ffffff;
-}
-
-footer {
-  color: var(--results-muted);
-  font-size: 0.88rem;
-  letter-spacing: 0.01em;
-}
-
 .pagination .page-item:not(.active):not(.disabled) .page-link:hover {
   color: var(--results-primary);
 }
@@ -147,6 +124,11 @@ footer {
 .table-responsive:focus-visible {
   outline: 3px solid var(--results-primary);
   outline-offset: 2px;
+}
+
+footer {
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
 }
 
 @media (max-width: 768px) {
@@ -172,51 +154,7 @@ footer {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --results-page-bg: #0f172a;
-    --results-surface: #1e293b;
-    --results-text: #f1f5f9;
-    --results-muted: #cbd5e1;
-    --results-border: rgba(148, 163, 184, 0.24);
     --results-row-hover: rgba(13, 110, 253, 0.16);
-  }
-
-  .card {
-    background-color: var(--results-surface);
-    border-color: var(--results-border);
-  }
-
-  .table-responsive {
-    border-color: var(--results-border);
-  }
-
-  .table tbody th,
-  .table tbody td {
-    color: var(--results-text);
-    border-color: var(--results-border);
-  }
-
-  .table-striped > tbody > tr:nth-of-type(odd) > * {
-    background-color: rgba(148, 163, 184, 0.08);
-  }
-
-  .table-hover > tbody > tr:hover > * {
-    background-color: var(--results-row-hover);
-  }
-
-  .pagination .page-item:not(.active) .page-link {
-    background-color: #0f172a;
-    color: var(--results-text);
-    border-color: var(--results-border);
-  }
-
-  .pagination .page-item:not(.active):not(.disabled) .page-link:hover {
-    background-color: rgba(13, 110, 253, 0.18);
-    color: #93c5fd;
-  }
-
-  .pagination .page-item.disabled .page-link {
-    color: #94a3b8;
-    opacity: 0.72;
   }
 }
 
