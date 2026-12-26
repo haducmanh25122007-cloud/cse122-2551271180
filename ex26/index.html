@@ -14,21 +14,24 @@
   <main id="mainContent" class="container">
     <section class="card club-card shadow-sm mx-auto" aria-labelledby="clubFormTitle">
       <div class="card-header bg-success fg-contrast-success fw-bold fs-lg">
-        <h1 class="fs-lg fw-bold mb-0" id="clubFormTitle">Đăng ký Câu lạc bộ Lập trình Web</h1>
+        <h1 class="mb-0" id="clubFormTitle">Đăng ký Câu lạc bộ Lập trình Web</h1>
       </div>
       <div class="card-body p-7">
-        <form id="frmClb" class="row g-5 club-form" data-bs-validate aria-labelledby="clubFormTitle">
+        <form id="frmClb" class="row g-5 club-form" data-bs-validate novalidate aria-labelledby="clubFormTitle">
           <div class="md:col-6 form-field">
             <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
-            <input type="text" id="hoTen" name="hoTen" class="form-control" placeholder="Nguyễn Văn A" autocomplete="name" required aria-required="true">
+            <input type="text" id="hoTen" name="hoTen" class="form-control" placeholder="Nguyễn Văn A" autocomplete="name" required aria-required="true" aria-describedby="hoTenFeedback">
+            <div id="hoTenFeedback" class="invalid-feedback">Vui lòng nhập họ và tên hợp lệ.</div>
           </div>
           <div class="md:col-6 form-field">
             <label for="maSv" class="form-label fw-semibold">Mã sinh viên</label>
-            <input type="text" id="maSv" name="maSv" class="form-control" placeholder="2251172001" inputmode="numeric" required aria-required="true">
+            <input type="text" id="maSv" name="maSv" class="form-control" placeholder="2251172001" inputmode="numeric" required aria-required="true" aria-describedby="maSvFeedback">
+            <div id="maSvFeedback" class="invalid-feedback">Vui lòng nhập mã sinh viên hợp lệ.</div>
           </div>
           <div class="md:col-6 form-field">
             <label for="email" class="form-label fw-semibold">Email</label>
-            <input type="email" id="email" name="email" class="form-control" placeholder="sv@tlu.edu.vn" autocomplete="email" required aria-required="true">
+            <input type="email" id="email" name="email" class="form-control" placeholder="sv@tlu.edu.vn" autocomplete="email" required aria-required="true" aria-describedby="emailFeedback">
+            <div id="emailFeedback" class="invalid-feedback">Vui lòng nhập địa chỉ email hợp lệ.</div>
           </div>
           <div class="md:col-6 form-field">
             <label for="lop" class="form-label fw-semibold">Lớp</label>
@@ -41,7 +44,7 @@
           </div>
           <div class="col-12 form-group">
             <span class="form-label fw-semibold d-block mb-3" id="skillGroupLabel">Kỹ năng yêu thích</span>
-            <div class="d-flex flex-wrap gap-7" role="radiogroup" aria-labelledby="skillGroupLabel">
+            <div class="d-flex flex-wrap gap-7 club-skills" role="radiogroup" aria-labelledby="skillGroupLabel">
               <div class="form-field">
                 <input type="radio" class="radio" name="kn" id="knHtml" value="HTML5 / CSS3" checked>
                 <label for="knHtml">HTML5 / CSS3</label>
@@ -63,8 +66,9 @@
             <p id="goalCounter" class="club-char-counter mb-0" aria-live="polite">0/300</p>
           </div>
           <div class="col-12 form-field">
-            <input type="checkbox" class="check" id="camKet" name="camKet" checked required aria-required="true">
+            <input type="checkbox" class="check" id="camKet" name="camKet" checked required aria-required="true" aria-describedby="camKetFeedback">
             <label for="camKet">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
+            <div id="camKetFeedback" class="invalid-feedback">Vui lòng xác nhận cam kết tham gia.</div>
           </div>
 
           <div class="col-12 text-end club-actions">
@@ -73,7 +77,7 @@
           </div>
         </form>
 
-        <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none club-result" role="alert"></div>
+        <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none club-result" role="alert" aria-live="polite"></div>
       </div>
     </section>
   </main>
