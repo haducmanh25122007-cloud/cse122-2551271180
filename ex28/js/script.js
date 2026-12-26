@@ -1,3 +1,10 @@
+const darkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+const syncColorScheme = (event) => {
+  document.documentElement.setAttribute('data-bs-theme', event.matches ? 'dark' : 'light');
+};
+syncColorScheme(darkScheme);
+darkScheme.addEventListener('change', syncColorScheme);
+
 const carousel = document.getElementById('trinh');
 const slideCounter = document.getElementById('slideCounter');
 const carouselStatus = document.getElementById('carouselStatus');
